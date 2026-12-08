@@ -11,6 +11,13 @@ Fantasy dragon roars are made from real animal sounds, and they sound more like 
 - **Modality:** audio. **Task:** similarity / retrieval.
 - **Ground truth:** biological taxonomy (phylum → species) for every animal, in [`taxonomy.csv`](taxonomy.csv).
 
+### Goals
+
+1. Measure whether pretrained audio embeddings place animal sounds near their taxonomic relatives, both locally (a clip’s nearest neighbours) and globally (the layout of the whole space).
+2. Compare models trained in different ways: sound labels (PANNs, VGGish), audio–text pairs (CLAP), and a non-deep baseline (MFCC).
+3. Check that any effect is not an artifact of the training labels, of contaminated or duplicated recordings, or of a single animal.
+4. Find where sound and lineage disagree, which bears on why a fantasy dragon can sound like a lion.
+
 ## Short answer
 
 Partly. With 21 animals, every deep model’s embedding space tracks taxonomy significantly better than chance, and a non-deep baseline (MFCC) does not. CLAP, the model trained with language, tracks it best. But CLAP’s text encoder, given only the animal *names*, tracks taxonomy just as well. Much of CLAP’s advantage therefore seems to come from language knowledge about animals. The rest is roughly the acoustic signal the other models find.
@@ -23,6 +30,16 @@ Partly. With 21 animals, every deep model’s embedding space tracks taxonomy si
 | CLAP | audio–text captions | **0.53 (0.028)** | **0.44 (<0.001)** |
 
 ρ = Spearman correlation between embedding distance and taxonomic distance across animal pairs; p from a Mantel permutation test. Full tables, confidence intervals and figures: [`results/report/RESULTS_GUIDE.md`](results/report/RESULTS_GUIDE.md).
+
+### Key findings
+
+1. **Deep embeddings track taxonomy; simple sound statistics don’t.** With 21 animals, CLAP, PANNs and VGGish are all significant (Mantel p ≤ 0.015); the MFCC baseline is not (p = 0.090).
+2. **CLAP tracks it best, and gets close relatives right.** Its closest animal is also a closest relative for 7 of 9 animals (chance ≈ 2), and 47% of a clip’s nearest other-animal neighbours share its family, against 5% by chance. With 21 animals, 32% share its genus (wolf–dog, lion–tiger), against 2%.
+3. **Much of CLAP’s advantage comes from language.** CLAP’s text encoder, given only the animal names, tracks taxonomy as well as its audio does (ρ = 0.54). After removing that overlap, CLAP’s audio still carries some taxonomy (ρ = 0.23, p = 0.012, 21 animals), about the level of the sound-only models.
+4. **The biggest split does most of the work.** Insects sound unlike every vertebrate; without them CLAP’s ρ drops from 0.53 to 0.14.
+5. **Sound follows call type at least as much as lineage.** Dog and cat never end up next to each other in CLAP (bark vs meow), and insects sit nearest sheep: a drone is a drone.
+6. **The results are robust** to removing background-contaminated clips, adding a second insect group, removing double-labelled recordings and controlling for AudioSet’s pets/livestock/wild labels.
+7. **Ten animals are not enough.** On ESC-50 alone only CLAP is significant; the tests needed 21 animals to have enough statistical power.
 
 ## Data
 
