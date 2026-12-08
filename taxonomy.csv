@@ -1,0 +1,24 @@
+esc50_category,common_name,phylum,class,order,family,genus,species,audioset_group,notes
+dog,Domestic dog,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets,
+cat,Domestic cat,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets,
+pig,Domestic pig,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock,
+cow,Domestic cattle,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock,
+sheep,Domestic sheep,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock,
+rooster,Chicken (male),Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock,Same species as hen: crowing vs clucking is a sex/call-type difference
+hen,Chicken (female),Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock,Same species as rooster
+crow,Crow,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild,ESC-50 clips do not name the Corvus species
+frog,Frog,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild,Clips mix several frog/toad families
+insects,Flying insects,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild,Mostly flies/bees/mosquitoes; several orders
+crickets,Cricket,Arthropoda,Insecta,Orthoptera,Gryllidae,MIXED,MIXED,wild,From ESC-50 'Natural soundscapes'; optional 11th class (--with-crickets)
+lion,Lion,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild,Freesound (collect_freesound.py)
+tiger,Tiger,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild,Freesound
+wolf,Gray wolf,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild,Freesound; same genus as dog
+horse,Horse,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock,Freesound
+goat,Goat,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock,Freesound; same family as cow/sheep
+duck,Duck,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock,Freesound; mostly mallard-type
+owl,Owl,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild,Freesound
+seagull,Gull,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild,Freesound
+toad,Toad,Chordata,Amphibia,Anura,Bufonidae,MIXED,MIXED,wild,Freesound; second amphibian
+alligator,Alligator,Chordata,Reptilia,Crocodylia,Alligatoridae,Alligator,MIXED,wild,Freesound; the 'dragon' question: a real reptile vocalizer
+elephant,Elephant,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild,Freesound
+monkey,Monkey,Chordata,Mammalia,Primates,MIXED,MIXED,MIXED,wild,Freesound

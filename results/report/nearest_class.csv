@@ -1,0 +1,41 @@
+model,class,nearest_class,cosine_distance,taxonomic_distance,taxonomically_closest,chance_of_match,matches_taxonomy
+mfcc,cat,rooster,0.0133,5,dog,0.1111111111111111,False
+mfcc,cow,hen,0.0137,5,sheep,0.1111111111111111,False
+mfcc,crow,frog,0.0135,5,"hen, rooster",0.2222222222222222,False
+mfcc,dog,hen,0.0086,5,cat,0.1111111111111111,False
+mfcc,frog,crow,0.0135,5,"cat, cow, crow, dog, hen, pig, rooster, sheep",0.8888888888888888,True
+mfcc,hen,dog,0.0086,5,rooster,0.1111111111111111,False
+mfcc,insects,cat,0.0241,6,"cat, cow, crow, dog, frog, hen, pig, rooster, sheep",1.0,
+mfcc,pig,cow,0.0175,3,"cow, sheep",0.2222222222222222,True
+mfcc,rooster,cat,0.0133,5,hen,0.1111111111111111,False
+mfcc,sheep,cow,0.0154,2,cow,0.1111111111111111,True
+vggish,cat,rooster,0.0491,5,dog,0.1111111111111111,False
+vggish,cow,insects,0.1109,6,sheep,0.1111111111111111,False
+vggish,crow,cat,0.0943,5,"hen, rooster",0.2222222222222222,False
+vggish,dog,hen,0.0854,5,cat,0.1111111111111111,False
+vggish,frog,cat,0.1162,5,"cat, cow, crow, dog, hen, pig, rooster, sheep",0.8888888888888888,True
+vggish,hen,cat,0.0544,5,rooster,0.1111111111111111,False
+vggish,insects,cow,0.1109,6,"cat, cow, crow, dog, frog, hen, pig, rooster, sheep",1.0,
+vggish,pig,hen,0.1044,5,"cow, sheep",0.2222222222222222,False
+vggish,rooster,cat,0.0491,5,hen,0.1111111111111111,False
+vggish,sheep,cow,0.1227,2,cow,0.1111111111111111,True
+panns,cat,dog,0.3205,3,dog,0.1111111111111111,True
+panns,cow,pig,0.4243,3,sheep,0.1111111111111111,False
+panns,crow,frog,0.37,5,"hen, rooster",0.2222222222222222,False
+panns,dog,pig,0.3084,4,cat,0.1111111111111111,False
+panns,frog,insects,0.3622,6,"cat, cow, crow, dog, hen, pig, rooster, sheep",0.8888888888888888,False
+panns,hen,rooster,0.0982,0,rooster,0.1111111111111111,True
+panns,insects,frog,0.3622,6,"cat, cow, crow, dog, frog, hen, pig, rooster, sheep",1.0,
+panns,pig,dog,0.3084,4,"cow, sheep",0.2222222222222222,False
+panns,rooster,hen,0.0982,0,hen,0.1111111111111111,True
+panns,sheep,pig,0.4331,3,cow,0.1111111111111111,False
+clap,cat,sheep,0.5484,4,dog,0.1111111111111111,False
+clap,cow,sheep,0.2234,2,sheep,0.1111111111111111,True
+clap,crow,rooster,0.4544,4,"hen, rooster",0.2222222222222222,True
+clap,dog,rooster,0.6096,5,cat,0.1111111111111111,False
+clap,frog,hen,0.5223,5,"cat, cow, crow, dog, hen, pig, rooster, sheep",0.8888888888888888,True
+clap,hen,rooster,0.1418,0,rooster,0.1111111111111111,True
+clap,insects,sheep,0.6599,6,"cat, cow, crow, dog, frog, hen, pig, rooster, sheep",1.0,
+clap,pig,cow,0.398,3,"cow, sheep",0.2222222222222222,True
+clap,rooster,hen,0.1418,0,hen,0.1111111111111111,True
+clap,sheep,cow,0.2234,2,cow,0.1111111111111111,True

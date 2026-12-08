@@ -1,0 +1,6 @@
+path,category,fold,source,recording,phylum,class,order,family,genus,species,audioset_group
+ESC-50/audio/2-134049-A-6.wav,hen,2,esc50,esc50_134049,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/4-234879-A-6.wav,hen,4,esc50,esc50_234879,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/3-134049-A-1.wav,rooster,3,esc50,esc50_134049,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/5-234879-A-1.wav,rooster,5,esc50,esc50_234879,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/5-234879-B-1.wav,rooster,5,esc50,esc50_234879,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock

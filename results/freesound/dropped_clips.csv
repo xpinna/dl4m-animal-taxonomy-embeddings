@@ -1,0 +1,22 @@
+path,category,fold,source,recording,phylum,class,order,family,genus,species,audioset_group
+ESC-50/audio/2-134049-A-6.wav,hen,2,esc50,esc50_134049,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/4-234879-A-6.wav,hen,4,esc50,esc50_234879,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+data/freesound/lion/149190.wav,lion,-1,freesound,x_149190,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/240311.wav,lion,-1,freesound,x_240311,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/277523.wav,lion,-1,freesound,x_277523,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/366671.wav,lion,-1,freesound,x_366671,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/366672.wav,lion,-1,freesound,x_366672,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/398254.wav,lion,-1,freesound,x_398254,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/410343.wav,lion,-1,freesound,x_410343,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/586939.wav,lion,-1,freesound,x_586939,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+ESC-50/audio/3-134049-A-1.wav,rooster,3,esc50,esc50_134049,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/5-234879-A-1.wav,rooster,5,esc50,esc50_234879,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/5-234879-B-1.wav,rooster,5,esc50,esc50_234879,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+data/freesound/tiger/149190.wav,tiger,-1,freesound,x_149190,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/240311.wav,tiger,-1,freesound,x_240311,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/277523.wav,tiger,-1,freesound,x_277523,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/366671.wav,tiger,-1,freesound,x_366671,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/366672.wav,tiger,-1,freesound,x_366672,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/398254.wav,tiger,-1,freesound,x_398254,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/410343.wav,tiger,-1,freesound,x_410343,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/586939.wav,tiger,-1,freesound,x_586939,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild

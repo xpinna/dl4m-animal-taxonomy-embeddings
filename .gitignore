@@ -1,0 +1,8 @@
+ESC-50/
+data/
+results/embedding_cache/
+*.npy
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+taxonomy_results.zip

@@ -1,0 +1,401 @@
+filename,category,own_score,other_animal,other_animal_score,speech_score,music_score,top5_tags,flag_other_animal,flag_speech_music,flag_weak_own,suggested_status
+1-34094-A-5.wav,cat,0.896,Goat,0.008,0.041,0.018,"Cat 0.90; Animal 0.83; Domestic animals, pets 0.76; Meow 0.74; Caterwaul 0.37",False,False,False,ok
+1-34094-B-5.wav,cat,0.914,Growling,0.004,0.019,0.017,"Cat 0.91; Animal 0.88; Domestic animals, pets 0.84; Meow 0.56; Caterwaul 0.42",False,False,False,ok
+1-47819-A-5.wav,cat,0.871,Growling,0.002,0.033,0.029,"Cat 0.87; Animal 0.78; Meow 0.76; Domestic animals, pets 0.74; Inside, small room 0.06",False,False,False,ok
+1-47819-B-5.wav,cat,0.888,Bird,0.002,0.038,0.017,"Cat 0.89; Animal 0.82; Domestic animals, pets 0.77; Meow 0.65; Inside, small room 0.08",False,False,False,ok
+1-47819-C-5.wav,cat,0.916,Growling,0.003,0.029,0.02,"Cat 0.92; Animal 0.86; Domestic animals, pets 0.84; Meow 0.67; Caterwaul 0.17",False,False,False,ok
+1-56380-A-5.wav,cat,0.675,Goat,0.024,0.049,0.032,"Cat 0.68; Animal 0.52; Meow 0.47; Domestic animals, pets 0.45; Caterwaul 0.15",False,False,False,ok
+1-56380-B-5.wav,cat,0.916,Sheep,0.033,0.03,0.026,"Cat 0.92; Meow 0.86; Domestic animals, pets 0.77; Animal 0.70; Caterwaul 0.25",False,False,False,ok
+1-79113-A-5.wav,cat,0.921,Sheep,0.003,0.031,0.036,"Cat 0.92; Domestic animals, pets 0.84; Meow 0.84; Animal 0.78; Caterwaul 0.37",False,False,False,ok
+2-110010-A-5.wav,cat,0.682,Dog,0.007,0.04,0.092,"Cat 0.68; Meow 0.64; Domestic animals, pets 0.58; Animal 0.49; Music 0.09",False,False,False,ok
+2-110011-A-5.wav,cat,0.709,Fowl,0.004,0.033,0.064,"Meow 0.71; Cat 0.64; Domestic animals, pets 0.59; Animal 0.44; Music 0.06",False,False,False,ok
+2-69131-A-5.wav,cat,0.935,Growling,0.004,0.02,0.065,"Cat 0.93; Animal 0.86; Domestic animals, pets 0.83; Meow 0.80; Caterwaul 0.24",False,False,False,ok
+2-69131-B-5.wav,cat,0.87,Dog,0.012,0.066,0.037,"Cat 0.87; Animal 0.75; Domestic animals, pets 0.74; Meow 0.58; Caterwaul 0.48",False,False,False,ok
+2-82274-A-5.wav,cat,0.8,"Neigh, whinny",0.022,0.033,0.022,"Cat 0.80; Animal 0.75; Meow 0.62; Domestic animals, pets 0.61; Purr 0.11",False,False,False,ok
+2-82274-B-5.wav,cat,0.811,Growling,0.011,0.026,0.02,"Cat 0.81; Animal 0.70; Domestic animals, pets 0.66; Meow 0.60; Purr 0.13",False,False,False,ok
+2-83934-A-5.wav,cat,0.71,Goat,0.021,0.167,0.06,"Cat 0.71; Animal 0.65; Domestic animals, pets 0.57; Meow 0.54; Caterwaul 0.21",False,False,False,ok
+2-83934-B-5.wav,cat,0.883,Growling,0.006,0.016,0.021,"Cat 0.88; Animal 0.81; Domestic animals, pets 0.76; Meow 0.69; Caterwaul 0.04",False,False,False,ok
+3-146964-A-5.wav,cat,0.866,Growling,0.019,0.034,0.019,"Cat 0.87; Animal 0.83; Domestic animals, pets 0.78; Caterwaul 0.59; Meow 0.23",False,False,False,ok
+3-146965-A-5.wav,cat,0.923,Growling,0.015,0.018,0.017,"Cat 0.92; Animal 0.89; Domestic animals, pets 0.85; Caterwaul 0.54; Meow 0.30",False,False,False,ok
+3-146972-A-5.wav,cat,0.874,Growling,0.039,0.036,0.017,"Cat 0.87; Domestic animals, pets 0.80; Animal 0.79; Caterwaul 0.70; Meow 0.51",False,False,False,ok
+3-95694-A-5.wav,cat,0.879,Growling,0.02,0.038,0.014,"Cat 0.88; Animal 0.80; Domestic animals, pets 0.76; Meow 0.65; Inside, small room 0.12",False,False,False,ok
+3-95695-A-5.wav,cat,0.844,Dog,0.012,0.053,0.055,"Cat 0.84; Animal 0.74; Domestic animals, pets 0.71; Meow 0.61; Caterwaul 0.12",False,False,False,ok
+3-95695-B-5.wav,cat,0.901,Growling,0.01,0.044,0.042,"Cat 0.90; Animal 0.83; Domestic animals, pets 0.78; Meow 0.66; Caterwaul 0.11",False,False,False,ok
+3-95697-A-5.wav,cat,0.847,Growling,0.003,0.019,0.023,"Cat 0.85; Domestic animals, pets 0.76; Meow 0.75; Animal 0.63; Caterwaul 0.12",False,False,False,ok
+3-95698-A-5.wav,cat,0.863,Fowl,0.006,0.131,0.018,"Cat 0.86; Domestic animals, pets 0.85; Meow 0.75; Animal 0.72; Caterwaul 0.17",False,False,False,ok
+4-120160-A-5.wav,cat,0.914,"Roaring cats (lions, tigers)",0.008,0.014,0.013,"Cat 0.91; Domestic animals, pets 0.86; Animal 0.82; Meow 0.67; Caterwaul 0.59",False,False,False,ok
+4-133047-A-5.wav,cat,0.879,Growling,0.028,0.015,0.022,"Cat 0.88; Animal 0.84; Domestic animals, pets 0.78; Meow 0.45; Caterwaul 0.10",False,False,False,ok
+4-133047-B-5.wav,cat,0.751,Dog,0.113,0.042,0.02,"Animal 0.83; Domestic animals, pets 0.80; Cat 0.75; Caterwaul 0.23; Dog 0.11",False,False,False,ok
+4-133047-C-5.wav,cat,0.82,Growling,0.013,0.027,0.018,"Cat 0.82; Animal 0.75; Domestic animals, pets 0.71; Meow 0.46; Caterwaul 0.11",False,False,False,ok
+4-149940-A-5.wav,cat,0.848,Growling,0.023,0.081,0.019,"Cat 0.85; Animal 0.82; Domestic animals, pets 0.82; Caterwaul 0.31; Meow 0.28",False,False,False,ok
+4-149940-B-5.wav,cat,0.812,Growling,0.008,0.03,0.015,"Cat 0.81; Animal 0.77; Domestic animals, pets 0.66; Meow 0.53; Inside, small room 0.08",False,False,False,ok
+4-161303-A-5.wav,cat,0.773,Growling,0.005,0.02,0.039,"Cat 0.77; Meow 0.76; Animal 0.61; Domestic animals, pets 0.57; Inside, small room 0.05",False,False,False,ok
+4-161303-B-5.wav,cat,0.843,Fowl,0.003,0.022,0.049,"Meow 0.84; Cat 0.82; Domestic animals, pets 0.69; Animal 0.56; Music 0.05",False,False,False,ok
+5-169983-A-5.wav,cat,0.851,Bird,0.003,0.063,0.022,"Cat 0.85; Animal 0.82; Domestic animals, pets 0.76; Meow 0.68; Speech 0.06",False,False,False,ok
+5-172299-A-5.wav,cat,0.847,Dog,0.004,0.116,0.058,"Cat 0.85; Animal 0.78; Meow 0.78; Domestic animals, pets 0.76; Caterwaul 0.17",False,False,False,ok
+5-172639-A-5.wav,cat,0.736,"Roaring cats (lions, tigers)",0.026,0.116,0.048,"Cat 0.74; Animal 0.71; Domestic animals, pets 0.53; Meow 0.48; Speech 0.12",False,False,False,ok
+5-177614-A-5.wav,cat,0.922,Growling,0.002,0.02,0.016,"Cat 0.92; Domestic animals, pets 0.87; Animal 0.83; Meow 0.82; Caterwaul 0.17",False,False,False,ok
+5-214759-A-5.wav,cat,0.78,Growling,0.008,0.021,0.015,"Cat 0.78; Animal 0.70; Domestic animals, pets 0.60; Meow 0.57; Inside, small room 0.08",False,False,False,ok
+5-214759-B-5.wav,cat,0.9,Growling,0.004,0.013,0.014,"Cat 0.90; Animal 0.83; Domestic animals, pets 0.73; Meow 0.70; Inside, small room 0.05",False,False,False,ok
+5-256452-A-5.wav,cat,0.849,"Roaring cats (lions, tigers)",0.003,0.026,0.039,"Cat 0.85; Domestic animals, pets 0.80; Meow 0.78; Animal 0.65; Caterwaul 0.13",False,False,False,ok
+5-259169-A-5.wav,cat,0.742,Cluck,0.006,0.031,0.069,"Cat 0.74; Meow 0.72; Domestic animals, pets 0.70; Animal 0.57; Caterwaul 0.08",False,False,False,ok
+1-16568-A-3.wav,cow,0.907,Cat,0.004,0.011,0.026,"Moo 0.91; Cattle, bovinae 0.88; Livestock, farm animals, working animals 0.86; Music 0.03; Inside, small room 0.01",False,False,False,ok
+1-202111-A-3.wav,cow,0.852,"Roaring cats (lions, tigers)",0.016,0.014,0.027,"Cattle, bovinae 0.85; Moo 0.83; Livestock, farm animals, working animals 0.82; Animal 0.05; Music 0.03",False,False,False,ok
+1-58277-A-3.wav,cow,0.539,Bleat,0.013,0.012,0.046,"Livestock, farm animals, working animals 0.59; Cattle, bovinae 0.54; Moo 0.53; Music 0.05; Vehicle 0.04",False,False,False,ok
+1-69422-A-3.wav,cow,0.697,"Roaring cats (lions, tigers)",0.004,0.009,0.03,"Livestock, farm animals, working animals 0.71; Cattle, bovinae 0.70; Moo 0.64; Whale vocalization 0.12; Animal 0.04",False,False,False,ok
+1-69641-A-3.wav,cow,0.864,Cat,0.003,0.022,0.023,"Cattle, bovinae 0.86; Moo 0.83; Livestock, farm animals, working animals 0.80; Gasp 0.11; Sneeze 0.09",False,False,False,ok
+1-77160-A-3.wav,cow,0.883,Cricket,0.002,0.029,0.03,"Cattle, bovinae 0.88; Moo 0.88; Livestock, farm animals, working animals 0.83; Music 0.03; Speech 0.03",False,False,False,ok
+1-77241-A-3.wav,cow,0.741,Insect,0.007,0.014,0.028,"Livestock, farm animals, working animals 0.79; Moo 0.74; Cattle, bovinae 0.71; Foghorn 0.04; Vehicle 0.04",False,False,False,ok
+1-81269-A-3.wav,cow,0.772,Howl,0.016,0.023,0.04,"Moo 0.77; Livestock, farm animals, working animals 0.76; Cattle, bovinae 0.72; Whale vocalization 0.11; Animal 0.06",False,False,False,ok
+2-103423-A-3.wav,cow,0.888,Insect,0.002,0.009,0.022,"Livestock, farm animals, working animals 0.92; Moo 0.89; Cattle, bovinae 0.86; Music 0.02; Vehicle 0.02",False,False,False,ok
+2-103424-A-3.wav,cow,0.905,Cat,0.002,0.008,0.018,"Livestock, farm animals, working animals 0.93; Moo 0.90; Cattle, bovinae 0.88; Music 0.02; Inside, small room 0.01",False,False,False,ok
+2-103426-A-3.wav,cow,0.292,Insect,0.004,0.013,0.021,"Livestock, farm animals, working animals 0.36; Cattle, bovinae 0.29; Moo 0.27; Vehicle 0.21; Car 0.10",False,False,False,ok
+2-103427-A-3.wav,cow,0.917,Cricket,0.003,0.006,0.021,"Livestock, farm animals, working animals 0.94; Moo 0.92; Cattle, bovinae 0.90; Music 0.02; Inside, small room 0.01",False,False,False,ok
+2-103428-A-3.wav,cow,0.686,Fowl,0.004,0.009,0.01,"Livestock, farm animals, working animals 0.82; Moo 0.69; Cattle, bovinae 0.68; Vehicle 0.07; Car 0.04",False,False,False,ok
+2-104877-A-3.wav,cow,0.899,Dog,0.015,0.171,0.025,"Livestock, farm animals, working animals 0.90; Cattle, bovinae 0.90; Moo 0.89; Speech 0.17; Animal 0.08",False,False,False,ok
+2-117795-A-3.wav,cow,0.837,Cat,0.003,0.022,0.021,"Livestock, farm animals, working animals 0.84; Moo 0.84; Cattle, bovinae 0.83; Vehicle 0.06; Car 0.03",False,False,False,ok
+2-117795-B-3.wav,cow,0.842,Sheep,0.004,0.023,0.056,"Moo 0.84; Cattle, bovinae 0.83; Livestock, farm animals, working animals 0.83; Music 0.06; Speech 0.02",False,False,False,ok
+3-124376-A-3.wav,cow,0.886,Cat,0.009,0.013,0.015,"Cattle, bovinae 0.89; Cowbell 0.87; Livestock, farm animals, working animals 0.86; Moo 0.79; Music 0.01",False,False,False,ok
+3-124376-B-3.wav,cow,0.898,Cat,0.006,0.007,0.016,"Cattle, bovinae 0.90; Cowbell 0.85; Moo 0.82; Livestock, farm animals, working animals 0.80; Music 0.02",False,False,False,ok
+3-126358-A-3.wav,cow,0.849,Cricket,0.003,0.016,0.019,"Livestock, farm animals, working animals 0.89; Moo 0.85; Cattle, bovinae 0.84; Music 0.02; Speech 0.02",False,False,False,ok
+3-126358-B-3.wav,cow,0.833,"Roaring cats (lions, tigers)",0.004,0.03,0.021,"Livestock, farm animals, working animals 0.84; Moo 0.83; Cattle, bovinae 0.82; Vehicle 0.05; Speech 0.03",False,False,False,ok
+3-152039-A-3.wav,cow,0.7,Sheep,0.007,0.392,0.039,"Cattle, bovinae 0.70; Moo 0.68; Livestock, farm animals, working animals 0.63; Speech 0.39; Vehicle 0.09",False,True,False,listen: speech/music
+3-152039-B-3.wav,cow,0.833,Fowl,0.011,0.129,0.034,"Cattle, bovinae 0.83; Moo 0.82; Livestock, farm animals, working animals 0.81; Shofar 0.41; Wind instrument, woodwind instrument 0.35",False,False,False,ok
+3-160993-A-3.wav,cow,0.748,Cat,0.002,0.048,0.016,"Livestock, farm animals, working animals 0.76; Moo 0.75; Cattle, bovinae 0.72; Civil defense siren 0.08; Siren 0.05",False,False,False,ok
+3-163727-A-3.wav,cow,0.779,Cricket,0.055,0.015,0.039,"Moo 0.78; Cattle, bovinae 0.77; Livestock, farm animals, working animals 0.71; Cricket 0.05; Music 0.04",False,False,False,ok
+4-174860-A-3.wav,cow,0.835,"Roaring cats (lions, tigers)",0.022,0.188,0.024,"Livestock, farm animals, working animals 0.86; Cattle, bovinae 0.83; Moo 0.83; Speech 0.19; Animal 0.08",False,False,False,ok
+4-174860-B-3.wav,cow,0.859,"Roaring cats (lions, tigers)",0.015,0.028,0.07,"Moo 0.86; Livestock, farm animals, working animals 0.85; Cattle, bovinae 0.84; Music 0.07; Animal 0.07",False,False,False,ok
+4-181955-A-3.wav,cow,0.876,Cat,0.003,0.037,0.025,"Moo 0.88; Livestock, farm animals, working animals 0.86; Cattle, bovinae 0.86; Speech 0.04; Music 0.02",False,False,False,ok
+4-181955-B-3.wav,cow,0.734,Insect,0.009,0.036,0.04,"Moo 0.73; Cattle, bovinae 0.72; Livestock, farm animals, working animals 0.67; Music 0.04; Vehicle 0.04",False,False,False,ok
+4-181955-C-3.wav,cow,0.883,Cricket,0.005,0.06,0.021,"Moo 0.88; Livestock, farm animals, working animals 0.88; Cattle, bovinae 0.88; Speech 0.06; Vehicle 0.03",False,False,False,ok
+4-213915-A-3.wav,cow,0.718,Insect,0.003,0.022,0.024,"Livestock, farm animals, working animals 0.77; Moo 0.72; Cattle, bovinae 0.71; Vehicle 0.12; Car 0.05",False,False,False,ok
+4-213915-B-3.wav,cow,0.853,Insect,0.003,0.025,0.02,"Moo 0.85; Livestock, farm animals, working animals 0.85; Cattle, bovinae 0.84; Vehicle 0.12; Car 0.05",False,False,False,ok
+4-213915-C-3.wav,cow,0.79,Cricket,0.001,0.011,0.013,"Livestock, farm animals, working animals 0.87; Cattle, bovinae 0.79; Moo 0.78; Vehicle 0.08; Car 0.03",False,False,False,ok
+5-194899-A-3.wav,cow,0.897,"Roaring cats (lions, tigers)",0.004,0.011,0.028,"Cattle, bovinae 0.90; Moo 0.89; Livestock, farm animals, working animals 0.89; Music 0.03; Animal 0.02",False,False,False,ok
+5-194899-B-3.wav,cow,0.868,Cricket,0.003,0.019,0.028,"Moo 0.87; Cattle, bovinae 0.85; Livestock, farm animals, working animals 0.81; Music 0.03; Speech 0.02",False,False,False,ok
+5-194899-C-3.wav,cow,0.834,"Roaring cats (lions, tigers)",0.017,0.017,0.028,"Cattle, bovinae 0.83; Moo 0.81; Livestock, farm animals, working animals 0.79; Animal 0.09; Roar 0.05",False,False,False,ok
+5-194899-D-3.wav,cow,0.932,Cricket,0.005,0.006,0.014,"Moo 0.93; Livestock, farm animals, working animals 0.92; Cattle, bovinae 0.92; Music 0.01; Cowbell 0.01",False,False,False,ok
+5-202795-A-3.wav,cow,0.822,"Roaring cats (lions, tigers)",0.012,0.02,0.042,"Cattle, bovinae 0.82; Moo 0.82; Livestock, farm animals, working animals 0.77; Music 0.04; Animal 0.04",False,False,False,ok
+5-242492-A-3.wav,cow,0.769,Bleat,0.005,0.022,0.04,"Livestock, farm animals, working animals 0.77; Cattle, bovinae 0.77; Moo 0.77; Music 0.04; Speech 0.02",False,False,False,ok
+5-253085-A-3.wav,cow,0.836,Cat,0.003,0.019,0.04,"Moo 0.84; Cattle, bovinae 0.79; Livestock, farm animals, working animals 0.74; Music 0.04; Speech 0.02",False,False,False,ok
+5-253085-B-3.wav,cow,0.936,Cricket,0.003,0.006,0.012,"Moo 0.94; Livestock, farm animals, working animals 0.92; Cattle, bovinae 0.92; Music 0.01; Speech 0.01",False,False,False,ok
+1-103298-A-9.wav,crow,0.857,"Pigeon, dove",0.005,0.019,0.012,"Crow 0.86; Caw 0.54; Bird 0.41; Animal 0.23; Outside, rural or natural 0.05",False,False,False,ok
+1-39835-A-9.wav,crow,0.903,"Pigeon, dove",0.002,0.026,0.013,Crow 0.90; Caw 0.63; Bird 0.29; Animal 0.14; Speech 0.03,False,False,False,ok
+1-39835-B-9.wav,crow,0.922,"Pigeon, dove",0.002,0.026,0.019,Crow 0.92; Caw 0.66; Bird 0.24; Animal 0.11; Speech 0.03,False,False,False,ok
+1-56233-A-9.wav,crow,0.813,"Pigeon, dove",0.005,0.021,0.014,Crow 0.81; Caw 0.62; Bird 0.21; Animal 0.18; Speech 0.02,False,False,False,ok
+1-56234-A-9.wav,crow,0.858,"Pigeon, dove",0.002,0.015,0.016,Caw 0.86; Crow 0.85; Animal 0.43; Bird 0.02; Music 0.02,False,False,False,ok
+1-75162-A-9.wav,crow,0.852,"Chicken, rooster",0.004,0.015,0.016,Crow 0.85; Caw 0.85; Animal 0.32; Bird 0.03; Music 0.02,False,False,False,ok
+1-96950-A-9.wav,crow,0.824,Owl,0.006,0.026,0.013,Crow 0.82; Caw 0.75; Animal 0.28; Bird 0.14; Speech 0.03,False,False,False,ok
+1-96950-B-9.wav,crow,0.831,"Pigeon, dove",0.002,0.019,0.014,Crow 0.83; Caw 0.61; Bird 0.20; Animal 0.13; Speech 0.02,False,False,False,ok
+2-108763-A-9.wav,crow,0.583,Owl,0.044,0.043,0.021,"Crow 0.58; Caw 0.50; Animal 0.19; Bird 0.16; Outside, rural or natural 0.07",False,False,False,ok
+2-108766-A-9.wav,crow,0.896,"Pigeon, dove",0.003,0.019,0.015,Crow 0.90; Caw 0.76; Animal 0.23; Bird 0.13; Speech 0.02,False,False,False,ok
+2-108767-A-9.wav,crow,0.81,Duck,0.014,0.022,0.013,Crow 0.81; Caw 0.66; Animal 0.34; Bird 0.15; Vehicle 0.03,False,False,False,ok
+2-108767-B-9.wav,crow,0.705,Owl,0.052,0.024,0.015,Crow 0.71; Caw 0.60; Animal 0.24; Bird 0.17; Vehicle 0.08,False,False,False,ok
+2-108767-C-9.wav,crow,0.756,Owl,0.343,0.018,0.009,Crow 0.76; Caw 0.55; Owl 0.34; Animal 0.29; Bird 0.24,True,False,False,listen: other animal
+2-109231-A-9.wav,crow,0.722,Owl,0.014,0.03,0.027,"Crow 0.72; Caw 0.61; Animal 0.24; Bird 0.15; Outside, rural or natural 0.05",False,False,False,ok
+2-109231-B-9.wav,crow,0.903,"Pigeon, dove",0.005,0.091,0.023,Crow 0.90; Caw 0.86; Animal 0.39; Machine gun 0.14; Bird 0.10,False,False,False,ok
+2-109231-C-9.wav,crow,0.652,Quack,0.015,0.046,0.019,Crow 0.65; Caw 0.50; Animal 0.34; Bird 0.11; Speech 0.05,False,False,False,ok
+3-112397-A-9.wav,crow,0.597,Duck,0.056,0.045,0.024,Crow 0.60; Caw 0.48; Animal 0.40; Bird 0.17; Duck 0.06,False,False,False,ok
+3-117293-A-9.wav,crow,0.744,Turkey,0.005,0.027,0.013,"Crow 0.74; Caw 0.65; Animal 0.49; Bird 0.16; Outside, rural or natural 0.07",False,False,False,ok
+3-121348-A-9.wav,crow,0.869,Cat,0.003,0.019,0.028,Caw 0.87; Crow 0.83; Animal 0.49; Music 0.03; Speech 0.02,False,False,False,ok
+3-124925-A-9.wav,crow,0.857,"Chicken, rooster",0.004,0.019,0.032,Caw 0.86; Crow 0.84; Animal 0.30; Music 0.03; Bird 0.02,False,False,False,ok
+3-127890-A-9.wav,crow,0.856,"Pigeon, dove",0.002,0.034,0.01,Crow 0.86; Caw 0.71; Animal 0.20; Bird 0.07; Speech 0.03,False,False,False,ok
+3-127890-B-9.wav,crow,0.879,"Chicken, rooster",0.008,0.029,0.015,Crow 0.88; Caw 0.72; Animal 0.40; Bird 0.09; Speech 0.03,False,False,False,ok
+3-127890-C-9.wav,crow,0.887,Horse,0.002,0.029,0.012,Crow 0.89; Caw 0.76; Animal 0.37; Bird 0.07; Speech 0.03,False,False,False,ok
+3-129264-A-9.wav,crow,0.147,Quack,0.679,0.073,0.009,Quack 0.68; Duck 0.45; Animal 0.39; Crow 0.15; Caw 0.10,True,False,False,listen: other animal
+4-136381-A-9.wav,crow,0.889,Cat,0.001,0.019,0.031,Caw 0.89; Crow 0.84; Animal 0.48; Music 0.03; Speech 0.02,False,False,False,ok
+4-138344-A-9.wav,crow,0.831,Fowl,0.002,0.027,0.013,"Crow 0.83; Caw 0.73; Animal 0.36; Bird 0.20; Outside, rural or natural 0.05",False,False,False,ok
+4-145081-A-9.wav,crow,0.883,"Pigeon, dove",0.002,0.019,0.01,"Crow 0.88; Caw 0.77; Animal 0.44; Bird 0.20; Outside, rural or natural 0.06",False,False,False,ok
+4-156227-A-9.wav,crow,0.863,Cat,0.003,0.02,0.012,Crow 0.86; Caw 0.75; Animal 0.34; Bird 0.11; Speech 0.02,False,False,False,ok
+4-159426-A-9.wav,crow,0.889,"Chicken, rooster",0.003,0.022,0.021,Caw 0.89; Crow 0.87; Animal 0.49; Speech 0.02; Music 0.02,False,False,False,ok
+4-173865-A-9.wav,crow,0.862,"Pigeon, dove",0.004,0.031,0.021,"Crow 0.86; Caw 0.69; Bird 0.30; Animal 0.28; Outside, rural or natural 0.05",False,False,False,ok
+4-173865-B-9.wav,crow,0.718,Insect,0.012,0.025,0.012,"Crow 0.72; Caw 0.63; Animal 0.48; Bird 0.28; Chirp, tweet 0.11",False,False,False,ok
+4-188287-A-9.wav,crow,0.812,"Pigeon, dove",0.003,0.023,0.011,Crow 0.81; Caw 0.78; Animal 0.21; Bird 0.06; Speech 0.02,False,False,False,ok
+5-213836-A-9.wav,crow,0.869,"Pigeon, dove",0.002,0.015,0.008,Crow 0.87; Caw 0.71; Animal 0.23; Bird 0.08; Speech 0.01,False,False,False,ok
+5-213836-B-9.wav,crow,0.86,"Pigeon, dove",0.004,0.03,0.014,Crow 0.86; Caw 0.59; Animal 0.17; Bird 0.16; Speech 0.03,False,False,False,ok
+5-213836-C-9.wav,crow,0.761,"Chicken, rooster",0.006,0.039,0.021,Crow 0.76; Caw 0.60; Animal 0.24; Bird 0.08; Speech 0.04,False,False,False,ok
+5-213836-D-9.wav,crow,0.818,"Chicken, rooster",0.002,0.02,0.01,Crow 0.82; Caw 0.56; Animal 0.16; Bird 0.12; Speech 0.02,False,False,False,ok
+5-214869-A-9.wav,crow,0.843,"Pigeon, dove",0.005,0.039,0.012,Crow 0.84; Caw 0.73; Animal 0.45; Bird 0.15; Speech 0.04,False,False,False,ok
+5-222041-A-9.wav,crow,0.904,"Pigeon, dove",0.004,0.031,0.014,"Crow 0.90; Caw 0.81; Animal 0.56; Bird 0.11; Outside, rural or natural 0.05",False,False,False,ok
+5-242711-A-9.wav,crow,0.844,"Pigeon, dove",0.008,0.025,0.014,"Crow 0.84; Caw 0.67; Animal 0.31; Bird 0.24; Outside, rural or natural 0.04",False,False,False,ok
+5-261325-A-9.wav,crow,0.907,"Pigeon, dove",0.004,0.266,0.016,Crow 0.91; Caw 0.68; Animal 0.34; Bird 0.34; Speech 0.27,False,False,False,ok
+1-100032-A-0.wav,dog,0.002,Bird,0.005,0.052,0.12,"Silence 0.31; Music 0.12; Vehicle 0.06; Speech 0.05; Inside, small room 0.03",False,False,True,listen: target faint
+1-110389-A-0.wav,dog,0.011,Bird,0.006,0.042,0.121,"Silence 0.19; Music 0.12; Speech 0.04; Vehicle 0.04; Inside, small room 0.03",False,False,True,listen: target faint
+1-30226-A-0.wav,dog,0.378,Horse,0.028,0.095,0.023,"Animal 0.47; Dog 0.38; Domestic animals, pets 0.28; Bow-wow 0.28; Bark 0.13",False,False,False,ok
+1-30344-A-0.wav,dog,0.667,Bird,0.019,0.045,0.04,"Dog 0.67; Animal 0.63; Domestic animals, pets 0.58; Bark 0.54; Bow-wow 0.42",False,False,False,ok
+1-32318-A-0.wav,dog,0.752,Pig,0.014,0.118,0.028,"Dog 0.75; Animal 0.75; Domestic animals, pets 0.65; Bow-wow 0.51; Bark 0.43",False,False,False,ok
+1-59513-A-0.wav,dog,0.733,Bird,0.012,0.069,0.033,"Dog 0.73; Animal 0.72; Domestic animals, pets 0.62; Bark 0.50; Bow-wow 0.49",False,False,False,ok
+1-85362-A-0.wav,dog,0.669,Bird,0.01,0.653,0.039,"Dog 0.67; Animal 0.66; Speech 0.65; Domestic animals, pets 0.56; Bow-wow 0.56",False,True,False,listen: speech/music
+1-97392-A-0.wav,dog,0.661,Cat,0.004,0.029,0.048,"Dog 0.66; Animal 0.64; Domestic animals, pets 0.61; Bark 0.43; Bow-wow 0.36",False,False,False,ok
+2-114280-A-0.wav,dog,0.607,Bird,0.007,0.035,0.036,"Dog 0.61; Animal 0.60; Bark 0.56; Domestic animals, pets 0.44; Bow-wow 0.41",False,False,False,ok
+2-114587-A-0.wav,dog,0.83,Bird,0.009,0.052,0.034,"Animal 0.83; Dog 0.83; Domestic animals, pets 0.75; Bark 0.54; Bow-wow 0.47",False,False,False,ok
+2-116400-A-0.wav,dog,0.636,Bird,0.015,0.039,0.039,"Dog 0.64; Animal 0.60; Domestic animals, pets 0.53; Bark 0.45; Bow-wow 0.32",False,False,False,ok
+2-117271-A-0.wav,dog,0.742,Cat,0.011,0.059,0.044,"Dog 0.74; Animal 0.71; Domestic animals, pets 0.65; Bow-wow 0.53; Bark 0.36",False,False,False,ok
+2-118072-A-0.wav,dog,0.291,Bird,0.013,0.037,0.054,"Dog 0.29; Domestic animals, pets 0.24; Animal 0.23; Bow-wow 0.19; Bark 0.17",False,False,False,ok
+2-118964-A-0.wav,dog,0.628,Cat,0.002,0.038,0.042,"Dog 0.63; Animal 0.58; Domestic animals, pets 0.57; Bow-wow 0.43; Bark 0.35",False,False,False,ok
+2-122104-A-0.wav,dog,0.682,Bird,0.015,0.043,0.029,"Dog 0.68; Animal 0.64; Domestic animals, pets 0.56; Bark 0.53; Bow-wow 0.49",False,False,False,ok
+2-122104-B-0.wav,dog,0.682,Bird,0.009,0.052,0.026,"Dog 0.68; Animal 0.65; Domestic animals, pets 0.58; Bark 0.56; Bow-wow 0.54",False,False,False,ok
+3-136288-A-0.wav,dog,0.45,Bird,0.055,0.079,0.041,"Bow-wow 0.45; Animal 0.42; Dog 0.36; Domestic animals, pets 0.35; Yip 0.15",False,False,False,ok
+3-144028-A-0.wav,dog,0.771,Bird,0.019,0.049,0.054,"Animal 0.77; Dog 0.77; Domestic animals, pets 0.71; Bow-wow 0.54; Bark 0.49",False,False,False,ok
+3-155312-A-0.wav,dog,0.821,Bird,0.008,0.049,0.062,"Animal 0.83; Dog 0.82; Domestic animals, pets 0.72; Bark 0.63; Bow-wow 0.41",False,False,False,ok
+3-157695-A-0.wav,dog,0.769,Bird,0.031,0.06,0.029,"Animal 0.79; Dog 0.77; Domestic animals, pets 0.63; Bow-wow 0.46; Bark 0.35",False,False,False,ok
+3-163459-A-0.wav,dog,0.246,Bird,0.022,0.029,0.046,"Dog 0.25; Animal 0.22; Domestic animals, pets 0.22; Bow-wow 0.17; Bark 0.15",False,False,False,ok
+3-170015-A-0.wav,dog,0.635,Cat,0.007,0.683,0.039,"Speech 0.68; Domestic animals, pets 0.67; Dog 0.64; Animal 0.63; Bow-wow 0.42",False,True,False,listen: speech/music
+3-180256-A-0.wav,dog,0.555,Bird,0.004,0.035,0.03,"Dog 0.55; Animal 0.47; Bark 0.42; Domestic animals, pets 0.39; Bow-wow 0.31",False,False,False,ok
+3-180977-A-0.wav,dog,0.768,Bird,0.005,0.037,0.027,"Animal 0.78; Dog 0.77; Domestic animals, pets 0.69; Bark 0.53; Bow-wow 0.33",False,False,False,ok
+4-182395-A-0.wav,dog,0.007,Cat,0.006,0.037,0.07,Silence 0.19; Music 0.07; Plop 0.05; Vehicle 0.05; Speech 0.04,False,False,True,listen: target faint
+4-183992-A-0.wav,dog,0.678,Bird,0.018,0.042,0.025,"Animal 0.68; Dog 0.68; Domestic animals, pets 0.60; Bark 0.47; Bow-wow 0.40",False,False,False,ok
+4-184575-A-0.wav,dog,0.713,Pig,0.028,0.069,0.037,"Animal 0.72; Dog 0.71; Domestic animals, pets 0.59; Bark 0.47; Bow-wow 0.47",False,False,False,ok
+4-191687-A-0.wav,dog,0.681,Bird,0.011,0.044,0.042,"Dog 0.68; Animal 0.67; Bark 0.64; Domestic animals, pets 0.54; Bow-wow 0.36",False,False,False,ok
+4-192236-A-0.wav,dog,0.852,Bird,0.013,0.024,0.028,"Dog 0.85; Animal 0.85; Domestic animals, pets 0.76; Bark 0.75; Bow-wow 0.33",False,False,False,ok
+4-194754-A-0.wav,dog,0.61,Bird,0.011,0.069,0.024,"Animal 0.62; Dog 0.61; Domestic animals, pets 0.49; Bow-wow 0.48; Bark 0.41",False,False,False,ok
+4-199261-A-0.wav,dog,0.789,Bird,0.013,0.056,0.03,"Dog 0.79; Animal 0.78; Domestic animals, pets 0.69; Bow-wow 0.55; Bark 0.52",False,False,False,ok
+4-207124-A-0.wav,dog,0.841,Bird,0.004,0.02,0.03,"Dog 0.84; Animal 0.81; Domestic animals, pets 0.69; Bark 0.53; Bow-wow 0.39",False,False,False,ok
+5-203128-A-0.wav,dog,0.844,Purr,0.009,0.023,0.027,"Dog 0.84; Animal 0.81; Bark 0.76; Domestic animals, pets 0.70; Growling 0.46",False,False,False,ok
+5-203128-B-0.wav,dog,0.563,Pig,0.025,0.061,0.031,"Animal 0.57; Dog 0.56; Domestic animals, pets 0.45; Bow-wow 0.39; Bark 0.35",False,False,False,ok
+5-208030-A-0.wav,dog,0.826,Bird,0.006,0.037,0.031,"Animal 0.88; Dog 0.83; Domestic animals, pets 0.78; Bark 0.65; Bow-wow 0.36",False,False,False,ok
+5-212454-A-0.wav,dog,0.706,Bird,0.013,0.049,0.043,"Dog 0.71; Animal 0.67; Domestic animals, pets 0.57; Bow-wow 0.54; Bark 0.52",False,False,False,ok
+5-213855-A-0.wav,dog,0.687,Bird,0.026,0.16,0.029,"Animal 0.70; Dog 0.69; Bow-wow 0.64; Domestic animals, pets 0.60; Bark 0.38",False,False,False,ok
+5-217158-A-0.wav,dog,0.591,Bird,0.011,0.06,0.052,"Animal 0.60; Bow-wow 0.59; Dog 0.58; Domestic animals, pets 0.49; Bark 0.37",False,False,False,ok
+5-231762-A-0.wav,dog,0.62,Cat,0.012,0.028,0.063,"Dog 0.62; Domestic animals, pets 0.54; Animal 0.50; Bow-wow 0.38; Bark 0.22",False,False,False,ok
+5-9032-A-0.wav,dog,0.619,Cat,0.138,0.015,0.035,"Domestic animals, pets 0.76; Animal 0.75; Dog 0.62; Whimper (dog) 0.24; Yip 0.19",False,False,False,ok
+1-15689-A-4.wav,frog,0.9,Horse,0.001,0.004,0.013,"Frog 0.90; Croak 0.89; Music 0.01; Animal 0.01; Inside, small room 0.01",False,False,False,ok
+1-15689-B-4.wav,frog,0.908,Dog,0.001,0.005,0.015,"Frog 0.91; Croak 0.89; Music 0.02; Animal 0.01; Inside, small room 0.01",False,False,False,ok
+1-17970-A-4.wav,frog,0.862,Owl,0.021,0.053,0.017,"Frog 0.86; Croak 0.62; Animal 0.13; Speech 0.05; Domestic animals, pets 0.02",False,False,False,ok
+1-18755-A-4.wav,frog,0.968,Caw,0.001,0.006,0.003,Frog 0.97; Croak 0.95; Animal 0.02; Speech 0.01; Music 0.00,False,False,False,ok
+1-18755-B-4.wav,frog,0.906,Horse,0.001,0.009,0.01,Frog 0.91; Croak 0.84; Animal 0.04; Music 0.01; Speech 0.01,False,False,False,ok
+1-18757-A-4.wav,frog,0.887,Bird,0.044,0.019,0.008,Frog 0.89; Croak 0.69; Animal 0.15; Bird 0.04; Duck 0.02,False,False,False,ok
+1-31836-A-4.wav,frog,0.798,Bird,0.103,0.039,0.018,"Frog 0.80; Croak 0.28; Animal 0.16; Bird 0.10; Outside, rural or natural 0.04",False,False,False,ok
+1-31836-B-4.wav,frog,0.927,Bird,0.012,0.015,0.01,"Frog 0.93; Croak 0.66; Animal 0.06; Outside, rural or natural 0.04; Vehicle 0.02",False,False,False,ok
+2-32515-A-4.wav,frog,0.941,Dog,0.002,0.025,0.028,Frog 0.94; Croak 0.92; Music 0.03; Speech 0.02; Animal 0.01,False,False,False,ok
+2-32515-B-4.wav,frog,0.961,Owl,0.001,0.012,0.023,Frog 0.96; Croak 0.93; Vehicle 0.04; Music 0.02; Car 0.02,False,False,False,ok
+2-32515-C-4.wav,frog,0.92,Dog,0.003,0.017,0.022,Frog 0.92; Croak 0.91; Music 0.02; Speech 0.02; Animal 0.02,False,False,False,ok
+2-32515-D-4.wav,frog,0.917,Dog,0.003,0.017,0.036,Frog 0.92; Croak 0.90; Music 0.04; Speech 0.02; Animal 0.01,False,False,False,ok
+2-32834-A-4.wav,frog,0.921,Dog,0.005,0.021,0.049,Frog 0.92; Croak 0.91; Music 0.05; Animal 0.02; Speech 0.02,False,False,False,ok
+2-52085-A-4.wav,frog,0.911,Dog,0.003,0.014,0.024,Croak 0.91; Frog 0.89; Music 0.02; Speech 0.01; Vehicle 0.01,False,False,False,ok
+2-52085-B-4.wav,frog,0.892,Dog,0.003,0.014,0.031,Croak 0.89; Frog 0.88; Music 0.03; Speech 0.01; Animal 0.01,False,False,False,ok
+2-52789-A-4.wav,frog,0.021,Cat,0.13,0.751,0.043,"Speech 0.75; Animal 0.39; Domestic animals, pets 0.16; Vehicle 0.16; Cat 0.13",False,True,True,listen: speech/music
+3-102908-A-4.wav,frog,0.89,Bird,0.044,0.008,0.014,Frog 0.89; Croak 0.54; Animal 0.12; Bird 0.04; Pour 0.03,False,False,False,ok
+3-70962-A-4.wav,frog,0.937,Bird,0.012,0.133,0.007,"Frog 0.94; Croak 0.58; Animal 0.14; Speech 0.13; Domestic animals, pets 0.01",False,False,False,ok
+3-70962-B-4.wav,frog,0.965,Insect,0.006,0.275,0.011,Frog 0.97; Croak 0.72; Speech 0.28; Animal 0.05; Radio 0.02,False,False,False,ok
+3-70962-C-4.wav,frog,0.938,Dog,0.002,0.021,0.015,Frog 0.94; Croak 0.82; Animal 0.05; Speech 0.02; Music 0.02,False,False,False,ok
+3-71964-A-4.wav,frog,0.901,Dog,0.003,0.013,0.027,Frog 0.90; Croak 0.87; Music 0.03; Animal 0.02; Speech 0.01,False,False,False,ok
+3-71964-B-4.wav,frog,0.956,Dog,0.003,0.017,0.016,Frog 0.96; Croak 0.95; Speech 0.02; Music 0.02; Animal 0.01,False,False,False,ok
+3-71964-C-4.wav,frog,0.906,Dog,0.004,0.017,0.022,Croak 0.91; Frog 0.88; Music 0.02; Speech 0.02; Vehicle 0.01,False,False,False,ok
+3-83527-A-4.wav,frog,0.925,Bird,0.048,0.015,0.015,Frog 0.92; Croak 0.74; Animal 0.07; Bird 0.05; Crow 0.03,False,False,False,ok
+4-130584-A-4.wav,frog,0.075,Quack,0.029,0.152,0.202,Synthetic singing 0.29; Music 0.20; Speech 0.15; Frog 0.08; Child singing 0.05,False,False,False,ok
+4-154793-A-4.wav,frog,0.888,Dog,0.004,0.023,0.03,Frog 0.89; Croak 0.87; Music 0.03; Speech 0.02; Animal 0.02,False,False,False,ok
+4-99193-A-4.wav,frog,0.954,Bird,0.004,0.015,0.008,Frog 0.95; Croak 0.90; Animal 0.05; Speech 0.02; Music 0.01,False,False,False,ok
+4-99193-B-4.wav,frog,0.931,Duck,0.019,0.024,0.003,Frog 0.93; Croak 0.87; Animal 0.10; Speech 0.02; Duck 0.02,False,False,False,ok
+4-99644-A-4.wav,frog,0.221,Owl,0.138,0.056,0.017,Animal 0.27; Frog 0.22; Owl 0.14; Wild animals 0.06; Speech 0.06,False,False,False,ok
+4-99644-B-4.wav,frog,0.833,Dog,0.005,0.02,0.07,Frog 0.83; Croak 0.75; Music 0.07; Animal 0.03; Speech 0.02,False,False,False,ok
+4-99644-C-4.wav,frog,0.874,Dog,0.003,0.018,0.051,Frog 0.87; Croak 0.85; Music 0.05; Animal 0.02; Speech 0.02,False,False,False,ok
+4-99644-D-4.wav,frog,0.9,Bird,0.019,0.031,0.022,"Frog 0.90; Croak 0.62; Animal 0.11; Speech 0.03; Outside, rural or natural 0.03",False,False,False,ok
+5-156026-A-4.wav,frog,0.494,Crow,0.474,0.012,0.011,Frog 0.49; Crow 0.47; Caw 0.40; Animal 0.18; Croak 0.17,True,False,False,listen: other animal
+5-156026-B-4.wav,frog,0.326,Crow,0.454,0.02,0.011,Crow 0.45; Animal 0.37; Frog 0.33; Caw 0.31; Bird 0.12,True,False,False,listen: other animal
+5-156026-C-4.wav,frog,0.561,Owl,0.098,0.021,0.013,Frog 0.56; Animal 0.15; Owl 0.10; Croak 0.06; Bird 0.05,False,False,False,ok
+5-156026-D-4.wav,frog,0.134,Owl,0.817,0.015,0.009,Owl 0.82; Crow 0.41; Caw 0.34; Hoot 0.29; Animal 0.21,True,False,False,listen: other animal
+5-187201-A-4.wav,frog,0.927,Horse,0.001,0.007,0.011,Frog 0.93; Croak 0.87; Animal 0.02; Music 0.01; Speech 0.01,False,False,False,ok
+5-187201-B-4.wav,frog,0.942,Horse,0.001,0.007,0.009,Frog 0.94; Croak 0.81; Animal 0.04; Music 0.01; Vehicle 0.01,False,False,False,ok
+5-189795-A-4.wav,frog,0.93,Dog,0.004,0.009,0.014,Croak 0.93; Frog 0.93; Animal 0.02; Music 0.01; Speech 0.01,False,False,False,ok
+5-237499-A-4.wav,frog,0.923,Dog,0.003,0.038,0.011,Frog 0.92; Croak 0.84; Animal 0.06; Speech 0.04; Music 0.01,False,False,False,ok
+1-18074-A-6.wav,hen,0.784,Cat,0.006,0.06,0.031,"Chicken, rooster 0.78; Cluck 0.59; Fowl 0.59; Bird 0.27; Crowing, cock-a-doodle-doo 0.25",False,False,False,ok
+1-18074-B-6.wav,hen,0.785,Cat,0.006,0.071,0.031,"Chicken, rooster 0.79; Fowl 0.57; Cluck 0.54; Bird 0.30; Livestock, farm animals, working animals 0.23",False,False,False,ok
+1-31251-A-6.wav,hen,0.755,Goose,0.031,0.025,0.033,"Chicken, rooster 0.75; Fowl 0.67; Cluck 0.65; Bird 0.31; Crowing, cock-a-doodle-doo 0.25",False,False,False,ok
+1-31251-B-6.wav,hen,0.642,Goose,0.087,0.046,0.057,"Fowl 0.64; Chicken, rooster 0.51; Cluck 0.36; Crowing, cock-a-doodle-doo 0.18; Bird 0.18",False,False,False,ok
+1-5996-A-6.wav,hen,0.877,Goose,0.035,0.041,0.033,"Chicken, rooster 0.88; Cluck 0.73; Crowing, cock-a-doodle-doo 0.67; Fowl 0.67; Bird 0.23",False,False,False,ok
+1-71030-A-6.wav,hen,0.761,Duck,0.038,0.07,0.034,"Chicken, rooster 0.76; Cluck 0.57; Fowl 0.57; Bird 0.31; Crowing, cock-a-doodle-doo 0.28",False,False,False,ok
+1-72229-A-6.wav,hen,0.699,Turkey,0.04,0.089,0.034,"Chicken, rooster 0.70; Fowl 0.60; Cluck 0.45; Livestock, farm animals, working animals 0.34; Bird 0.23",False,False,False,ok
+1-72229-B-6.wav,hen,0.801,Turkey,0.557,0.028,0.007,Fowl 0.80; Turkey 0.56; Gobble 0.50; Goose 0.38; Honk 0.28,True,False,False,listen: other animal
+2-120586-A-6.wav,hen,0.866,Goose,0.017,0.023,0.026,"Chicken, rooster 0.87; Fowl 0.80; Cluck 0.76; Crowing, cock-a-doodle-doo 0.58; Bird 0.11",False,False,False,ok
+2-120587-A-6.wav,hen,0.846,Turkey,0.074,0.019,0.029,"Fowl 0.85; Chicken, rooster 0.80; Cluck 0.76; Crowing, cock-a-doodle-doo 0.22; Bird 0.09",False,False,False,ok
+2-127109-A-6.wav,hen,0.765,Duck,0.033,0.062,0.023,"Chicken, rooster 0.76; Cluck 0.53; Fowl 0.53; Bird 0.36; Livestock, farm animals, working animals 0.29",False,False,False,ok
+2-134049-A-6.wav,hen,0.817,Goose,0.084,0.015,0.08,"Chicken, rooster 0.82; Cluck 0.76; Fowl 0.75; Crowing, cock-a-doodle-doo 0.27; Honk 0.10",False,False,False,ok
+2-157488-A-6.wav,hen,0.706,"Pigeon, dove",0.012,0.104,0.042,"Chicken, rooster 0.71; Fowl 0.54; Cluck 0.53; Crowing, cock-a-doodle-doo 0.29; Bird 0.22",False,False,False,ok
+2-72268-A-6.wav,hen,0.799,Turkey,0.036,0.03,0.018,"Chicken, rooster 0.80; Fowl 0.71; Cluck 0.67; Bird 0.38; Livestock, farm animals, working animals 0.27",False,False,False,ok
+2-75726-A-6.wav,hen,0.877,Turkey,0.012,0.014,0.027,"Chicken, rooster 0.88; Fowl 0.81; Cluck 0.80; Crowing, cock-a-doodle-doo 0.48; Bird 0.14",False,False,False,ok
+2-76868-A-6.wav,hen,0.749,Goose,0.246,0.036,0.016,"Fowl 0.75; Chicken, rooster 0.66; Cluck 0.46; Crowing, cock-a-doodle-doo 0.41; Goose 0.25",True,False,False,listen: other animal
+3-164216-A-6.wav,hen,0.913,Goose,0.008,0.019,0.025,"Chicken, rooster 0.91; Cluck 0.84; Fowl 0.75; Crowing, cock-a-doodle-doo 0.64; Bird 0.15",False,False,False,ok
+3-164216-B-6.wav,hen,0.805,Goose,0.1,0.016,0.025,"Fowl 0.80; Chicken, rooster 0.73; Cluck 0.55; Crowing, cock-a-doodle-doo 0.43; Bird 0.11",False,False,False,ok
+3-164216-C-6.wav,hen,0.852,Goose,0.059,0.011,0.014,"Chicken, rooster 0.85; Fowl 0.80; Cluck 0.76; Crowing, cock-a-doodle-doo 0.51; Bird 0.10",False,False,False,ok
+3-171281-A-6.wav,hen,0.668,Goose,0.398,0.047,0.024,"Fowl 0.67; Chicken, rooster 0.64; Cluck 0.46; Goose 0.40; Crowing, cock-a-doodle-doo 0.32",True,False,False,listen: other animal
+3-178096-A-6.wav,hen,0.793,Goose,0.122,0.044,0.02,"Chicken, rooster 0.79; Fowl 0.66; Cluck 0.61; Crowing, cock-a-doodle-doo 0.25; Bird 0.23",False,False,False,ok
+3-187549-A-6.wav,hen,0.771,Cat,0.003,0.033,0.019,"Chicken, rooster 0.77; Fowl 0.66; Cluck 0.62; Crowing, cock-a-doodle-doo 0.53; Bird 0.25",False,False,False,ok
+3-187549-B-6.wav,hen,0.888,Goose,0.002,0.022,0.02,"Chicken, rooster 0.89; Cluck 0.75; Fowl 0.72; Crowing, cock-a-doodle-doo 0.68; Livestock, farm animals, working animals 0.19",False,False,False,ok
+3-188390-A-6.wav,hen,0.838,Goose,0.029,0.028,0.042,"Chicken, rooster 0.84; Fowl 0.76; Cluck 0.74; Crowing, cock-a-doodle-doo 0.51; Bird 0.20",False,False,False,ok
+4-197103-A-6.wav,hen,0.882,"Pigeon, dove",0.016,0.032,0.023,"Chicken, rooster 0.88; Fowl 0.74; Cluck 0.72; Crowing, cock-a-doodle-doo 0.70; Bird 0.36",False,False,False,ok
+4-200330-A-6.wav,hen,0.748,Goat,0.016,0.07,0.038,"Chicken, rooster 0.75; Fowl 0.61; Cluck 0.51; Livestock, farm animals, working animals 0.35; Bird 0.30",False,False,False,ok
+4-200330-B-6.wav,hen,0.771,Duck,0.029,0.045,0.017,"Chicken, rooster 0.77; Fowl 0.60; Cluck 0.56; Bird 0.22; Livestock, farm animals, working animals 0.15",False,False,False,ok
+4-204830-A-6.wav,hen,0.8,Turkey,0.013,0.039,0.023,"Chicken, rooster 0.80; Cluck 0.59; Fowl 0.58; Bird 0.35; Livestock, farm animals, working animals 0.34",False,False,False,ok
+4-232495-A-6.wav,hen,0.801,Goose,0.033,0.025,0.045,"Fowl 0.80; Chicken, rooster 0.77; Cluck 0.66; Crowing, cock-a-doodle-doo 0.36; Bird 0.19",False,False,False,ok
+4-234879-A-6.wav,hen,0.725,Goose,0.035,0.037,0.035,"Chicken, rooster 0.72; Cluck 0.58; Fowl 0.58; Bird 0.24; Livestock, farm animals, working animals 0.24",False,False,False,ok
+4-244318-A-6.wav,hen,0.782,Turkey,0.02,0.07,0.018,"Chicken, rooster 0.78; Fowl 0.67; Cluck 0.59; Bird 0.28; Livestock, farm animals, working animals 0.26",False,False,False,ok
+4-253649-A-6.wav,hen,0.414,Turkey,0.109,0.097,0.132,Fowl 0.41; Gargling 0.40; Brass instrument 0.40; French horn 0.17; Trombone 0.17,False,False,False,ok
+5-244315-A-6.wav,hen,0.884,Turkey,0.022,0.061,0.043,"Chicken, rooster 0.88; Fowl 0.75; Cluck 0.73; Livestock, farm animals, working animals 0.34; Bird 0.30",False,False,False,ok
+5-244315-B-6.wav,hen,0.859,Turkey,0.019,0.033,0.018,"Chicken, rooster 0.86; Cluck 0.66; Fowl 0.63; Livestock, farm animals, working animals 0.40; Bird 0.36",False,False,False,ok
+5-244315-C-6.wav,hen,0.827,"Pigeon, dove",0.011,0.036,0.056,"Chicken, rooster 0.83; Cluck 0.72; Fowl 0.60; Bird 0.29; Livestock, farm animals, working animals 0.24",False,False,False,ok
+5-248341-A-6.wav,hen,0.834,Moo,0.011,0.024,0.103,"Chicken, rooster 0.83; Fowl 0.70; Cluck 0.66; Crowing, cock-a-doodle-doo 0.45; Livestock, farm animals, working animals 0.34",False,False,False,ok
+5-248341-B-6.wav,hen,0.879,Goose,0.032,0.04,0.017,"Chicken, rooster 0.88; Fowl 0.80; Cluck 0.75; Livestock, farm animals, working animals 0.50; Bird 0.38",False,False,False,ok
+5-248341-C-6.wav,hen,0.634,Turkey,0.024,0.033,0.053,"Chicken, rooster 0.63; Cluck 0.53; Fowl 0.51; Bird 0.27; Crowing, cock-a-doodle-doo 0.10",False,False,False,ok
+5-263831-A-6.wav,hen,0.861,Cat,0.004,0.031,0.019,"Chicken, rooster 0.86; Cluck 0.76; Fowl 0.71; Crowing, cock-a-doodle-doo 0.68; Bird 0.25",False,False,False,ok
+5-263831-B-6.wav,hen,0.84,Cat,0.006,0.059,0.031,"Chicken, rooster 0.84; Cluck 0.69; Fowl 0.68; Crowing, cock-a-doodle-doo 0.61; Bird 0.24",False,False,False,ok
+1-17585-A-7.wav,insects,0.922,"Chirp, tweet",0.041,0.058,0.053,"Bee, wasp, etc. 0.92; Fly, housefly 0.78; Insect 0.75; Animal 0.07; Speech 0.06",False,False,False,ok
+1-19501-A-7.wav,insects,0.607,Bird,0.03,0.055,0.027,"Insect 0.61; Bee, wasp, etc. 0.58; Fly, housefly 0.55; Animal 0.08; Mosquito 0.08",False,False,False,ok
+1-46938-A-7.wav,insects,0.815,Dog,0.002,0.052,0.019,"Insect 0.82; Bee, wasp, etc. 0.79; Fly, housefly 0.68; Cricket 0.08; Mosquito 0.07",False,False,False,ok
+1-46938-B-7.wav,insects,0.86,Bird,0.002,0.054,0.023,"Bee, wasp, etc. 0.86; Insect 0.81; Fly, housefly 0.63; Speech 0.05; Cricket 0.04",False,False,False,ok
+1-73585-A-7.wav,insects,0.846,Bird,0.005,0.016,0.022,"Bee, wasp, etc. 0.85; Insect 0.65; Fly, housefly 0.37; Vehicle 0.07; Cricket 0.04",False,False,False,ok
+1-75189-A-7.wav,insects,0.891,Bird,0.002,0.041,0.029,"Bee, wasp, etc. 0.89; Insect 0.86; Fly, housefly 0.70; Speech 0.04; Cricket 0.03",False,False,False,ok
+1-7973-A-7.wav,insects,0.747,Bird,0.004,0.094,0.048,"Bee, wasp, etc. 0.75; Insect 0.72; Fly, housefly 0.61; Speech 0.09; Mosquito 0.07",False,False,False,ok
+1-80785-A-7.wav,insects,0.73,Bird,0.001,0.133,0.156,"Insect 0.73; Fly, housefly 0.66; Mosquito 0.33; Bee, wasp, etc. 0.27; Music 0.16",False,False,False,ok
+2-160128-A-7.wav,insects,0.746,Bird,0.006,0.022,0.077,"Insect 0.75; Bee, wasp, etc. 0.61; Fly, housefly 0.57; Mosquito 0.14; Cricket 0.13",False,False,False,ok
+2-81970-A-7.wav,insects,0.88,Frog,0.002,0.018,0.027,"Mosquito 0.88; Insect 0.87; Fly, housefly 0.84; Bee, wasp, etc. 0.10; Hammer 0.03",False,False,False,ok
+2-81970-B-7.wav,insects,0.896,Frog,0.001,0.032,0.021,"Insect 0.90; Fly, housefly 0.87; Mosquito 0.87; Bee, wasp, etc. 0.13; Speech 0.03",False,False,False,ok
+2-81970-C-7.wav,insects,0.784,Bird,0.002,0.029,0.058,"Insect 0.78; Fly, housefly 0.75; Mosquito 0.68; Bee, wasp, etc. 0.23; Music 0.06",False,False,False,ok
+2-82077-A-7.wav,insects,0.356,Frog,0.003,0.029,0.243,"Insect 0.36; Fly, housefly 0.26; Music 0.24; Mosquito 0.23; Musical instrument 0.14",False,False,False,ok
+2-99955-A-7.wav,insects,0.572,Cat,0.011,0.019,0.039,"Insect 0.57; Fly, housefly 0.50; Mosquito 0.27; Bee, wasp, etc. 0.27; Fart 0.11",False,False,False,ok
+2-99955-B-7.wav,insects,0.609,Cat,0.005,0.019,0.062,"Insect 0.61; Fly, housefly 0.55; Bee, wasp, etc. 0.46; Mosquito 0.20; Fart 0.07",False,False,False,ok
+2-99955-C-7.wav,insects,0.364,Cat,0.068,0.032,0.019,"Insect 0.36; Fly, housefly 0.25; Animal 0.25; Bee, wasp, etc. 0.21; Domestic animals, pets 0.13",False,False,False,ok
+3-104761-A-7.wav,insects,0.79,Bird,0.003,0.034,0.071,"Insect 0.79; Fly, housefly 0.71; Bee, wasp, etc. 0.55; Mosquito 0.25; Cricket 0.22",False,False,False,ok
+3-104761-B-7.wav,insects,0.806,Howl,0.018,0.038,0.103,"Insect 0.81; Fly, housefly 0.75; Bee, wasp, etc. 0.59; Mosquito 0.35; Cricket 0.24",False,False,False,ok
+3-105235-A-7.wav,insects,0.816,Bird,0.055,0.036,0.106,"Insect 0.82; Fly, housefly 0.72; Bee, wasp, etc. 0.72; Cricket 0.11; Music 0.11",False,False,False,ok
+3-105236-A-7.wav,insects,0.936,Bird,0.004,0.012,0.038,"Insect 0.94; Fly, housefly 0.90; Mosquito 0.80; Bee, wasp, etc. 0.44; Cricket 0.06",False,False,False,ok
+3-110913-A-7.wav,insects,0.873,Dog,0.001,0.038,0.011,"Insect 0.87; Fly, housefly 0.79; Mosquito 0.48; Bee, wasp, etc. 0.43; Speech 0.04",False,False,False,ok
+3-110913-B-7.wav,insects,0.857,Cat,0.002,0.036,0.016,"Insect 0.86; Fly, housefly 0.77; Bee, wasp, etc. 0.57; Mosquito 0.32; Speech 0.04",False,False,False,ok
+3-110913-C-7.wav,insects,0.871,Bird,0.001,0.054,0.026,"Insect 0.87; Bee, wasp, etc. 0.80; Fly, housefly 0.78; Mosquito 0.15; Speech 0.05",False,False,False,ok
+3-110913-D-7.wav,insects,0.876,Dog,0.001,0.028,0.038,"Insect 0.88; Fly, housefly 0.83; Bee, wasp, etc. 0.54; Mosquito 0.43; Cricket 0.04",False,False,False,ok
+4-130891-A-7.wav,insects,0.798,Dog,0.002,0.116,0.02,"Insect 0.80; Fly, housefly 0.69; Bee, wasp, etc. 0.52; Mosquito 0.27; Speech 0.12",False,False,False,ok
+4-133895-A-7.wav,insects,0.458,Bleat,0.027,0.438,0.051,"Insect 0.46; Fly, housefly 0.45; Speech 0.44; Mosquito 0.24; Bee, wasp, etc. 0.16",False,True,False,listen: speech/music
+4-143118-A-7.wav,insects,0.718,Bird,0.002,0.052,0.04,"Insect 0.72; Bee, wasp, etc. 0.69; Fly, housefly 0.59; Speech 0.05; Mosquito 0.04",False,False,False,ok
+4-143118-B-7.wav,insects,0.128,Bird,0.018,0.224,0.168,"Speech 0.22; Vehicle 0.17; Music 0.17; Bee, wasp, etc. 0.13; Foghorn 0.10",False,False,False,ok
+4-182314-A-7.wav,insects,0.786,Bird,0.003,0.051,0.014,"Insect 0.79; Bee, wasp, etc. 0.77; Fly, housefly 0.70; Mosquito 0.09; Cricket 0.08",False,False,False,ok
+4-182314-B-7.wav,insects,0.888,Bird,0.003,0.025,0.02,"Bee, wasp, etc. 0.89; Insect 0.84; Fly, housefly 0.72; Cricket 0.04; Mosquito 0.03",False,False,False,ok
+4-191246-A-7.wav,insects,0.847,Bird,0.01,0.032,0.011,"Insect 0.85; Bee, wasp, etc. 0.81; Fly, housefly 0.77; Mosquito 0.18; Cricket 0.04",False,False,False,ok
+4-191246-B-7.wav,insects,0.554,Bird,0.007,0.182,0.013,"Insect 0.55; Bee, wasp, etc. 0.44; Fly, housefly 0.38; Speech 0.18; Vehicle 0.10",False,False,False,ok
+5-194932-A-7.wav,insects,0.64,Cat,0.03,0.034,0.013,"Insect 0.64; Fly, housefly 0.54; Bee, wasp, etc. 0.34; Mosquito 0.20; Animal 0.04",False,False,False,ok
+5-195517-A-7.wav,insects,0.857,Dog,0.003,0.029,0.015,"Insect 0.86; Fly, housefly 0.79; Mosquito 0.64; Bee, wasp, etc. 0.46; Cricket 0.04",False,False,False,ok
+5-195518-A-7.wav,insects,0.487,Bird,0.004,0.021,0.067,"Insect 0.49; Fly, housefly 0.34; Mosquito 0.21; Bee, wasp, etc. 0.13; Music 0.07",False,False,False,ok
+5-197446-A-7.wav,insects,0.882,Bird,0.002,0.02,0.018,"Bee, wasp, etc. 0.88; Insect 0.85; Fly, housefly 0.61; Speech 0.02; Music 0.02",False,False,False,ok
+5-198278-A-7.wav,insects,0.806,Bird,0.015,0.044,0.036,"Bee, wasp, etc. 0.81; Insect 0.64; Fly, housefly 0.47; Vehicle 0.05; Speech 0.04",False,False,False,ok
+5-198278-B-7.wav,insects,0.904,Bird,0.001,0.025,0.02,"Bee, wasp, etc. 0.90; Insect 0.85; Fly, housefly 0.64; Speech 0.03; Music 0.02",False,False,False,ok
+5-198278-C-7.wav,insects,0.789,Bird,0.005,0.12,0.068,"Bee, wasp, etc. 0.79; Insect 0.73; Fly, housefly 0.57; Speech 0.12; Vehicle 0.08",False,False,False,ok
+5-233787-A-7.wav,insects,0.615,Bird,0.001,0.024,0.072,"Insect 0.61; Fly, housefly 0.46; Bee, wasp, etc. 0.34; Mosquito 0.22; Music 0.07",False,False,False,ok
+1-208757-A-2.wav,pig,0.444,"Roaring cats (lions, tigers)",0.061,0.206,0.035,"Animal 0.70; Pig 0.44; Speech 0.21; Oink 0.14; Livestock, farm animals, working animals 0.10",False,False,False,ok
+1-208757-B-2.wav,pig,0.654,Growling,0.025,0.337,0.054,"Animal 0.70; Pig 0.65; Speech 0.34; Livestock, farm animals, working animals 0.22; Oink 0.16",False,True,False,listen: speech/music
+1-208757-C-2.wav,pig,0.722,Dog,0.02,0.082,0.132,"Animal 0.75; Pig 0.72; Livestock, farm animals, working animals 0.22; Music 0.13; Oink 0.11",False,False,False,ok
+1-208757-D-2.wav,pig,0.808,Dog,0.005,0.123,0.047,"Animal 0.86; Pig 0.81; Livestock, farm animals, working animals 0.40; Speech 0.12; Music 0.05",False,False,False,ok
+1-208757-E-2.wav,pig,0.567,"Roaring cats (lions, tigers)",0.066,0.047,0.033,"Animal 0.80; Pig 0.57; Livestock, farm animals, working animals 0.38; Roaring cats (lions, tigers) 0.07; Oink 0.06",False,False,False,ok
+1-260640-A-2.wav,pig,0.864,Dog,0.005,0.153,0.026,"Pig 0.86; Animal 0.86; Livestock, farm animals, working animals 0.39; Speech 0.15; Oink 0.09",False,False,False,ok
+1-260640-B-2.wav,pig,0.906,Dog,0.004,0.158,0.034,"Pig 0.91; Animal 0.83; Livestock, farm animals, working animals 0.34; Speech 0.16; Oink 0.07",False,False,False,ok
+1-260640-C-2.wav,pig,0.695,Bird,0.009,0.132,0.027,Pig 0.69; Animal 0.67; Oink 0.14; Speech 0.13; Grunt 0.08,False,False,False,ok
+2-158746-A-2.wav,pig,0.121,"Roaring cats (lions, tigers)",0.534,0.065,0.029,"Animal 0.87; Roar 0.61; Roaring cats (lions, tigers) 0.53; Wild animals 0.46; Pig 0.12",True,False,False,listen: other animal
+2-158746-B-2.wav,pig,0.485,"Roaring cats (lions, tigers)",0.062,0.043,0.024,"Animal 0.85; Pig 0.48; Livestock, farm animals, working animals 0.30; Outside, rural or natural 0.09; Roaring cats (lions, tigers) 0.06",False,False,False,ok
+2-158746-C-2.wav,pig,0.025,"Roaring cats (lions, tigers)",0.725,0.034,0.057,"Animal 0.83; Wild animals 0.73; Roaring cats (lions, tigers) 0.73; Roar 0.53; Outside, rural or natural 0.18",True,False,True,listen: other animal
+2-158746-D-2.wav,pig,0.622,Dog,0.136,0.05,0.024,"Animal 0.87; Pig 0.62; Domestic animals, pets 0.19; Livestock, farm animals, working animals 0.17; Dog 0.14",False,False,False,ok
+2-166644-A-2.wav,pig,0.7,Dog,0.151,0.031,0.021,"Animal 0.84; Pig 0.70; Livestock, farm animals, working animals 0.18; Domestic animals, pets 0.15; Dog 0.15",False,False,False,ok
+2-166644-B-2.wav,pig,0.782,Dog,0.025,0.054,0.039,"Animal 0.86; Pig 0.78; Livestock, farm animals, working animals 0.35; Oink 0.06; Speech 0.05",False,False,False,ok
+2-166644-C-2.wav,pig,0.212,"Roaring cats (lions, tigers)",0.514,0.058,0.023,"Animal 0.90; Roaring cats (lions, tigers) 0.51; Wild animals 0.47; Pig 0.21; Roar 0.16",True,False,False,listen: other animal
+2-37870-A-2.wav,pig,0.892,Goat,0.011,0.102,0.019,"Animal 0.92; Pig 0.89; Livestock, farm animals, working animals 0.48; Speech 0.10; Oink 0.08",False,False,False,ok
+3-233151-A-2.wav,pig,0.07,Cat,0.113,0.021,0.033,"Animal 0.40; Grunt 0.18; Cat 0.11; Throat clearing 0.09; Domestic animals, pets 0.08",False,False,False,ok
+3-253081-A-2.wav,pig,0.547,"Roaring cats (lions, tigers)",0.486,0.22,0.048,"Animal 0.85; Pig 0.55; Roaring cats (lions, tigers) 0.49; Wild animals 0.33; Speech 0.22",True,False,False,listen: other animal
+3-253084-A-2.wav,pig,0.865,Growling,0.003,0.086,0.048,"Animal 0.87; Pig 0.86; Livestock, farm animals, working animals 0.33; Speech 0.09; Oink 0.06",False,False,False,ok
+3-253084-B-2.wav,pig,0.908,Bird,0.002,0.156,0.035,"Pig 0.91; Animal 0.80; Speech 0.16; Livestock, farm animals, working animals 0.15; Grunt 0.06",False,False,False,ok
+3-253084-C-2.wav,pig,0.406,Dog,0.019,0.067,0.044,"Animal 0.62; Pig 0.41; Grunt 0.27; Livestock, farm animals, working animals 0.20; Speech 0.07",False,False,False,ok
+3-253084-D-2.wav,pig,0.893,Dog,0.016,0.094,0.045,"Pig 0.89; Animal 0.77; Livestock, farm animals, working animals 0.21; Oink 0.13; Speech 0.09",False,False,False,ok
+3-253084-E-2.wav,pig,0.924,Bird,0.004,0.398,0.035,"Pig 0.92; Animal 0.85; Speech 0.40; Livestock, farm animals, working animals 0.15; Oink 0.10",False,True,False,listen: speech/music
+3-257858-A-2.wav,pig,0.602,Dog,0.018,0.053,0.041,"Animal 0.74; Pig 0.60; Livestock, farm animals, working animals 0.28; Oink 0.19; Speech 0.05",False,False,False,ok
+4-132383-A-2.wav,pig,0.851,"Cattle, bovinae",0.048,0.568,0.027,"Pig 0.85; Animal 0.76; Livestock, farm animals, working animals 0.69; Speech 0.57; Oink 0.09",False,True,False,listen: speech/music
+4-132383-B-2.wav,pig,0.83,"Roaring cats (lions, tigers)",0.017,0.099,0.026,"Animal 0.87; Pig 0.83; Livestock, farm animals, working animals 0.33; Speech 0.10; Oink 0.05",False,False,False,ok
+4-147240-A-2.wav,pig,0.81,Bird,0.002,0.127,0.038,"Pig 0.81; Animal 0.76; Livestock, farm animals, working animals 0.50; Grunt 0.17; Speech 0.13",False,False,False,ok
+4-147240-B-2.wav,pig,0.768,Dog,0.005,0.126,0.038,"Pig 0.77; Animal 0.72; Livestock, farm animals, working animals 0.34; Oink 0.17; Speech 0.13",False,False,False,ok
+4-234644-A-2.wav,pig,0.69,"Roaring cats (lions, tigers)",0.011,0.083,0.074,"Animal 0.76; Pig 0.69; Livestock, farm animals, working animals 0.23; Grunt 0.21; Oink 0.16",False,False,False,ok
+4-250869-A-2.wav,pig,0.019,Dog,0.051,0.517,0.159,"Speech 0.52; Animal 0.16; Music 0.16; Domestic animals, pets 0.07; Vehicle 0.06",False,True,True,listen: speech/music
+4-250869-B-2.wav,pig,0.76,Owl,0.091,0.072,0.027,Animal 0.81; Pig 0.76; Owl 0.09; Speech 0.07; Oink 0.05,False,False,False,ok
+4-250869-C-2.wav,pig,0.484,"Roaring cats (lions, tigers)",0.145,0.034,0.064,"Animal 0.91; Pig 0.48; Roaring cats (lions, tigers) 0.14; Domestic animals, pets 0.11; Wild animals 0.09",False,False,False,ok
+5-103415-A-2.wav,pig,0.124,"Roaring cats (lions, tigers)",0.079,0.087,0.072,"Animal 0.66; Grunt 0.21; Pig 0.12; Burping, eructation 0.11; Livestock, farm animals, working animals 0.11",False,False,False,ok
+5-103416-A-2.wav,pig,0.001,Cluck,0.004,0.038,0.107,Vehicle 0.16; Music 0.11; Car 0.05; Speech 0.04; Silence 0.03,False,False,True,listen: target faint
+5-103418-A-2.wav,pig,0.045,Dog,0.405,0.057,0.083,"Dog 0.40; Domestic animals, pets 0.35; Animal 0.33; Bow-wow 0.17; Yip 0.10",True,False,True,listen: other animal
+5-103420-A-2.wav,pig,0.005,Sheep,0.042,0.044,0.066,"Animal 0.14; Music 0.07; Domestic animals, pets 0.05; Speech 0.04; Sheep 0.04",False,False,True,listen: target faint
+5-103421-A-2.wav,pig,0.123,Fowl,0.21,0.015,0.019,"Fowl 0.21; Cluck 0.18; Animal 0.18; Chicken, rooster 0.15; Burping, eructation 0.14",True,False,False,listen: other animal
+5-103422-A-2.wav,pig,0.001,Bird,0.006,0.053,0.131,"Silence 0.40; Music 0.13; Vehicle 0.08; Speech 0.05; Inside, small room 0.03",False,False,True,listen: target faint
+5-117250-A-2.wav,pig,0.085,Dog,0.009,0.026,0.063,Grunt 0.23; Oink 0.09; Music 0.06; Vehicle 0.06; Animal 0.04,False,False,False,ok
+5-127990-A-2.wav,pig,0.717,Dog,0.022,0.414,0.184,"Animal 0.84; Pig 0.72; Speech 0.41; Music 0.18; Livestock, farm animals, working animals 0.18",False,True,False,listen: speech/music
+1-26806-A-1.wav,rooster,0.808,Dog,0.007,0.013,0.077,"Crowing, cock-a-doodle-doo 0.81; Chicken, rooster 0.70; Fowl 0.68; Cluck 0.20; Animal 0.14",False,False,False,ok
+1-27724-A-1.wav,rooster,0.698,"Neigh, whinny",0.02,0.011,0.025,"Chicken, rooster 0.70; Crowing, cock-a-doodle-doo 0.64; Fowl 0.60; Cluck 0.43; Animal 0.10",False,False,False,ok
+1-34119-A-1.wav,rooster,0.859,Cat,0.004,0.017,0.021,"Crowing, cock-a-doodle-doo 0.86; Chicken, rooster 0.70; Fowl 0.66; Animal 0.18; Cluck 0.18",False,False,False,ok
+1-34119-B-1.wav,rooster,0.888,Cat,0.002,0.026,0.022,"Crowing, cock-a-doodle-doo 0.89; Chicken, rooster 0.77; Fowl 0.75; Animal 0.19; Cluck 0.17",False,False,False,ok
+1-39923-A-1.wav,rooster,0.861,Dog,0.003,0.021,0.019,"Crowing, cock-a-doodle-doo 0.86; Chicken, rooster 0.76; Fowl 0.72; Cluck 0.22; Animal 0.16",False,False,False,ok
+1-40730-A-1.wav,rooster,0.725,Dog,0.009,0.025,0.019,"Crowing, cock-a-doodle-doo 0.72; Chicken, rooster 0.65; Fowl 0.59; Cluck 0.21; Animal 0.18",False,False,False,ok
+1-43382-A-1.wav,rooster,0.846,Goose,0.003,0.022,0.029,"Crowing, cock-a-doodle-doo 0.85; Chicken, rooster 0.81; Fowl 0.76; Cluck 0.34; Animal 0.15",False,False,False,ok
+1-44831-A-1.wav,rooster,0.843,"Pigeon, dove",0.005,0.023,0.015,"Crowing, cock-a-doodle-doo 0.84; Chicken, rooster 0.74; Fowl 0.70; Cluck 0.26; Animal 0.17",False,False,False,ok
+2-100786-A-1.wav,rooster,0.838,Dog,0.005,0.024,0.023,"Crowing, cock-a-doodle-doo 0.84; Fowl 0.73; Chicken, rooster 0.72; Animal 0.19; Cluck 0.16",False,False,False,ok
+2-65750-A-1.wav,rooster,0.723,Crow,0.017,0.031,0.034,"Crowing, cock-a-doodle-doo 0.72; Chicken, rooster 0.62; Fowl 0.56; Cluck 0.20; Animal 0.19",False,False,False,ok
+2-71162-A-1.wav,rooster,0.757,Insect,0.01,0.038,0.115,"Crowing, cock-a-doodle-doo 0.76; Chicken, rooster 0.72; Fowl 0.66; Cluck 0.16; Bird 0.16",False,False,False,ok
+2-81270-A-1.wav,rooster,0.796,Cat,0.007,0.042,0.017,"Chicken, rooster 0.80; Crowing, cock-a-doodle-doo 0.77; Fowl 0.66; Cluck 0.52; Bird 0.22",False,False,False,ok
+2-95035-A-1.wav,rooster,0.86,Caw,0.006,0.023,0.042,"Crowing, cock-a-doodle-doo 0.86; Chicken, rooster 0.78; Fowl 0.75; Cluck 0.22; Animal 0.17",False,False,False,ok
+2-95258-A-1.wav,rooster,0.815,Goose,0.006,0.048,0.024,"Crowing, cock-a-doodle-doo 0.82; Chicken, rooster 0.78; Fowl 0.73; Cluck 0.32; Animal 0.13",False,False,False,ok
+2-95258-B-1.wav,rooster,0.775,Turkey,0.007,0.031,0.02,"Chicken, rooster 0.78; Crowing, cock-a-doodle-doo 0.72; Fowl 0.68; Cluck 0.40; Bird 0.25",False,False,False,ok
+2-96460-A-1.wav,rooster,0.845,Cat,0.003,0.019,0.039,"Crowing, cock-a-doodle-doo 0.84; Chicken, rooster 0.72; Fowl 0.66; Animal 0.19; Cluck 0.16",False,False,False,ok
+3-107219-A-1.wav,rooster,0.821,Cat,0.004,0.016,0.055,"Crowing, cock-a-doodle-doo 0.82; Chicken, rooster 0.67; Fowl 0.65; Cluck 0.18; Animal 0.15",False,False,False,ok
+3-116135-A-1.wav,rooster,0.851,"Pigeon, dove",0.022,0.033,0.012,"Chicken, rooster 0.85; Fowl 0.81; Crowing, cock-a-doodle-doo 0.72; Cluck 0.71; Bird 0.35",False,False,False,ok
+3-134049-A-1.wav,rooster,0.859,Goose,0.005,0.023,0.029,"Chicken, rooster 0.86; Crowing, cock-a-doodle-doo 0.84; Fowl 0.79; Cluck 0.46; Animal 0.11",False,False,False,ok
+3-137152-A-1.wav,rooster,0.889,Goose,0.004,0.02,0.016,"Crowing, cock-a-doodle-doo 0.89; Fowl 0.81; Chicken, rooster 0.78; Cluck 0.24; Animal 0.19",False,False,False,ok
+3-145382-A-1.wav,rooster,0.823,Goose,0.049,0.021,0.031,"Crowing, cock-a-doodle-doo 0.82; Chicken, rooster 0.78; Fowl 0.76; Cluck 0.33; Animal 0.14",False,False,False,ok
+3-149189-A-1.wav,rooster,0.786,Dog,0.007,0.031,0.027,"Crowing, cock-a-doodle-doo 0.79; Fowl 0.67; Chicken, rooster 0.65; Animal 0.18; Cluck 0.16",False,False,False,ok
+3-154957-A-1.wav,rooster,0.723,Cat,0.003,0.039,0.037,"Chicken, rooster 0.72; Crowing, cock-a-doodle-doo 0.72; Fowl 0.65; Cluck 0.32; Animal 0.11",False,False,False,ok
+3-163288-A-1.wav,rooster,0.819,Goose,0.016,0.023,0.019,"Crowing, cock-a-doodle-doo 0.82; Chicken, rooster 0.75; Fowl 0.74; Cluck 0.22; Animal 0.20",False,False,False,ok
+4-164021-A-1.wav,rooster,0.838,Cat,0.004,0.035,0.018,"Chicken, rooster 0.84; Crowing, cock-a-doodle-doo 0.79; Fowl 0.73; Cluck 0.42; Bird 0.20",False,False,False,ok
+4-164064-A-1.wav,rooster,0.832,Goose,0.003,0.033,0.026,"Crowing, cock-a-doodle-doo 0.83; Chicken, rooster 0.75; Fowl 0.72; Cluck 0.18; Animal 0.15",False,False,False,ok
+4-164064-B-1.wav,rooster,0.842,Goose,0.003,0.02,0.019,"Crowing, cock-a-doodle-doo 0.84; Chicken, rooster 0.77; Fowl 0.71; Cluck 0.27; Animal 0.16",False,False,False,ok
+4-164064-C-1.wav,rooster,0.837,Caw,0.003,0.027,0.024,"Crowing, cock-a-doodle-doo 0.84; Chicken, rooster 0.72; Fowl 0.67; Animal 0.18; Cluck 0.13",False,False,False,ok
+4-164859-A-1.wav,rooster,0.834,Goose,0.03,0.019,0.037,"Crowing, cock-a-doodle-doo 0.83; Chicken, rooster 0.78; Fowl 0.75; Cluck 0.24; Animal 0.15",False,False,False,ok
+4-170078-A-1.wav,rooster,0.709,Dog,0.006,0.02,0.024,"Crowing, cock-a-doodle-doo 0.71; Chicken, rooster 0.52; Fowl 0.48; Animal 0.14; Cluck 0.13",False,False,False,ok
+4-183487-A-1.wav,rooster,0.829,Caw,0.004,0.049,0.018,"Chicken, rooster 0.83; Crowing, cock-a-doodle-doo 0.82; Fowl 0.74; Cluck 0.23; Bird 0.12",False,False,False,ok
+4-208021-A-1.wav,rooster,0.798,Dog,0.006,0.02,0.021,"Crowing, cock-a-doodle-doo 0.80; Chicken, rooster 0.66; Fowl 0.64; Cluck 0.19; Animal 0.16",False,False,False,ok
+5-194930-A-1.wav,rooster,0.793,Dog,0.01,0.035,0.023,"Chicken, rooster 0.79; Crowing, cock-a-doodle-doo 0.78; Fowl 0.69; Cluck 0.26; Bird 0.19",False,False,False,ok
+5-194930-B-1.wav,rooster,0.769,Dog,0.008,0.266,0.023,"Crowing, cock-a-doodle-doo 0.77; Chicken, rooster 0.75; Fowl 0.65; Cluck 0.29; Speech 0.27",False,False,False,ok
+5-200334-A-1.wav,rooster,0.812,Cat,0.005,0.035,0.014,"Crowing, cock-a-doodle-doo 0.81; Chicken, rooster 0.70; Fowl 0.67; Animal 0.22; Cluck 0.19",False,False,False,ok
+5-200334-B-1.wav,rooster,0.848,Dog,0.004,0.039,0.023,"Crowing, cock-a-doodle-doo 0.85; Chicken, rooster 0.74; Fowl 0.68; Animal 0.18; Cluck 0.18",False,False,False,ok
+5-200339-A-1.wav,rooster,0.825,Cat,0.003,0.219,0.026,"Crowing, cock-a-doodle-doo 0.83; Chicken, rooster 0.77; Fowl 0.73; Speech 0.22; Cluck 0.21",False,False,False,ok
+5-233160-A-1.wav,rooster,0.9,Goose,0.002,0.036,0.018,"Crowing, cock-a-doodle-doo 0.90; Chicken, rooster 0.86; Fowl 0.78; Cluck 0.35; Animal 0.16",False,False,False,ok
+5-234879-A-1.wav,rooster,0.866,Goat,0.005,0.03,0.023,"Crowing, cock-a-doodle-doo 0.87; Chicken, rooster 0.81; Fowl 0.74; Cluck 0.31; Animal 0.15",False,False,False,ok
+5-234879-B-1.wav,rooster,0.838,Dog,0.002,0.021,0.018,"Crowing, cock-a-doodle-doo 0.84; Chicken, rooster 0.80; Fowl 0.72; Cluck 0.36; Animal 0.14",False,False,False,ok
+1-121951-A-8.wav,sheep,0.744,Fowl,0.004,0.234,0.023,"Sheep 0.74; Bleat 0.67; Animal 0.49; Goat 0.43; Livestock, farm animals, working animals 0.30",False,False,False,ok
+1-196660-A-8.wav,sheep,0.723,Moo,0.002,0.239,0.033,"Sheep 0.72; Animal 0.51; Bleat 0.49; Livestock, farm animals, working animals 0.37; Goat 0.29",False,False,False,ok
+1-196660-B-8.wav,sheep,0.827,Moo,0.002,0.064,0.065,"Sheep 0.83; Bleat 0.68; Animal 0.30; Livestock, farm animals, working animals 0.23; Goat 0.18",False,False,False,ok
+1-49409-A-8.wav,sheep,0.726,Dog,0.002,0.119,0.045,"Sheep 0.73; Animal 0.69; Goat 0.59; Bleat 0.57; Livestock, farm animals, working animals 0.44",False,False,False,ok
+1-49409-B-8.wav,sheep,0.624,Dog,0.002,0.086,0.03,"Animal 0.62; Sheep 0.62; Bleat 0.48; Goat 0.44; Livestock, farm animals, working animals 0.43",False,False,False,ok
+1-57795-A-8.wav,sheep,0.823,"Chicken, rooster",0.002,0.115,0.039,"Sheep 0.82; Bleat 0.81; Animal 0.22; Livestock, farm animals, working animals 0.18; Speech 0.12",False,False,False,ok
+1-75190-A-8.wav,sheep,0.76,Bow-wow,0.001,0.215,0.028,"Sheep 0.76; Animal 0.59; Bleat 0.55; Livestock, farm animals, working animals 0.48; Goat 0.45",False,False,False,ok
+1-88574-A-8.wav,sheep,0.698,Bird,0.002,0.054,0.022,"Sheep 0.70; Animal 0.52; Bleat 0.52; Livestock, farm animals, working animals 0.25; Goat 0.24",False,False,False,ok
+2-110614-A-8.wav,sheep,0.815,Buzz,0.001,0.303,0.068,Sheep 0.81; Bleat 0.69; Speech 0.30; Animal 0.26; Goat 0.13,False,True,False,listen: speech/music
+2-110614-B-8.wav,sheep,0.735,Bow-wow,0.0,0.247,0.048,"Sheep 0.73; Animal 0.50; Bleat 0.48; Livestock, farm animals, working animals 0.33; Goat 0.27",False,False,False,ok
+2-119161-A-8.wav,sheep,0.843,Bird,0.005,0.064,0.015,"Animal 0.87; Goat 0.84; Livestock, farm animals, working animals 0.65; Sheep 0.55; Bleat 0.31",False,False,False,ok
+2-119161-B-8.wav,sheep,0.694,Bird,0.003,0.101,0.028,"Animal 0.82; Sheep 0.69; Goat 0.69; Livestock, farm animals, working animals 0.56; Bleat 0.44",False,False,False,ok
+2-119161-C-8.wav,sheep,0.877,Bird,0.002,0.034,0.023,"Bleat 0.88; Sheep 0.82; Animal 0.13; Livestock, farm animals, working animals 0.08; Goat 0.04",False,False,False,ok
+2-182508-A-8.wav,sheep,0.712,Caw,0.006,0.048,0.102,"Sheep 0.71; Bleat 0.57; Animal 0.22; Goat 0.14; Livestock, farm animals, working animals 0.13",False,False,False,ok
+2-182508-B-8.wav,sheep,0.595,Frog,0.044,0.032,0.166,Sheep 0.60; Bleat 0.50; Music 0.17; Animal 0.15; Goat 0.06,False,False,False,ok
+2-196688-A-8.wav,sheep,0.663,Bird,0.006,0.313,0.051,Sheep 0.66; Bleat 0.58; Animal 0.37; Speech 0.31; Goat 0.25,False,True,False,listen: speech/music
+3-140199-A-8.wav,sheep,0.698,Bow-wow,0.001,0.076,0.049,"Sheep 0.70; Animal 0.49; Bleat 0.47; Livestock, farm animals, working animals 0.30; Goat 0.22",False,False,False,ok
+3-140199-B-8.wav,sheep,0.722,Bow-wow,0.002,0.582,0.038,Sheep 0.72; Speech 0.58; Bleat 0.56; Animal 0.36; Goat 0.27,False,True,False,listen: speech/music
+3-140199-C-8.wav,sheep,0.732,"Chicken, rooster",0.001,0.201,0.059,Sheep 0.73; Bleat 0.63; Animal 0.28; Goat 0.23; Speech 0.20,False,False,False,ok
+3-140199-D-8.wav,sheep,0.721,Bird,0.001,0.12,0.064,"Sheep 0.72; Bleat 0.58; Animal 0.32; Livestock, farm animals, working animals 0.19; Goat 0.18",False,False,False,ok
+3-197408-A-8.wav,sheep,0.713,Bow-wow,0.0,0.092,0.052,"Sheep 0.71; Animal 0.59; Bleat 0.44; Livestock, farm animals, working animals 0.31; Goat 0.26",False,False,False,ok
+3-197408-B-8.wav,sheep,0.719,"Chicken, rooster",0.001,0.184,0.078,"Sheep 0.72; Bleat 0.64; Animal 0.38; Goat 0.33; Livestock, farm animals, working animals 0.23",False,False,False,ok
+3-197408-C-8.wav,sheep,0.823,Bird,0.001,0.062,0.042,"Sheep 0.82; Bleat 0.66; Animal 0.37; Livestock, farm animals, working animals 0.13; Goat 0.12",False,False,False,ok
+3-20861-A-8.wav,sheep,0.316,"Cattle, bovinae",0.002,0.039,0.147,Sheep 0.32; Bleat 0.26; Chant 0.23; Music 0.15; Mantra 0.14,False,False,False,ok
+4-188703-A-8.wav,sheep,0.756,Bird,0.003,0.17,0.018,"Sheep 0.76; Bleat 0.66; Animal 0.47; Goat 0.36; Livestock, farm animals, working animals 0.25",False,False,False,ok
+4-188703-B-8.wav,sheep,0.788,Bird,0.01,0.323,0.023,Sheep 0.79; Bleat 0.64; Animal 0.38; Goat 0.33; Speech 0.32,False,True,False,listen: speech/music
+4-188703-C-8.wav,sheep,0.615,"Cattle, bovinae",0.014,0.141,0.012,"Sheep 0.62; Bleat 0.47; Animal 0.31; Goat 0.29; Livestock, farm animals, working animals 0.23",False,False,False,ok
+4-188703-D-8.wav,sheep,0.662,Bird,0.011,0.208,0.02,"Sheep 0.66; Bleat 0.57; Goat 0.54; Animal 0.47; Livestock, farm animals, working animals 0.29",False,False,False,ok
+4-196671-A-8.wav,sheep,0.657,Moo,0.005,0.082,0.056,"Sheep 0.66; Animal 0.51; Livestock, farm animals, working animals 0.50; Goat 0.41; Bleat 0.40",False,False,False,ok
+4-196671-B-8.wav,sheep,0.806,Frog,0.001,0.152,0.07,"Sheep 0.81; Bleat 0.67; Animal 0.47; Goat 0.24; Livestock, farm animals, working animals 0.21",False,False,False,ok
+4-196672-A-8.wav,sheep,0.802,"Cattle, bovinae",0.008,0.224,0.061,"Sheep 0.80; Livestock, farm animals, working animals 0.63; Animal 0.59; Bleat 0.48; Goat 0.46",False,False,False,ok
+4-250864-A-8.wav,sheep,0.635,Cat,0.004,0.073,0.065,"Goat 0.64; Animal 0.62; Sheep 0.55; Bleat 0.50; Livestock, farm animals, working animals 0.33",False,False,False,ok
+5-198891-A-8.wav,sheep,0.656,Bird,0.017,0.065,0.023,"Sheep 0.66; Animal 0.58; Goat 0.54; Livestock, farm animals, working animals 0.48; Bleat 0.36",False,False,False,ok
+5-198891-B-8.wav,sheep,0.63,Bird,0.007,0.07,0.02,"Animal 0.70; Goat 0.63; Livestock, farm animals, working animals 0.61; Sheep 0.51; Bleat 0.27",False,False,False,ok
+5-198891-C-8.wav,sheep,0.71,Fowl,0.049,0.106,0.017,"Animal 0.75; Goat 0.71; Livestock, farm animals, working animals 0.67; Sheep 0.43; Bleat 0.21",False,False,False,ok
+5-198891-D-8.wav,sheep,0.703,"Chicken, rooster",0.005,0.123,0.018,"Animal 0.74; Goat 0.70; Livestock, farm animals, working animals 0.58; Sheep 0.53; Bleat 0.32",False,False,False,ok
+5-200329-A-8.wav,sheep,0.668,Dog,0.001,0.076,0.031,"Animal 0.74; Sheep 0.67; Goat 0.51; Livestock, farm animals, working animals 0.44; Bleat 0.39",False,False,False,ok
+5-200329-B-8.wav,sheep,0.723,Dog,0.003,0.054,0.031,"Sheep 0.72; Animal 0.72; Goat 0.51; Livestock, farm animals, working animals 0.45; Bleat 0.44",False,False,False,ok
+5-200329-C-8.wav,sheep,0.596,Dog,0.002,0.062,0.042,"Animal 0.67; Sheep 0.60; Goat 0.49; Livestock, farm animals, working animals 0.46; Bleat 0.40",False,False,False,ok
+5-61635-A-8.wav,sheep,0.65,Dog,0.001,0.066,0.027,"Animal 0.79; Sheep 0.65; Livestock, farm animals, working animals 0.55; Goat 0.40; Bleat 0.30",False,False,False,ok

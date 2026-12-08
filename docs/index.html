@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do audio embeddings match animal taxonomy?</title>
+<meta name="claude:search" content="A student research project page asking whether pretrained audio embedding models place animal sounds near their biological relatives. Visitors pick an animal and a model and listen to its three nearest other-animal recordings, placed on a ruler from same species to different phylum. Includes result tables, charts and a family tree of ten animals, in a sage and forest-green field-guide style.">
+<meta name="description" content="A Deep Learning for Media project: do pretrained audio embeddings place animal sounds near their biological relatives?">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap">
+<style>
+:root {
+  --paper: #E8EBE2;
+  --sheet: #F3F5EF;
+  --ink: #1C2620;
+  --soft: #46524A;
+  --moss: #4E6B48;
+  --rule: #C3CBBD;
+  --amber: #C98A2E;
+  --amber-ink: #8A5A12;
+  --measure: 40rem;
+  --wide: 68rem;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: 'Literata', Georgia, serif; font-size: 1.125rem; line-height: 1.65;
+}
+a { color: var(--moss); text-underline-offset: 0.18em; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
+h1, h2 { font-family: 'Abril Fatface', Georgia, serif; font-weight: 400; line-height: 1.05; letter-spacing: 0.005em; margin: 0; }
+h1 { font-size: clamp(2.6rem, 6.5vw, 5.2rem); max-width: 14ch; }
+h2 { font-size: clamp(1.9rem, 4vw, 2.8rem); margin-bottom: 1.2rem; }
+h3 { font-size: 1.2rem; font-weight: 600; margin: 0 0 .4rem; }
+p { margin: 0 0 1rem; }
+.wrap { width: min(var(--wide), 100% - 2.5rem); margin-inline: auto; }
+.prose > * { max-width: var(--measure); }
+section { padding: 4.5rem 0; border-top: 1px solid var(--rule); }
+
+/* hero */
+header.hero { padding: 5rem 0 3.5rem; }
+.hero .answer { font-size: clamp(1.25rem, 2.2vw, 1.55rem); line-height: 1.45; max-width: 34rem; margin-top: 1.8rem; }
+.byline { color: var(--soft); margin-top: 1.6rem; font-size: 1rem; }
+.links { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.4rem; }
+.links a { display: inline-block; padding: .55rem 1rem; border: 2px solid var(--ink); border-radius: 6px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 1rem; }
+.links a.primary { background: var(--ink); color: var(--paper); }
+
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 3rem; align-items: center; }
+.tree-fig { margin: 0; }
+.tree { width: 100%; max-width: 30rem; height: auto; display: block; }
+.tree .branches line { stroke: var(--ink); stroke-width: 2.2; stroke-linecap: square; }
+.tree .leaf circle { fill: var(--amber); }
+.tree .leaf text { font-family: 'Literata', Georgia, serif; font-size: 17px; fill: var(--ink); }
+.tree .leaf:hover text, .tree .leaf:focus text { fill: var(--moss); text-decoration: underline; }
+.tree .rank { font-family: 'Literata', Georgia, serif; font-size: 12.5px; fill: var(--soft); text-anchor: middle; }
+.tree-fig figcaption { font-size: .92rem; color: var(--soft); margin-top: .4rem; }
+@media (max-width: 860px) { .hero-grid { grid-template-columns: 1fr; } }
+.play { font: inherit; font-size: .92rem; font-weight: 600; display: inline-flex; align-items: center; gap: .45rem;
+  padding: .3rem .75rem .3rem .6rem; border-radius: 999px; border: 1.5px solid var(--ink); background: transparent; color: var(--ink); cursor: pointer; }
+.play::before { content: ""; border-style: solid; border-width: .38em 0 .38em .62em; border-color: transparent transparent transparent currentColor; }
+.play[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.play[aria-pressed="true"]::before { border-width: 0; width: .62em; height: .7em; background: currentColor; }
+.nb .play { margin-top: .35rem; }
+
+/* demo */
+.controls { display: grid; gap: 1rem; margin: 1.6rem 0 1.4rem; }
+.group-label { font-weight: 600; font-size: .95rem; color: var(--soft); margin-bottom: .35rem; }
+.pills { display: flex; flex-wrap: wrap; gap: .4rem; }
+.pills button {
+  font: inherit; font-size: .98rem; padding: .35rem .85rem; border-radius: 999px;
+  border: 1.5px solid var(--rule); background: var(--sheet); color: var(--ink); cursor: pointer;
+}
+.pills button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.query { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.2rem; background: var(--sheet); border-left: 6px solid var(--amber); padding: 1rem 1.2rem; border-radius: 0 8px 8px 0; }
+.query strong { font-size: 1.15rem; }
+audio { height: 34px; max-width: 100%; }
+.ruler { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); margin-top: 1.4rem; border-top: 3px solid var(--ink); }
+.col { border-left: 1px solid var(--rule); padding: .55rem .45rem .8rem; min-height: 11rem; }
+.col:first-child { border-left: 0; }
+.col .tick { font-size: .82rem; line-height: 1.3; color: var(--soft); margin-bottom: .6rem; }
+.col .tick b { display: block; font-size: 1.05rem; color: var(--ink); }
+.nb { background: var(--sheet); border: 1.5px solid var(--rule); border-radius: 8px; padding: .5rem .55rem; margin-bottom: .5rem; }
+.nb .who { font-weight: 600; font-size: .98rem; }
+.nb audio { width: 100%; height: 30px; margin-top: .25rem; }
+.ruler-legend { display: flex; justify-content: space-between; font-size: .9rem; color: var(--soft); margin-top: .35rem; }
+.verdict { margin-top: 1rem; font-size: 1.05rem; }
+.verdict b { color: var(--amber-ink); }
+@media (max-width: 760px) {
+  .ruler { grid-template-columns: 1fr; }
+  .col { border-left: 0; border-bottom: 1px solid var(--rule); min-height: 0; display: grid; grid-template-columns: 8.5rem 1fr; gap: .6rem; }
+  .col .tick { margin: 0; }
+  .ruler-legend { display: none; }
+}
+
+/* two levels */
+.levels { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+.levels .stat { font-family: 'Abril Fatface', Georgia, serif; font-size: 3rem; line-height: 1; color: var(--moss); margin: .4rem 0 .5rem; }
+@media (max-width: 760px) { .levels { grid-template-columns: 1fr; } }
+
+/* tables */
+table { border-collapse: collapse; width: 100%; max-width: 46rem; font-size: 1rem; }
+caption { text-align: left; color: var(--soft); font-size: .95rem; padding-bottom: .6rem; }
+th, td { text-align: left; padding: .6rem .8rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+thead th { border-bottom: 2px solid var(--ink); font-size: .95rem; }
+td.num { font-variant-numeric: tabular-nums; font-size: 1.1rem; }
+td.num .p { display: block; font-size: .82rem; color: var(--soft); }
+td.sig { font-weight: 600; }
+td.sig::after { content: " significant"; font-size: .78rem; font-weight: 400; color: var(--amber-ink); }
+.tablewrap { overflow-x: auto; }
+dl.metrics { display: grid; grid-template-columns: 12rem 1fr; gap: .9rem 1.5rem; max-width: 52rem; margin: 1.5rem 0 0; }
+dl.metrics dt { font-weight: 600; }
+dl.metrics dd { margin: 0; }
+@media (max-width: 760px) { dl.metrics { grid-template-columns: 1fr; gap: .2rem; } dl.metrics dd { margin-bottom: .8rem; } }
+
+figure { margin: 2rem 0; }
+figure img { width: 100%; max-width: 56rem; height: auto; display: block; background: #fff; border: 1px solid var(--rule); border-radius: 6px; }
+figcaption { font-size: .95rem; color: var(--soft); max-width: var(--measure); margin-top: .6rem; }
+ul.plain { padding-left: 1.2rem; max-width: var(--measure); }
+ul.plain li { margin-bottom: .5rem; }
+footer { padding: 3rem 0 4rem; border-top: 1px solid var(--rule); font-size: .95rem; color: var(--soft); }
+footer p { max-width: var(--measure); }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap hero-grid">
+  <div>
+    <h1>Do audio embeddings match animal taxonomy?</h1>
+    <p class="answer">Partly. Pretrained audio models do place animal sounds nearer their biological relatives than chance, and the model trained with language does it best. But much of that comes from what language already knows about animals, not from the sound alone.</p>
+    <p class="byline">Xavier, Ella and Ashrita. Final project for Deep Learning for Media, NYU, Fall 2026.</p>
+    <nav class="links" aria-label="Project links">
+      <a class="primary" href="#listen">Listen to the neighbours</a>
+      <a href="https://github.com/xpinna/dl4m-animal-taxonomy-embeddings">Code on GitHub</a>
+      <a href="https://colab.research.google.com/github/xpinna/dl4m-animal-taxonomy-embeddings/blob/main/notebooks/DL4M_run_all.ipynb">Colab notebook</a>
+    </nav>
+  </div>
+  <figure class="tree-fig"><svg class="tree" viewBox="0 0 470 378" role="img" aria-labelledby="tree-t"><title id="tree-t">Family tree of the ten ESC-50 animals: dog and cat are carnivores; pig, cow and sheep are even-toed hoofed mammals, with cow and sheep in the same family; rooster and hen are the same species, and crow is another bird; frog is an amphibian; insects are arthropods, not vertebrates.</title><g class="branches"><line x1="152" y1="22" x2="336" y2="22"/><line x1="152" y1="56" x2="336" y2="56"/><line x1="152" y1="22" x2="152" y2="56"/><line x1="106" y1="39.0" x2="152" y2="39.0"/><line x1="152" y1="90" x2="336" y2="90"/><line x1="198" y1="124" x2="336" y2="124"/><line x1="198" y1="158" x2="336" y2="158"/><line x1="198" y1="124" x2="198" y2="158"/><line x1="152" y1="141.0" x2="198" y2="141.0"/><line x1="152" y1="90" x2="152" y2="141.0"/><line x1="106" y1="115.5" x2="152" y2="115.5"/><line x1="106" y1="39.0" x2="106" y2="115.5"/><line x1="60" y1="77.25" x2="106" y2="77.25"/><line x1="290" y1="192" x2="336" y2="192"/><line x1="290" y1="226" x2="336" y2="226"/><line x1="290" y1="192" x2="290" y2="226"/><line x1="106" y1="209.0" x2="290" y2="209.0"/><line x1="106" y1="260" x2="336" y2="260"/><line x1="106" y1="209.0" x2="106" y2="260"/><line x1="60" y1="234.5" x2="106" y2="234.5"/><line x1="106" y1="294" x2="336" y2="294"/><line x1="60" y1="294.0" x2="106" y2="294.0"/><line x1="60" y1="77.25" x2="60" y2="294.0"/><line x1="14" y1="201.91666666666666" x2="60" y2="201.91666666666666"/><line x1="60" y1="328" x2="336" y2="328"/><line x1="14" y1="328.0" x2="60" y2="328.0"/><line x1="14" y1="201.91666666666666" x2="14" y2="328.0"/><line x1="0" y1="264.9583333333333" x2="14" y2="264.9583333333333"/></g><text class="rank" x="60" y="368">phylum</text><text class="rank" x="106" y="368">class</text><text class="rank" x="152" y="368">order</text><text class="rank" x="198" y="368">family</text><text class="rank" x="290" y="368">species</text><a href="#listen" data-animal="dog" class="leaf"><circle cx="336" cy="22" r="5"/><text x="350" y="27">Dog</text></a><a href="#listen" data-animal="cat" class="leaf"><circle cx="336" cy="56" r="5"/><text x="350" y="61">Cat</text></a><a href="#listen" data-animal="pig" class="leaf"><circle cx="336" cy="90" r="5"/><text x="350" y="95">Pig</text></a><a href="#listen" data-animal="cow" class="leaf"><circle cx="336" cy="124" r="5"/><text x="350" y="129">Cow</text></a><a href="#listen" data-animal="sheep" class="leaf"><circle cx="336" cy="158" r="5"/><text x="350" y="163">Sheep</text></a><a href="#listen" data-animal="rooster" class="leaf"><circle cx="336" cy="192" r="5"/><text x="350" y="197">Rooster</text></a><a href="#listen" data-animal="hen" class="leaf"><circle cx="336" cy="226" r="5"/><text x="350" y="231">Hen</text></a><a href="#listen" data-animal="crow" class="leaf"><circle cx="336" cy="260" r="5"/><text x="350" y="265">Crow</text></a><a href="#listen" data-animal="frog" class="leaf"><circle cx="336" cy="294" r="5"/><text x="350" y="299">Frog</text></a><a href="#listen" data-animal="insects" class="leaf"><circle cx="336" cy="328" r="5"/><text x="350" y="333">Insects</text></a></svg><figcaption>The ten ESC-50 animals in the tree of life. Pick one to hear its neighbours.</figcaption></figure>
+  </div>
+</header>
+
+<main>
+<section aria-labelledby="why">
+  <div class="wrap prose">
+    <h2 id="why">Where the question came from</h2>
+    <p>Fantasy dragon roars are built from real animal sounds, and they tend to sound more like a lion than like a reptile such as the Komodo dragon. That made us wonder whether, in real life, animals that are close in the tree of life also sound alike, and whether the models that turn audio into numbers, called embeddings, pick up on it.</p>
+    <p>We took 5-second recordings of 21 animals and asked four models, without any training on our part, to turn each recording into a vector. Then we checked whether recordings that end up close together come from related animals.</p>
+  </div>
+</section>
+
+<section id="listen" aria-labelledby="listen-h">
+  <div class="wrap">
+    <div class="prose">
+      <h2 id="listen-h">Listen to the neighbours</h2>
+      <p>Pick an animal and a model. The page plays a typical recording of that animal, then the three recordings of <em>other</em> animals the model considers most similar. Each neighbour is placed by how far apart the two animals are in the tree of life, from the same species on the left to a different phylum on the right.</p>
+    </div>
+    <div class="controls">
+      <div><div class="group-label" id="lbl-animal">Animal</div><div class="pills" role="group" aria-labelledby="lbl-animal" id="animals"></div></div>
+      <div><div class="group-label" id="lbl-model">Model</div><div class="pills" role="group" aria-labelledby="lbl-model" id="models"></div></div>
+    </div>
+    <div class="query" id="query" aria-live="polite"></div>
+    <div class="ruler" id="ruler"></div>
+    <div class="ruler-legend" aria-hidden="true"><span>closer relatives</span><span>more distant</span></div>
+    <p class="verdict" id="verdict" aria-live="polite"></p>
+    <p style="font-size:1rem;color:var(--soft);max-width:var(--measure)">Across all ten animals, a neighbour picked by CLAP is on average <span id="avg-clap"></span> taxonomic ranks away; one picked by the MFCC baseline, <span id="avg-mfcc"></span>. These examples use the ten ESC-50 animals; neighbours from the same original recording are never shown.</p>
+  </div>
+</section>
+
+<section aria-labelledby="measure">
+  <div class="wrap">
+    <h2 id="measure">How we measured it</h2>
+    <div class="prose">
+      <p>Taxonomic distance is the number of ranks you climb before two animals share a group: rooster and hen 0 (same species), cow and sheep 2 (same family), dog and cat 3 (same order), dog and frog 5 (same phylum). We compared it with the distance between recordings in each model’s embedding space, at two levels.</p>
+    </div>
+    <div class="levels">
+      <div>
+        <h3>Are a recording’s neighbours its relatives?</h3>
+        <p>For every recording, take its five nearest recordings of a different animal and check their taxonomy, compared with five random ones.</p>
+        <p class="stat">47%</p>
+        <p>of CLAP’s neighbours share the recording’s family, against 5% by chance (10 animals). With 21 animals, 32% share its genus, against 2%: wolf finds dog, lion finds tiger.</p>
+      </div>
+      <div>
+        <h3>Does the whole space follow the tree?</h3>
+        <p>Average each animal’s recordings into one point, then ask whether animals farther apart in the tree are also farther apart in embedding space.</p>
+        <p class="stat">7 of 9</p>
+        <p>animals whose closest animal under CLAP is also a closest relative, for example cow next to sheep. Random picks would match about 2. MFCC matches 3, PANNs 3, VGGish 2.</p>
+      </div>
+    </div>
+    <dl class="metrics">
+      <dt>Precision@k by rank</dt><dd>Of a recording’s k nearest neighbours, the share in the same family, order or class. It looks directly at the taxonomy of neighbouring samples, and we always compare it with chance.</dd>
+      <dt>Spearman’s ρ</dt><dd>Whether two quantities rise together in rank order, from −1 to 1, without assuming a straight line. Taxonomic distance is a ranking, not an evenly spaced scale, so rank order is all we can fairly compare.</dd>
+      <dt>Mantel test</dt><dd>A p-value for ρ, found by shuffling which animal is which 9,999 times and counting how often chance does as well. Distances between pairs share animals and are not independent, so an ordinary p-value would be too optimistic.</dd>
+      <dt>Partial Mantel test</dt><dd>The same correlation after removing a competing explanation: AudioSet’s pets, livestock and wild-animal labels, or, for CLAP, how the animal names relate in language.</dd>
+      <dt>Bootstrap interval</dt><dd>How much ρ moves when we redraw recordings of the same animals, which shows whether the result depends on which recordings we happened to get.</dd>
+    </dl>
+  </div>
+</section>
+
+<section aria-labelledby="results">
+  <div class="wrap">
+    <h2 id="results">Results</h2>
+    <div class="prose">
+      <p>With ten animals only CLAP tracks taxonomy beyond chance. Adding Freesound recordings to reach 21 animals gives the test enough power, and every deep model then does, while the MFCC baseline still does not.</p>
+    </div>
+    <div class="tablewrap">
+    <table>
+      <caption>Spearman’s ρ between embedding distance and taxonomic distance, one point per animal. Higher means the embedding space follows the tree more closely.</caption>
+      <thead><tr><th scope="col">Model</th><th scope="col">10 animals</th><th scope="col">21 animals</th><th scope="col">21 animals, AudioSet grouping removed</th></tr></thead>
+      <tbody>
+<tr><th scope='row'>CLAP</th><td class='num sig'>0.53<span class='p'>p = 0.028</span></td><td class='num sig'>0.44<span class='p'>p = &lt;0.001</span></td><td class='num'>0.47<span class='p'>p = &lt;0.001</span></td></tr>
+<tr><th scope='row'>PANNs</th><td class='num'>0.25<span class='p'>p = 0.128</span></td><td class='num sig'>0.30<span class='p'>p = 0.015</span></td><td class='num'>0.34<span class='p'>p = 0.006</span></td></tr>
+<tr><th scope='row'>VGGish</th><td class='num'>0.23<span class='p'>p = 0.113</span></td><td class='num sig'>0.28<span class='p'>p = 0.010</span></td><td class='num'>0.28<span class='p'>p = 0.008</span></td></tr>
+<tr><th scope='row'>MFCC</th><td class='num'>0.07<span class='p'>p = 0.351</span></td><td class='num'>0.16<span class='p'>p = 0.090</span></td><td class='num'>0.16<span class='p'>p = 0.090</span></td></tr>
+      </tbody>
+    </table>
+    </div>
+    <figure>
+      <img src="img/fig_class_rho.png" alt="Bar chart of Spearman's rho for each model in four analysis variants, with 95% bootstrap intervals. CLAP is highest in every variant, around 0.44 to 0.56, and significant in all of them." loading="lazy" width="1350" height="675">
+      <figcaption>The same correlation in every analysis variant: 10 animals, plus crickets, with background-contaminated recordings removed, and with Freesound animals. Whiskers are 95% bootstrap intervals; a star marks Mantel p &lt; 0.05.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/fig_retrieval_lift.png" alt="Bar chart of how many times more often than chance each model's neighbours share each taxonomic rank. PANNs and CLAP are 4 to 9 times above chance at order, family and genus level; MFCC and VGGish stay near chance." loading="lazy" width="1350" height="675">
+      <figcaption>How many times more often than chance a recording’s nearest other-animal neighbours share each rank. Genus and species among the ten ESC-50 animals come only from rooster and hen.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/fig_loo.png" alt="Line chart of each model's rho when one animal is left out. CLAP stays between 0.5 and 0.72 except when insects are removed, where it drops to about 0.14." loading="lazy" width="1350" height="675">
+      <figcaption>Leaving one animal out at a time. Much of the overall correlation comes from insects sounding unlike every vertebrate: without them CLAP’s ρ falls to about 0.14.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section aria-labelledby="words">
+  <div class="wrap prose">
+    <h2 id="words">Is it the sound or the words?</h2>
+    <p>CLAP learned to match audio with text captions, so we gave its text encoder only the animal names, with no audio at all. The names alone track taxonomy as well as CLAP’s audio does (ρ = 0.54 for the words against 0.53 for the audio, 10 animals), and the audio and word spaces closely resemble each other (ρ = 0.56).</p>
+    <p>Once the word space is accounted for, CLAP’s audio still carries some taxonomy with 21 animals (ρ = 0.23, p = 0.012), about the level PANNs and VGGish reach from sound alone. Our reading: CLAP’s advantage largely comes from language knowledge about animals, on top of roughly the same acoustic signal the other models find.</p>
+  </div>
+</section>
+
+<section aria-labelledby="limits">
+  <div class="wrap">
+    <h2 id="limits">What to keep in mind</h2>
+    <ul class="plain">
+      <li>ESC-50 has only ten animals, so tests on those ten have little statistical power. The results became clear only with the 21-animal set.</li>
+      <li>The added animals came from Freesound and the original ten from ESC-50, so recording style differs between the two groups. The MFCC baseline staying non-significant suggests this is not what drives the result, but we did not test it directly.</li>
+      <li>Dog and cat never end up next to each other in CLAP: a bark and a meow are different kinds of call. Sound follows how a call is made at least as much as lineage.</li>
+      <li>Rooster and hen are the same species, and “insects”, “frog” and “crow” each mix species, so they are only scored down to the rank that is known.</li>
+      <li>Some recordings came from one original file, and a few were saved under two animal labels. Same-recording neighbours are never counted, and the double-labelled recordings were removed.</li>
+      <li>Linnaean ranks are a coarse stand-in for evolutionary distance.</li>
+    </ul>
+  </div>
+</section>
+
+<section aria-labelledby="repro">
+  <div class="wrap prose">
+    <h2 id="repro">Run it yourself</h2>
+    <p>The whole analysis runs from one Colab notebook in about 20 minutes: it downloads ESC-50, extracts embeddings with all four models, runs every test and writes a report. The <a href="https://github.com/xpinna/dl4m-animal-taxonomy-embeddings">repository</a> has the documented code, the taxonomy table, every result table and a guide to reading them.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Recordings from <a href="https://github.com/karolpiczak/ESC-50">ESC-50</a> (K. J. Piczak, 2015), licensed CC BY-NC 3.0; the original clips come from <a href="https://freesound.org">Freesound</a>. Additional animals for the analysis came from Freesound under CC0 and CC BY licences; attribution for each is listed in the repository. Models: <a href="https://github.com/qiuqiangkong/panns_inference">PANNs</a>, <a href="https://github.com/LAION-AI/CLAP">LAION-CLAP</a>, <a href="https://github.com/harritaylor/torchvggish">VGGish (PyTorch port)</a>.</p>
+  </div>
+</footer>
+
+<script>
+const DEMO = {"queries":[{"clip":"2-122104-B-0.wav","animal":"dog","neighbours":{"clap":[{"clip":"2-109231-C-9.wav","animal":"crow","ranks_apart":5,"shared":"phylum"},{"clip":"2-108766-A-9.wav","animal":"crow","ranks_apart":5,"shared":"phylum"},{"clip":"4-138344-A-9.wav","animal":"crow","ranks_apart":5,"shared":"phylum"}],"panns":[{"clip":"5-103418-A-2.wav","animal":"pig","ranks_apart":4,"shared":"class"},{"clip":"4-133047-B-5.wav","animal":"cat","ranks_apart":3,"shared":"order"},{"clip":"3-95695-A-5.wav","animal":"cat","ranks_apart":3,"shared":"order"}],"vggish":[{"clip":"5-200334-A-1.wav","animal":"rooster","ranks_apart":5,"shared":"phylum"},{"clip":"5-200339-A-1.wav","animal":"rooster","ranks_apart":5,"shared":"phylum"},{"clip":"3-171281-A-6.wav","animal":"hen","ranks_apart":5,"shared":"phylum"}],"mfcc":[{"clip":"5-244315-B-6.wav","animal":"hen","ranks_apart":5,"shared":"phylum"},{"clip":"5-156026-A-4.wav","animal":"frog","ranks_apart":5,"shared":"phylum"},{"clip":"3-146964-A-5.wav","animal":"cat","ranks_apart":3,"shared":"order"}]}},{"clip":"2-69131-A-5.wav","animal":"cat","neighbours":{"clap":[{"clip":"4-250864-A-8.wav","animal":"sheep","ranks_apart":4,"shared":"class"},{"clip":"4-250869-C-2.wav","animal":"pig","ranks_apart":4,"shared":"class"},{"clip":"1-75190-A-8.wav","animal":"sheep","ranks_apart":4,"shared":"class"}],"panns":[{"clip":"5-9032-A-0.wav","animal":"dog","ranks_apart":3,"shared":"order"},{"clip":"4-250869-C-2.wav","animal":"pig","ranks_apart":4,"shared":"class"},{"clip":"5-208030-A-0.wav","animal":"dog","ranks_apart":3,"shared":"order"}],"vggish":[{"clip":"4-183487-A-1.wav","animal":"rooster","ranks_apart":5,"shared":"phylum"},{"clip":"1-34119-B-1.wav","animal":"rooster","ranks_apart":5,"shared":"phylum"},{"clip":"2-71162-A-1.wav","animal":"rooster","ranks_apart":5,"shared":"phylum"}],"mfcc":[{"clip":"5-9032-A-0.wav","animal":"dog","ranks_apart":3,"shared":"order"},{"clip":"2-95035-A-1.wav","animal":"rooster","ranks_apart":5,"shared":"phylum"},{"clip":"2-71162-A-1.wav","animal":"rooster","ranks_apart":5,"shared":"phylum"}]}},{"clip":"4-213915-C-3.wav","animal":"cow","neighbours":{"clap":[{"clip":"2-110614-B-8.wav","animal":"sheep","ranks_apart":2,"shared":"family"},{"clip":"1-196660-A-8.wav","animal":"sheep","ranks_apart":2,"shared":"family"},{"clip":"2-110614-A-8.wav","animal":"sheep","ranks_apart":2,"shared":"family"}],"panns":[{"clip":"4-188703-C-8.wav","animal":"sheep","ranks_apart":2,"shared":"family"},{"clip":"2-82077-A-7.wav","animal":"insects","ranks_apart":6,"shared":null},{"clip":"5-103415-A-2.wav","animal":"pig","ranks_apart":3,"shared":"order"}],"vggish":[{"clip":"2-110614-B-8.wav","animal":"sheep","ranks_apart":2,"shared":"family"},{"clip":"3-20861-A-8.wav","animal":"sheep","ranks_apart":2,"shared":"family"},{"clip":"3-110913-A-7.wav","animal":"insects","ranks_apart":6,"shared":null}],"mfcc":[{"clip":"1-208757-C-2.wav","animal":"pig","ranks_apart":3,"shared":"order"},{"clip":"3-20861-A-8.wav","animal":"sheep","ranks_apart":2,"shared":"family"},{"clip":"1-208757-E-2.wav","animal":"pig","ranks_apart":3,"shared":"order"}]}},{"clip":"3-140199-D-8.wav","animal":"sheep","neighbours":{"clap":[{"clip":"2-117795-B-3.wav","animal":"cow","ranks_apart":2,"shared":"family"},{"clip":"3-126358-B-3.wav","animal":"cow","ranks_apart":2,"shared":"family"},{"clip":"4-181955-C-3.wav","animal":"cow","ranks_apart":2,"shared":"family"}],"panns":[{"clip":"1-56380-A-5.wav","animal":"cat","ranks_apart":4,"shared":"class"},{"clip":"2-52789-A-4.wav","animal":"frog","ranks_apart":5,"shared":"phylum"},{"clip":"4-174860-A-3.wav","animal":"cow","ranks_apart":2,"shared":"family"}],"vggish":[{"clip":"3-112397-A-9.wav","animal":"crow","ranks_apart":5,"shared":"phylum"},{"clip":"5-213836-C-9.wav","animal":"crow","ranks_apart":5,"shared":"phylum"},{"clip":"3-129264-A-9.wav","animal":"crow","ranks_apart":5,"shared":"phylum"}],"mfcc":[{"clip":"4-181955-C-3.wav","animal":"cow","ranks_apart":2,"shared":"family"},{"clip":"2-117795-A-3.wav","animal":"cow","ranks_apart":2,"shared":"family"},{"clip":"4-181955-B-3.wav","animal":"cow","ranks_apart":2,"shared":"family"}]}},{"clip":"1-260640-B-2.wav","animal":"pig","neighbours":{"clap":[{"clip":"1-202111-A-3.wav","animal":"cow","ranks_apart":3,"shared":"order"},{"clip":"4-174860-B-3.wav","animal":"cow","ranks_apart":3,"shared":"order"},{"clip":"5-194899-A-3.wav","animal":"cow","ranks_apart":3,"shared":"order"}],"panns":[{"clip":"5-194899-C-3.wav","animal":"cow","ranks_apart":3,"shared":"order"},{"clip":"5-203128-B-0.wav","animal":"dog","ranks_apart":4,"shared":"class"},{"clip":"4-184575-A-0.wav","animal":"dog","ranks_apart":4,"shared":"class"}],"vggish":[{"clip":"5-244315-C-6.wav","animal":"hen","ranks_apart":5,"shared":"phylum"},{"clip":"2-119161-B-8.wav","animal":"sheep","ranks_apart":3,"shared":"order"},{"clip":"2-119161-C-8.wav","animal":"sheep","ranks_apart":3,"shared":"order"}],"mfcc":[{"clip":"1-18755-A-4.wav","animal":"frog","ranks_apart":5,"shared":"phylum"},{"clip":"5-213836-B-9.wav","animal":"crow","ranks_apart":5,"shared":"phylum"},{"clip":"1-18755-B-4.wav","animal":"frog","ranks_apart":5,"shared":"phylum"}]}},{"clip":"3-145382-A-1.wav","animal":"rooster","neighbours":{"clap":[{"clip":"2-75726-A-6.wav","animal":"hen","ranks_apart":0,"shared":"species"},{"clip":"2-76868-A-6.wav","animal":"hen","ranks_apart":0,"shared":"species"},{"clip":"2-120586-A-6.wav","animal":"hen","ranks_apart":0,"shared":"species"}],"panns":[{"clip":"2-75726-A-6.wav","animal":"hen","ranks_apart":0,"shared":"species"},{"clip":"3-188390-A-6.wav","animal":"hen","ranks_apart":0,"shared":"species"},{"clip":"2-120586-A-6.wav","animal":"hen","ranks_apart":0,"shared":"species"}],"vggish":[{"clip":"2-120586-A-6.wav","animal":"hen","ranks_apart":0,"shared":"species"},{"clip":"2-75726-A-6.wav","animal":"hen","ranks_apart":0,"shared":"species"},{"clip":"2-118964-A-0.wav","animal":"dog","ranks_apart":5,"shared":"phylum"}],"mfcc":[{"clip":"4-161303-A-5.wav","animal":"cat","ranks_apart":5,"shared":"phylum"},{"clip":"3-163459-A-0.wav","animal":"dog","ranks_apart":5,"shared":"phylum"},{"clip":"2-118072-A-0.wav","animal":"dog","ranks_apart":5,"shared":"phylum"}]}},{"clip":"2-127109-A-6.wav","animal":"hen","neighbours":{"clap":[{"clip":"2-81270-A-1.wav","animal":"rooster","ranks_apart":0,"shared":"species"},{"clip":"1-39923-A-1.wav","animal":"rooster","ranks_apart":0,"shared":"species"},{"clip":"2-95258-B-1.wav","animal":"rooster","ranks_apart":0,"shared":"species"}],"panns":[{"clip":"2-95258-B-1.wav","animal":"rooster","ranks_apart":0,"shared":"species"},{"clip":"3-116135-A-1.wav","animal":"rooster","ranks_apart":0,"shared":"species"},{"clip":"2-95258-A-1.wav","animal":"rooster","ranks_apart":0,"shared":"species"}],"vggish":[{"clip":"4-132383-A-2.wav","animal":"pig","ranks_apart":5,"shared":"phylum"},{"clip":"5-198891-B-8.wav","animal":"sheep","ranks_apart":5,"shared":"phylum"},{"clip":"2-81270-A-1.wav","animal":"rooster","ranks_apart":0,"shared":"species"}],"mfcc":[{"clip":"5-198891-D-8.wav","animal":"sheep","ranks_apart":5,"shared":"phylum"},{"clip":"1-30344-A-0.wav","animal":"dog","ranks_apart":5,"shared":"phylum"},{"clip":"5-194899-A-3.wav","animal":"cow","ranks_apart":5,"shared":"phylum"}]}},{"clip":"1-56233-A-9.wav","animal":"crow","neighbours":{"clap":[{"clip":"1-31251-B-6.wav","animal":"hen","ranks_apart":4,"shared":"class"},{"clip":"3-171281-A-6.wav","animal":"hen","ranks_apart":4,"shared":"class"},{"clip":"1-27724-A-1.wav","animal":"rooster","ranks_apart":4,"shared":"class"}],"panns":[{"clip":"5-156026-A-4.wav","animal":"frog","ranks_apart":5,"shared":"phylum"},{"clip":"5-156026-B-4.wav","animal":"frog","ranks_apart":5,"shared":"phylum"},{"clip":"5-156026-D-4.wav","animal":"frog","ranks_apart":5,"shared":"phylum"}],"vggish":[{"clip":"2-95258-B-1.wav","animal":"rooster","ranks_apart":4,"shared":"class"},{"clip":"4-164021-A-1.wav","animal":"rooster","ranks_apart":4,"shared":"class"},{"clip":"3-70962-A-4.wav","animal":"frog","ranks_apart":5,"shared":"phylum"}],"mfcc":[{"clip":"1-31251-B-6.wav","animal":"hen","ranks_apart":4,"shared":"class"},{"clip":"2-69131-B-5.wav","animal":"cat","ranks_apart":5,"shared":"phylum"},{"clip":"1-72229-B-6.wav","animal":"hen","ranks_apart":4,"shared":"class"}]}},{"clip":"2-32515-D-4.wav","animal":"frog","neighbours":{"clap":[{"clip":"2-158746-B-2.wav","animal":"pig","ranks_apart":5,"shared":"phylum"},{"clip":"2-158746-C-2.wav","animal":"pig","ranks_apart":5,"shared":"phylum"},{"clip":"4-253649-A-6.wav","animal":"hen","ranks_apart":5,"shared":"phylum"}],"panns":[{"clip":"2-182508-B-8.wav","animal":"sheep","ranks_apart":5,"shared":"phylum"},{"clip":"2-82077-A-7.wav","animal":"insects","ranks_apart":6,"shared":null},{"clip":"2-81970-A-7.wav","animal":"insects","ranks_apart":6,"shared":null}],"vggish":[{"clip":"2-95258-B-1.wav","animal":"rooster","ranks_apart":5,"shared":"phylum"},{"clip":"4-173865-B-9.wav","animal":"crow","ranks_apart":5,"shared":"phylum"},{"clip":"4-164021-A-1.wav","animal":"rooster","ranks_apart":5,"shared":"phylum"}],"mfcc":[{"clip":"2-109231-B-9.wav","animal":"crow","ranks_apart":5,"shared":"phylum"},{"clip":"1-5996-A-6.wav","animal":"hen","ranks_apart":5,"shared":"phylum"},{"clip":"5-248341-C-6.wav","animal":"hen","ranks_apart":5,"shared":"phylum"}]}},{"clip":"3-110913-C-7.wav","animal":"insects","neighbours":{"clap":[{"clip":"5-198891-B-8.wav","animal":"sheep","ranks_apart":6,"shared":null},{"clip":"5-198891-A-8.wav","animal":"sheep","ranks_apart":6,"shared":null},{"clip":"5-61635-A-8.wav","animal":"sheep","ranks_apart":6,"shared":null}],"panns":[{"clip":"3-83527-A-4.wav","animal":"frog","ranks_apart":6,"shared":null},{"clip":"1-31836-A-4.wav","animal":"frog","ranks_apart":6,"shared":null},{"clip":"4-99644-D-4.wav","animal":"frog","ranks_apart":6,"shared":null}],"vggish":[{"clip":"1-260640-A-2.wav","animal":"pig","ranks_apart":6,"shared":null},{"clip":"4-188703-A-8.wav","animal":"sheep","ranks_apart":6,"shared":null},{"clip":"4-188703-C-8.wav","animal":"sheep","ranks_apart":6,"shared":null}],"mfcc":[{"clip":"2-104877-A-3.wav","animal":"cow","ranks_apart":6,"shared":null},{"clip":"5-169983-A-5.wav","animal":"cat","ranks_apart":6,"shared":null},{"clip":"1-202111-A-3.wav","animal":"cow","ranks_apart":6,"shared":null}]}}],"clips":{"1-56380-A-5.wav":{"animal":"cat"},"2-69131-A-5.wav":{"animal":"cat"},"2-69131-B-5.wav":{"animal":"cat"},"3-146964-A-5.wav":{"animal":"cat"},"3-95695-A-5.wav":{"animal":"cat"},"4-133047-B-5.wav":{"animal":"cat"},"4-161303-A-5.wav":{"animal":"cat"},"5-169983-A-5.wav":{"animal":"cat"},"1-202111-A-3.wav":{"animal":"cow"},"2-104877-A-3.wav":{"animal":"cow"},"2-117795-A-3.wav":{"animal":"cow"},"2-117795-B-3.wav":{"animal":"cow"},"3-126358-B-3.wav":{"animal":"cow"},"4-174860-A-3.wav":{"animal":"cow"},"4-174860-B-3.wav":{"animal":"cow"},"4-181955-B-3.wav":{"animal":"cow"},"4-181955-C-3.wav":{"animal":"cow"},"4-213915-C-3.wav":{"animal":"cow"},"5-194899-A-3.wav":{"animal":"cow"},"5-194899-C-3.wav":{"animal":"cow"},"1-56233-A-9.wav":{"animal":"crow"},"2-108766-A-9.wav":{"animal":"crow"},"2-109231-B-9.wav":{"animal":"crow"},"2-109231-C-9.wav":{"animal":"crow"},"3-112397-A-9.wav":{"animal":"crow"},"3-129264-A-9.wav":{"animal":"crow"},"4-138344-A-9.wav":{"animal":"crow"},"4-173865-B-9.wav":{"animal":"crow"},"5-213836-B-9.wav":{"animal":"crow"},"5-213836-C-9.wav":{"animal":"crow"},"1-30344-A-0.wav":{"animal":"dog"},"2-118072-A-0.wav":{"animal":"dog"},"2-118964-A-0.wav":{"animal":"dog"},"2-122104-B-0.wav":{"animal":"dog"},"3-163459-A-0.wav":{"animal":"dog"},"4-184575-A-0.wav":{"animal":"dog"},"5-203128-B-0.wav":{"animal":"dog"},"5-208030-A-0.wav":{"animal":"dog"},"5-9032-A-0.wav":{"animal":"dog"},"1-18755-A-4.wav":{"animal":"frog"},"1-18755-B-4.wav":{"animal":"frog"},"1-31836-A-4.wav":{"animal":"frog"},"2-32515-D-4.wav":{"animal":"frog"},"2-52789-A-4.wav":{"animal":"frog"},"3-70962-A-4.wav":{"animal":"frog"},"3-83527-A-4.wav":{"animal":"frog"},"4-99644-D-4.wav":{"animal":"frog"},"5-156026-A-4.wav":{"animal":"frog"},"5-156026-B-4.wav":{"animal":"frog"},"5-156026-D-4.wav":{"animal":"frog"},"1-31251-B-6.wav":{"animal":"hen"},"1-5996-A-6.wav":{"animal":"hen"},"1-72229-B-6.wav":{"animal":"hen"},"2-120586-A-6.wav":{"animal":"hen"},"2-127109-A-6.wav":{"animal":"hen"},"2-75726-A-6.wav":{"animal":"hen"},"2-76868-A-6.wav":{"animal":"hen"},"3-171281-A-6.wav":{"animal":"hen"},"3-188390-A-6.wav":{"animal":"hen"},"4-253649-A-6.wav":{"animal":"hen"},"5-244315-B-6.wav":{"animal":"hen"},"5-244315-C-6.wav":{"animal":"hen"},"5-248341-C-6.wav":{"animal":"hen"},"2-81970-A-7.wav":{"animal":"insects"},"2-82077-A-7.wav":{"animal":"insects"},"3-110913-A-7.wav":{"animal":"insects"},"3-110913-C-7.wav":{"animal":"insects"},"1-208757-C-2.wav":{"animal":"pig"},"1-208757-E-2.wav":{"animal":"pig"},"1-260640-A-2.wav":{"animal":"pig"},"1-260640-B-2.wav":{"animal":"pig"},"2-158746-B-2.wav":{"animal":"pig"},"2-158746-C-2.wav":{"animal":"pig"},"4-132383-A-2.wav":{"animal":"pig"},"4-250869-C-2.wav":{"animal":"pig"},"5-103415-A-2.wav":{"animal":"pig"},"5-103418-A-2.wav":{"animal":"pig"},"1-27724-A-1.wav":{"animal":"rooster"},"1-34119-B-1.wav":{"animal":"rooster"},"1-39923-A-1.wav":{"animal":"rooster"},"2-71162-A-1.wav":{"animal":"rooster"},"2-81270-A-1.wav":{"animal":"rooster"},"2-95035-A-1.wav":{"animal":"rooster"},"2-95258-A-1.wav":{"animal":"rooster"},"2-95258-B-1.wav":{"animal":"rooster"},"3-116135-A-1.wav":{"animal":"rooster"},"3-145382-A-1.wav":{"animal":"rooster"},"4-164021-A-1.wav":{"animal":"rooster"},"4-183487-A-1.wav":{"animal":"rooster"},"5-200334-A-1.wav":{"animal":"rooster"},"5-200339-A-1.wav":{"animal":"rooster"},"1-196660-A-8.wav":{"animal":"sheep"},"1-75190-A-8.wav":{"animal":"sheep"},"2-110614-A-8.wav":{"animal":"sheep"},"2-110614-B-8.wav":{"animal":"sheep"},"2-119161-B-8.wav":{"animal":"sheep"},"2-119161-C-8.wav":{"animal":"sheep"},"2-182508-B-8.wav":{"animal":"sheep"},"3-140199-D-8.wav":{"animal":"sheep"},"3-20861-A-8.wav":{"animal":"sheep"},"4-188703-A-8.wav":{"animal":"sheep"},"4-188703-C-8.wav":{"animal":"sheep"},"4-250864-A-8.wav":{"animal":"sheep"},"5-198891-A-8.wav":{"animal":"sheep"},"5-198891-B-8.wav":{"animal":"sheep"},"5-198891-D-8.wav":{"animal":"sheep"},"5-61635-A-8.wav":{"animal":"sheep"}}};
+const NAMES = {dog:'Dog',cat:'Cat',cow:'Cow',sheep:'Sheep',pig:'Pig',rooster:'Rooster',hen:'Hen',crow:'Crow',frog:'Frog',insects:'Insects'};
+const MODELS = [['clap','CLAP'],['panns','PANNs'],['vggish','VGGish'],['mfcc','MFCC']];
+const TICKS = [['0','same species'],['1','same genus'],['2','same family'],['3','same order'],['4','same class'],['5','same phylum'],['6','different phylum']];
+let state = {animal: DEMO.queries[0].animal, model: 'clap'};
+const src = c => 'audio/' + c.replace('.wav', '.mp3');
+const player = new Audio(); let playing = null;
+function playBtn(clip, name) {
+  const on = playing === clip;
+  return `<button type="button" class="play" data-clip="${clip}" aria-pressed="${on}" aria-label="${on ? 'Stop' : 'Play'} the ${name.toLowerCase()} recording">${on ? 'Stop' : 'Play'}</button>`;
+}
+function syncButtons() {
+  document.querySelectorAll('.play').forEach(b => {
+    const on = b.dataset.clip === playing;
+    b.setAttribute('aria-pressed', String(on)); b.textContent = on ? 'Stop' : 'Play';
+  });
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('.play'); if (!b) return;
+  const clip = b.dataset.clip;
+  if (playing === clip) { player.pause(); playing = null; }
+  else { player.src = src(clip); player.play(); playing = clip; }
+  syncButtons();
+});
+player.addEventListener('ended', () => { playing = null; syncButtons(); });
+document.querySelectorAll('.tree .leaf').forEach(a => a.addEventListener('click', () => { state.animal = a.dataset.animal; render(); }));
+function pills(el, items, key) {
+  el.innerHTML = '';
+  for (const [val, label] of items) {
+    const b = document.createElement('button');
+    b.type = 'button'; b.textContent = label;
+    b.setAttribute('aria-pressed', String(state[key] === val));
+    b.addEventListener('click', () => { state[key] = val; render(); });
+    el.appendChild(b);
+  }
+}
+function render() {
+  pills(document.getElementById('animals'), DEMO.queries.map(q => [q.animal, NAMES[q.animal] || q.animal]), 'animal');
+  pills(document.getElementById('models'), MODELS, 'model');
+  const q = DEMO.queries.find(x => x.animal === state.animal);
+  const modelName = MODELS.find(m => m[0] === state.model)[1];
+  document.getElementById('query').innerHTML =
+    `<strong>${NAMES[q.animal]}</strong><span>a typical recording</span>${playBtn(q.clip, NAMES[q.animal])}`;
+  const ruler = document.getElementById('ruler'); ruler.innerHTML = '';
+  const nbs = q.neighbours[state.model];
+  TICKS.forEach(([n, label], i) => {
+    const col = document.createElement('div'); col.className = 'col';
+    col.innerHTML = `<div class="tick"><b>${n}</b>${label}</div>`;
+    const holder = document.createElement('div');
+    nbs.filter(x => x.ranks_apart === i).forEach(x => {
+      const d = document.createElement('div'); d.className = 'nb';
+      d.innerHTML = `<div class="who">${NAMES[x.animal] || x.animal}</div>${playBtn(x.clip, NAMES[x.animal])}`;
+      holder.appendChild(d);
+    });
+    col.appendChild(holder); ruler.appendChild(col);
+  });
+  const avg = nbs.reduce((s, x) => s + x.ranks_apart, 0) / nbs.length;
+  const best = Math.min(...nbs.map(x => x.ranks_apart));
+  const closest = nbs.filter(x => x.ranks_apart === best).map(x => NAMES[x.animal]);
+  document.getElementById('verdict').innerHTML =
+    `The neighbours ${modelName} picks for the ${NAMES[q.animal].toLowerCase()} are on average <b>${avg.toFixed(1)} ranks</b> away; the closest relative among them is ${[...new Set(closest)].join(' and ')} (${TICKS[best][1]}).`;
+}
+function overall(m) {
+  const all = DEMO.queries.flatMap(q => q.neighbours[m].map(x => x.ranks_apart));
+  return (all.reduce((a, b) => a + b, 0) / all.length).toFixed(1);
+}
+document.getElementById('avg-clap').textContent = overall('clap');
+document.getElementById('avg-mfcc').textContent = overall('mfcc');
+render();
+</script>
+</body>
+</html>

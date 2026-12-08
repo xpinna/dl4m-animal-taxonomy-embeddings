@@ -1,0 +1,725 @@
+path,category,fold,source,recording,phylum,class,order,family,genus,species,audioset_group
+ESC-50/audio/1-34094-A-5.wav,cat,1,esc50,esc50_34094,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/1-34094-B-5.wav,cat,1,esc50,esc50_34094,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/1-47819-A-5.wav,cat,1,esc50,esc50_47819,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/1-47819-B-5.wav,cat,1,esc50,esc50_47819,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/1-47819-C-5.wav,cat,1,esc50,esc50_47819,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/1-56380-A-5.wav,cat,1,esc50,esc50_56380,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/1-56380-B-5.wav,cat,1,esc50,esc50_56380,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/1-79113-A-5.wav,cat,1,esc50,esc50_79113,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/2-110010-A-5.wav,cat,2,esc50,esc50_110010,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/2-110011-A-5.wav,cat,2,esc50,esc50_110011,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/2-69131-A-5.wav,cat,2,esc50,esc50_69131,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/2-69131-B-5.wav,cat,2,esc50,esc50_69131,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/2-82274-A-5.wav,cat,2,esc50,esc50_82274,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/2-82274-B-5.wav,cat,2,esc50,esc50_82274,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/2-83934-A-5.wav,cat,2,esc50,esc50_83934,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/2-83934-B-5.wav,cat,2,esc50,esc50_83934,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/3-146964-A-5.wav,cat,3,esc50,esc50_146964,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/3-146965-A-5.wav,cat,3,esc50,esc50_146965,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/3-146972-A-5.wav,cat,3,esc50,esc50_146972,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/3-95694-A-5.wav,cat,3,esc50,esc50_95694,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/3-95695-A-5.wav,cat,3,esc50,esc50_95695,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/3-95695-B-5.wav,cat,3,esc50,esc50_95695,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/3-95697-A-5.wav,cat,3,esc50,esc50_95697,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/3-95698-A-5.wav,cat,3,esc50,esc50_95698,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/4-120160-A-5.wav,cat,4,esc50,esc50_120160,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/4-133047-A-5.wav,cat,4,esc50,esc50_133047,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/4-133047-B-5.wav,cat,4,esc50,esc50_133047,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/4-133047-C-5.wav,cat,4,esc50,esc50_133047,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/4-149940-A-5.wav,cat,4,esc50,esc50_149940,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/4-149940-B-5.wav,cat,4,esc50,esc50_149940,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/4-161303-A-5.wav,cat,4,esc50,esc50_161303,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/4-161303-B-5.wav,cat,4,esc50,esc50_161303,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/5-169983-A-5.wav,cat,5,esc50,esc50_169983,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/5-172299-A-5.wav,cat,5,esc50,esc50_172299,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/5-172639-A-5.wav,cat,5,esc50,esc50_172639,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/5-177614-A-5.wav,cat,5,esc50,esc50_177614,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/5-214759-A-5.wav,cat,5,esc50,esc50_214759,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/5-214759-B-5.wav,cat,5,esc50,esc50_214759,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/5-256452-A-5.wav,cat,5,esc50,esc50_256452,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/5-259169-A-5.wav,cat,5,esc50,esc50_259169,Chordata,Mammalia,Carnivora,Felidae,Felis,Felis catus,pets
+ESC-50/audio/1-16568-A-3.wav,cow,1,esc50,esc50_16568,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/1-202111-A-3.wav,cow,1,esc50,esc50_202111,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/1-58277-A-3.wav,cow,1,esc50,esc50_58277,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/1-69422-A-3.wav,cow,1,esc50,esc50_69422,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/1-69641-A-3.wav,cow,1,esc50,esc50_69641,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/1-77160-A-3.wav,cow,1,esc50,esc50_77160,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/1-77241-A-3.wav,cow,1,esc50,esc50_77241,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/1-81269-A-3.wav,cow,1,esc50,esc50_81269,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/2-103423-A-3.wav,cow,2,esc50,esc50_103423,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/2-103424-A-3.wav,cow,2,esc50,esc50_103424,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/2-103426-A-3.wav,cow,2,esc50,esc50_103426,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/2-103427-A-3.wav,cow,2,esc50,esc50_103427,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/2-103428-A-3.wav,cow,2,esc50,esc50_103428,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/2-104877-A-3.wav,cow,2,esc50,esc50_104877,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/2-117795-A-3.wav,cow,2,esc50,esc50_117795,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/2-117795-B-3.wav,cow,2,esc50,esc50_117795,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/3-124376-A-3.wav,cow,3,esc50,esc50_124376,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/3-124376-B-3.wav,cow,3,esc50,esc50_124376,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/3-126358-A-3.wav,cow,3,esc50,esc50_126358,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/3-126358-B-3.wav,cow,3,esc50,esc50_126358,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/3-152039-A-3.wav,cow,3,esc50,esc50_152039,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/3-152039-B-3.wav,cow,3,esc50,esc50_152039,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/3-160993-A-3.wav,cow,3,esc50,esc50_160993,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/3-163727-A-3.wav,cow,3,esc50,esc50_163727,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/4-174860-A-3.wav,cow,4,esc50,esc50_174860,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/4-174860-B-3.wav,cow,4,esc50,esc50_174860,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/4-181955-A-3.wav,cow,4,esc50,esc50_181955,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/4-181955-B-3.wav,cow,4,esc50,esc50_181955,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/4-181955-C-3.wav,cow,4,esc50,esc50_181955,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/4-213915-A-3.wav,cow,4,esc50,esc50_213915,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/4-213915-B-3.wav,cow,4,esc50,esc50_213915,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/4-213915-C-3.wav,cow,4,esc50,esc50_213915,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/5-194899-A-3.wav,cow,5,esc50,esc50_194899,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/5-194899-B-3.wav,cow,5,esc50,esc50_194899,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/5-194899-C-3.wav,cow,5,esc50,esc50_194899,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/5-194899-D-3.wav,cow,5,esc50,esc50_194899,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/5-202795-A-3.wav,cow,5,esc50,esc50_202795,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/5-242492-A-3.wav,cow,5,esc50,esc50_242492,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/5-253085-A-3.wav,cow,5,esc50,esc50_253085,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/5-253085-B-3.wav,cow,5,esc50,esc50_253085,Chordata,Mammalia,Artiodactyla,Bovidae,Bos,Bos taurus,livestock
+ESC-50/audio/1-103298-A-9.wav,crow,1,esc50,esc50_103298,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/1-39835-A-9.wav,crow,1,esc50,esc50_39835,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/1-39835-B-9.wav,crow,1,esc50,esc50_39835,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/1-56233-A-9.wav,crow,1,esc50,esc50_56233,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/1-56234-A-9.wav,crow,1,esc50,esc50_56234,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/1-75162-A-9.wav,crow,1,esc50,esc50_75162,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/1-96950-A-9.wav,crow,1,esc50,esc50_96950,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/1-96950-B-9.wav,crow,1,esc50,esc50_96950,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/2-108763-A-9.wav,crow,2,esc50,esc50_108763,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/2-108766-A-9.wav,crow,2,esc50,esc50_108766,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/2-108767-A-9.wav,crow,2,esc50,esc50_108767,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/2-108767-B-9.wav,crow,2,esc50,esc50_108767,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/2-108767-C-9.wav,crow,2,esc50,esc50_108767,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/2-109231-A-9.wav,crow,2,esc50,esc50_109231,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/2-109231-B-9.wav,crow,2,esc50,esc50_109231,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/2-109231-C-9.wav,crow,2,esc50,esc50_109231,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/3-112397-A-9.wav,crow,3,esc50,esc50_112397,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/3-117293-A-9.wav,crow,3,esc50,esc50_117293,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/3-121348-A-9.wav,crow,3,esc50,esc50_121348,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/3-124925-A-9.wav,crow,3,esc50,esc50_124925,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/3-127890-A-9.wav,crow,3,esc50,esc50_127890,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/3-127890-B-9.wav,crow,3,esc50,esc50_127890,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/3-127890-C-9.wav,crow,3,esc50,esc50_127890,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/3-129264-A-9.wav,crow,3,esc50,esc50_129264,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/4-136381-A-9.wav,crow,4,esc50,esc50_136381,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/4-138344-A-9.wav,crow,4,esc50,esc50_138344,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/4-145081-A-9.wav,crow,4,esc50,esc50_145081,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/4-156227-A-9.wav,crow,4,esc50,esc50_156227,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/4-159426-A-9.wav,crow,4,esc50,esc50_159426,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/4-173865-A-9.wav,crow,4,esc50,esc50_173865,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/4-173865-B-9.wav,crow,4,esc50,esc50_173865,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/4-188287-A-9.wav,crow,4,esc50,esc50_188287,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/5-213836-A-9.wav,crow,5,esc50,esc50_213836,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/5-213836-B-9.wav,crow,5,esc50,esc50_213836,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/5-213836-C-9.wav,crow,5,esc50,esc50_213836,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/5-213836-D-9.wav,crow,5,esc50,esc50_213836,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/5-214869-A-9.wav,crow,5,esc50,esc50_214869,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/5-222041-A-9.wav,crow,5,esc50,esc50_222041,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/5-242711-A-9.wav,crow,5,esc50,esc50_242711,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/5-261325-A-9.wav,crow,5,esc50,esc50_261325,Chordata,Aves,Passeriformes,Corvidae,Corvus,MIXED,wild
+ESC-50/audio/1-100032-A-0.wav,dog,1,esc50,esc50_100032,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/1-110389-A-0.wav,dog,1,esc50,esc50_110389,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/1-30226-A-0.wav,dog,1,esc50,esc50_30226,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/1-30344-A-0.wav,dog,1,esc50,esc50_30344,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/1-32318-A-0.wav,dog,1,esc50,esc50_32318,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/1-59513-A-0.wav,dog,1,esc50,esc50_59513,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/1-85362-A-0.wav,dog,1,esc50,esc50_85362,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/1-97392-A-0.wav,dog,1,esc50,esc50_97392,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/2-114280-A-0.wav,dog,2,esc50,esc50_114280,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/2-114587-A-0.wav,dog,2,esc50,esc50_114587,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/2-116400-A-0.wav,dog,2,esc50,esc50_116400,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/2-117271-A-0.wav,dog,2,esc50,esc50_117271,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/2-118072-A-0.wav,dog,2,esc50,esc50_118072,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/2-118964-A-0.wav,dog,2,esc50,esc50_118964,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/2-122104-A-0.wav,dog,2,esc50,esc50_122104,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/2-122104-B-0.wav,dog,2,esc50,esc50_122104,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/3-136288-A-0.wav,dog,3,esc50,esc50_136288,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/3-144028-A-0.wav,dog,3,esc50,esc50_144028,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/3-155312-A-0.wav,dog,3,esc50,esc50_155312,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/3-157695-A-0.wav,dog,3,esc50,esc50_157695,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/3-163459-A-0.wav,dog,3,esc50,esc50_163459,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/3-170015-A-0.wav,dog,3,esc50,esc50_170015,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/3-180256-A-0.wav,dog,3,esc50,esc50_180256,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/3-180977-A-0.wav,dog,3,esc50,esc50_180977,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/4-182395-A-0.wav,dog,4,esc50,esc50_182395,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/4-183992-A-0.wav,dog,4,esc50,esc50_183992,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/4-184575-A-0.wav,dog,4,esc50,esc50_184575,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/4-191687-A-0.wav,dog,4,esc50,esc50_191687,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/4-192236-A-0.wav,dog,4,esc50,esc50_192236,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/4-194754-A-0.wav,dog,4,esc50,esc50_194754,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/4-199261-A-0.wav,dog,4,esc50,esc50_199261,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/4-207124-A-0.wav,dog,4,esc50,esc50_207124,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/5-203128-A-0.wav,dog,5,esc50,esc50_203128,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/5-203128-B-0.wav,dog,5,esc50,esc50_203128,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/5-208030-A-0.wav,dog,5,esc50,esc50_208030,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/5-212454-A-0.wav,dog,5,esc50,esc50_212454,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/5-213855-A-0.wav,dog,5,esc50,esc50_213855,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/5-217158-A-0.wav,dog,5,esc50,esc50_217158,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/5-231762-A-0.wav,dog,5,esc50,esc50_231762,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+ESC-50/audio/5-9032-A-0.wav,dog,5,esc50,esc50_9032,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis familiaris,pets
+data/freesound/duck/185134.wav,duck,-1,freesound,x_185134,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/185546.wav,duck,-1,freesound,x_185546,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/233099.wav,duck,-1,freesound,x_233099,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/233100.wav,duck,-1,freesound,x_233100,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/233103.wav,duck,-1,freesound,x_233103,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/233106.wav,duck,-1,freesound,x_233106,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/233136.wav,duck,-1,freesound,x_233136,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/244329.wav,duck,-1,freesound,x_244329,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/250389.wav,duck,-1,freesound,x_250389,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/326543.wav,duck,-1,freesound,x_326543,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/331131.wav,duck,-1,freesound,x_331131,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/348791.wav,duck,-1,freesound,x_348791,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/389495.wav,duck,-1,freesound,x_389495,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/389501.wav,duck,-1,freesound,x_389501,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/416519.wav,duck,-1,freesound,x_416519,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/442820.wav,duck,-1,freesound,x_442820,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/456770.wav,duck,-1,freesound,x_456770,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/467210.wav,duck,-1,freesound,x_467210,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/515408.wav,duck,-1,freesound,x_515408,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/517786.wav,duck,-1,freesound,x_517786,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/517787.wav,duck,-1,freesound,x_517787,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/517790.wav,duck,-1,freesound,x_517790,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/517791.wav,duck,-1,freesound,x_517791,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/517792.wav,duck,-1,freesound,x_517792,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/579416.wav,duck,-1,freesound,x_579416,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/581151.wav,duck,-1,freesound,x_581151,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/594420.wav,duck,-1,freesound,x_594420,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/607225.wav,duck,-1,freesound,x_607225,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/607226.wav,duck,-1,freesound,x_607226,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/620460.wav,duck,-1,freesound,x_620460,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/677248.wav,duck,-1,freesound,x_677248,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/716942.wav,duck,-1,freesound,x_716942,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/717648.wav,duck,-1,freesound,x_717648,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/719115.wav,duck,-1,freesound,x_719115,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/721065.wav,duck,-1,freesound,x_721065,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/754978.wav,duck,-1,freesound,x_754978,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/788054.wav,duck,-1,freesound,x_788054,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/788954.wav,duck,-1,freesound,x_788954,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/80733.wav,duck,-1,freesound,x_80733,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/duck/90028.wav,duck,-1,freesound,x_90028,Chordata,Aves,Anseriformes,Anatidae,MIXED,MIXED,livestock
+data/freesound/elephant/350413.wav,elephant,-1,freesound,x_350413,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/350415.wav,elephant,-1,freesound,x_350415,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/350419.wav,elephant,-1,freesound,x_350419,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/350421.wav,elephant,-1,freesound,x_350421,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/350424.wav,elephant,-1,freesound,x_350424,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/437949.wav,elephant,-1,freesound,x_437949,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/466142.wav,elephant,-1,freesound,x_466142,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/507467.wav,elephant,-1,freesound,x_507467,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/52249.wav,elephant,-1,freesound,x_52249,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/527845.wav,elephant,-1,freesound,x_527845,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/568615.wav,elephant,-1,freesound,x_568615,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/568616.wav,elephant,-1,freesound,x_568616,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/618592.wav,elephant,-1,freesound,x_618592,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/663855.wav,elephant,-1,freesound,x_663855,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/675436.wav,elephant,-1,freesound,x_675436,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/711197.wav,elephant,-1,freesound,x_711197,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/776150.wav,elephant,-1,freesound,x_776150,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/803729.wav,elephant,-1,freesound,x_803729,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/819668.wav,elephant,-1,freesound,x_819668,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/850925.wav,elephant,-1,freesound,x_850925,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/850928.wav,elephant,-1,freesound,x_850928,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/850932.wav,elephant,-1,freesound,x_850932,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+data/freesound/elephant/854137.wav,elephant,-1,freesound,x_854137,Chordata,Mammalia,Proboscidea,Elephantidae,MIXED,MIXED,wild
+ESC-50/audio/1-15689-A-4.wav,frog,1,esc50,esc50_15689,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/1-15689-B-4.wav,frog,1,esc50,esc50_15689,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/1-17970-A-4.wav,frog,1,esc50,esc50_17970,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/1-18755-A-4.wav,frog,1,esc50,esc50_18755,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/1-18755-B-4.wav,frog,1,esc50,esc50_18755,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/1-18757-A-4.wav,frog,1,esc50,esc50_18757,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/1-31836-A-4.wav,frog,1,esc50,esc50_31836,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/1-31836-B-4.wav,frog,1,esc50,esc50_31836,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/2-32515-A-4.wav,frog,2,esc50,esc50_32515,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/2-32515-B-4.wav,frog,2,esc50,esc50_32515,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/2-32515-C-4.wav,frog,2,esc50,esc50_32515,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/2-32515-D-4.wav,frog,2,esc50,esc50_32515,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/2-32834-A-4.wav,frog,2,esc50,esc50_32834,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/2-52085-A-4.wav,frog,2,esc50,esc50_52085,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/2-52085-B-4.wav,frog,2,esc50,esc50_52085,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/2-52789-A-4.wav,frog,2,esc50,esc50_52789,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/3-102908-A-4.wav,frog,3,esc50,esc50_102908,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/3-70962-A-4.wav,frog,3,esc50,esc50_70962,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/3-70962-B-4.wav,frog,3,esc50,esc50_70962,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/3-70962-C-4.wav,frog,3,esc50,esc50_70962,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/3-71964-A-4.wav,frog,3,esc50,esc50_71964,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/3-71964-B-4.wav,frog,3,esc50,esc50_71964,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/3-71964-C-4.wav,frog,3,esc50,esc50_71964,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/3-83527-A-4.wav,frog,3,esc50,esc50_83527,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/4-130584-A-4.wav,frog,4,esc50,esc50_130584,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/4-154793-A-4.wav,frog,4,esc50,esc50_154793,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/4-99193-A-4.wav,frog,4,esc50,esc50_99193,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/4-99193-B-4.wav,frog,4,esc50,esc50_99193,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/4-99644-A-4.wav,frog,4,esc50,esc50_99644,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/4-99644-B-4.wav,frog,4,esc50,esc50_99644,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/4-99644-C-4.wav,frog,4,esc50,esc50_99644,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/4-99644-D-4.wav,frog,4,esc50,esc50_99644,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/5-156026-A-4.wav,frog,5,esc50,esc50_156026,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/5-156026-B-4.wav,frog,5,esc50,esc50_156026,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/5-156026-C-4.wav,frog,5,esc50,esc50_156026,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/5-156026-D-4.wav,frog,5,esc50,esc50_156026,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/5-187201-A-4.wav,frog,5,esc50,esc50_187201,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/5-187201-B-4.wav,frog,5,esc50,esc50_187201,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/5-189795-A-4.wav,frog,5,esc50,esc50_189795,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+ESC-50/audio/5-237499-A-4.wav,frog,5,esc50,esc50_237499,Chordata,Amphibia,Anura,MIXED,MIXED,MIXED,wild
+data/freesound/goat/164789.wav,goat,-1,freesound,x_164789,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/171151.wav,goat,-1,freesound,x_171151,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/191812.wav,goat,-1,freesound,x_191812,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/191813.wav,goat,-1,freesound,x_191813,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/200333.wav,goat,-1,freesound,x_200333,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/237103.wav,goat,-1,freesound,x_237103,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/253870.wav,goat,-1,freesound,x_253870,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/266616.wav,goat,-1,freesound,x_266616,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/267147.wav,goat,-1,freesound,x_267147,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/321507.wav,goat,-1,freesound,x_321507,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/343025.wav,goat,-1,freesound,x_343025,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/360455.wav,goat,-1,freesound,x_360455,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/360547.wav,goat,-1,freesound,x_360547,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/365408.wav,goat,-1,freesound,x_365408,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/385913.wav,goat,-1,freesound,x_385913,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/479650.wav,goat,-1,freesound,x_479650,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/479652.wav,goat,-1,freesound,x_479652,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/57795.wav,goat,-1,freesound,x_57795,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/581240.wav,goat,-1,freesound,x_581240,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/62025.wav,goat,-1,freesound,x_62025,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/644830.wav,goat,-1,freesound,x_644830,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/669872.wav,goat,-1,freesound,x_669872,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/677218.wav,goat,-1,freesound,x_677218,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/677220.wav,goat,-1,freesound,x_677220,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/683259.wav,goat,-1,freesound,x_683259,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/700611.wav,goat,-1,freesound,x_700611,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/751090.wav,goat,-1,freesound,x_751090,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/754616.wav,goat,-1,freesound,x_754616,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/805043.wav,goat,-1,freesound,x_805043,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/825613.wav,goat,-1,freesound,x_825613,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/839527.wav,goat,-1,freesound,x_839527,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/846010.wav,goat,-1,freesound,x_846010,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/847405.wav,goat,-1,freesound,x_847405,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+data/freesound/goat/881590.wav,goat,-1,freesound,x_881590,Chordata,Mammalia,Artiodactyla,Bovidae,Capra,Capra hircus,livestock
+ESC-50/audio/1-18074-A-6.wav,hen,1,esc50,esc50_18074,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/1-18074-B-6.wav,hen,1,esc50,esc50_18074,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/1-31251-A-6.wav,hen,1,esc50,esc50_31251,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/1-31251-B-6.wav,hen,1,esc50,esc50_31251,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/1-5996-A-6.wav,hen,1,esc50,esc50_5996,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/1-71030-A-6.wav,hen,1,esc50,esc50_71030,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/1-72229-A-6.wav,hen,1,esc50,esc50_72229,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/1-72229-B-6.wav,hen,1,esc50,esc50_72229,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/2-120586-A-6.wav,hen,2,esc50,esc50_120586,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/2-120587-A-6.wav,hen,2,esc50,esc50_120587,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/2-127109-A-6.wav,hen,2,esc50,esc50_127109,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/2-157488-A-6.wav,hen,2,esc50,esc50_157488,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/2-72268-A-6.wav,hen,2,esc50,esc50_72268,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/2-75726-A-6.wav,hen,2,esc50,esc50_75726,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/2-76868-A-6.wav,hen,2,esc50,esc50_76868,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/3-164216-A-6.wav,hen,3,esc50,esc50_164216,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/3-164216-B-6.wav,hen,3,esc50,esc50_164216,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/3-164216-C-6.wav,hen,3,esc50,esc50_164216,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/3-171281-A-6.wav,hen,3,esc50,esc50_171281,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/3-178096-A-6.wav,hen,3,esc50,esc50_178096,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/3-187549-A-6.wav,hen,3,esc50,esc50_187549,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/3-187549-B-6.wav,hen,3,esc50,esc50_187549,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/3-188390-A-6.wav,hen,3,esc50,esc50_188390,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/4-197103-A-6.wav,hen,4,esc50,esc50_197103,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/4-200330-A-6.wav,hen,4,esc50,esc50_200330,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/4-200330-B-6.wav,hen,4,esc50,esc50_200330,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/4-204830-A-6.wav,hen,4,esc50,esc50_204830,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/4-232495-A-6.wav,hen,4,esc50,esc50_232495,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/4-244318-A-6.wav,hen,4,esc50,esc50_244318,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/4-253649-A-6.wav,hen,4,esc50,esc50_253649,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/5-244315-A-6.wav,hen,5,esc50,esc50_244315,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/5-244315-B-6.wav,hen,5,esc50,esc50_244315,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/5-244315-C-6.wav,hen,5,esc50,esc50_244315,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/5-248341-A-6.wav,hen,5,esc50,esc50_248341,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/5-248341-B-6.wav,hen,5,esc50,esc50_248341,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/5-248341-C-6.wav,hen,5,esc50,esc50_248341,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/5-263831-A-6.wav,hen,5,esc50,esc50_263831,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/5-263831-B-6.wav,hen,5,esc50,esc50_263831,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+data/freesound/horse/165243.wav,horse,-1,freesound,x_165243,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/18229.wav,horse,-1,freesound,x_18229,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/18288.wav,horse,-1,freesound,x_18288,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/18289.wav,horse,-1,freesound,x_18289,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/220028.wav,horse,-1,freesound,x_220028,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/222130.wav,horse,-1,freesound,x_222130,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/24091.wav,horse,-1,freesound,x_24091,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/269571.wav,horse,-1,freesound,x_269571,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/321697.wav,horse,-1,freesound,x_321697,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/321701.wav,horse,-1,freesound,x_321701,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/321957.wav,horse,-1,freesound,x_321957,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/32853.wav,horse,-1,freesound,x_32853,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/385947.wav,horse,-1,freesound,x_385947,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/391321.wav,horse,-1,freesound,x_391321,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/398091.wav,horse,-1,freesound,x_398091,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/403233.wav,horse,-1,freesound,x_403233,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/41180.wav,horse,-1,freesound,x_41180,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/419231.wav,horse,-1,freesound,x_419231,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/437110.wav,horse,-1,freesound,x_437110,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/448090.wav,horse,-1,freesound,x_448090,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/479674.wav,horse,-1,freesound,x_479674,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/479756.wav,horse,-1,freesound,x_479756,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/510903.wav,horse,-1,freesound,x_510903,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/51728.wav,horse,-1,freesound,x_51728,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/521246.wav,horse,-1,freesound,x_521246,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/547967.wav,horse,-1,freesound,x_547967,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/59569.wav,horse,-1,freesound,x_59569,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/623173.wav,horse,-1,freesound,x_623173,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/656661.wav,horse,-1,freesound,x_656661,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/74830.wav,horse,-1,freesound,x_74830,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/751206.wav,horse,-1,freesound,x_751206,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/751207.wav,horse,-1,freesound,x_751207,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/777763.wav,horse,-1,freesound,x_777763,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/784606.wav,horse,-1,freesound,x_784606,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/805045.wav,horse,-1,freesound,x_805045,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/826753.wav,horse,-1,freesound,x_826753,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/828384.wav,horse,-1,freesound,x_828384,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/850661.wav,horse,-1,freesound,x_850661,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/868304.wav,horse,-1,freesound,x_868304,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+data/freesound/horse/99222.wav,horse,-1,freesound,x_99222,Chordata,Mammalia,Perissodactyla,Equidae,Equus,Equus caballus,livestock
+ESC-50/audio/1-17585-A-7.wav,insects,1,esc50,esc50_17585,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/1-19501-A-7.wav,insects,1,esc50,esc50_19501,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/1-46938-A-7.wav,insects,1,esc50,esc50_46938,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/1-46938-B-7.wav,insects,1,esc50,esc50_46938,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/1-73585-A-7.wav,insects,1,esc50,esc50_73585,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/1-75189-A-7.wav,insects,1,esc50,esc50_75189,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/1-7973-A-7.wav,insects,1,esc50,esc50_7973,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/1-80785-A-7.wav,insects,1,esc50,esc50_80785,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/2-160128-A-7.wav,insects,2,esc50,esc50_160128,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/2-81970-A-7.wav,insects,2,esc50,esc50_81970,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/2-81970-B-7.wav,insects,2,esc50,esc50_81970,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/2-81970-C-7.wav,insects,2,esc50,esc50_81970,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/2-82077-A-7.wav,insects,2,esc50,esc50_82077,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/2-99955-A-7.wav,insects,2,esc50,esc50_99955,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/2-99955-B-7.wav,insects,2,esc50,esc50_99955,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/2-99955-C-7.wav,insects,2,esc50,esc50_99955,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/3-104761-A-7.wav,insects,3,esc50,esc50_104761,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/3-104761-B-7.wav,insects,3,esc50,esc50_104761,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/3-105235-A-7.wav,insects,3,esc50,esc50_105235,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/3-105236-A-7.wav,insects,3,esc50,esc50_105236,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/3-110913-A-7.wav,insects,3,esc50,esc50_110913,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/3-110913-B-7.wav,insects,3,esc50,esc50_110913,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/3-110913-C-7.wav,insects,3,esc50,esc50_110913,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/3-110913-D-7.wav,insects,3,esc50,esc50_110913,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/4-130891-A-7.wav,insects,4,esc50,esc50_130891,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/4-133895-A-7.wav,insects,4,esc50,esc50_133895,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/4-143118-A-7.wav,insects,4,esc50,esc50_143118,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/4-143118-B-7.wav,insects,4,esc50,esc50_143118,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/4-182314-A-7.wav,insects,4,esc50,esc50_182314,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/4-182314-B-7.wav,insects,4,esc50,esc50_182314,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/4-191246-A-7.wav,insects,4,esc50,esc50_191246,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/4-191246-B-7.wav,insects,4,esc50,esc50_191246,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/5-194932-A-7.wav,insects,5,esc50,esc50_194932,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/5-195517-A-7.wav,insects,5,esc50,esc50_195517,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/5-195518-A-7.wav,insects,5,esc50,esc50_195518,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/5-197446-A-7.wav,insects,5,esc50,esc50_197446,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/5-198278-A-7.wav,insects,5,esc50,esc50_198278,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/5-198278-B-7.wav,insects,5,esc50,esc50_198278,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/5-198278-C-7.wav,insects,5,esc50,esc50_198278,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+ESC-50/audio/5-233787-A-7.wav,insects,5,esc50,esc50_233787,Arthropoda,Insecta,MIXED,MIXED,MIXED,MIXED,wild
+data/freesound/lion/185195.wav,lion,-1,freesound,x_185195,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/186899.wav,lion,-1,freesound,x_186899,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/212764.wav,lion,-1,freesound,x_212764,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/221500.wav,lion,-1,freesound,x_221500,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/232289.wav,lion,-1,freesound,x_232289,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/267452.wav,lion,-1,freesound,x_267452,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/267453.wav,lion,-1,freesound,x_267453,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/267454.wav,lion,-1,freesound,x_267454,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/341767.wav,lion,-1,freesound,x_341767,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/415879.wav,lion,-1,freesound,x_415879,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/435149.wav,lion,-1,freesound,x_435149,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/467762.wav,lion,-1,freesound,x_467762,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/469122.wav,lion,-1,freesound,x_469122,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/469123.wav,lion,-1,freesound,x_469123,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/527214.wav,lion,-1,freesound,x_527214,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/546391.wav,lion,-1,freesound,x_546391,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/553155.wav,lion,-1,freesound,x_553155,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/553173.wav,lion,-1,freesound,x_553173,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/559600.wav,lion,-1,freesound,x_559600,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/559953.wav,lion,-1,freesound,x_559953,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/565954.wav,lion,-1,freesound,x_565954,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/567803.wav,lion,-1,freesound,x_567803,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/664379.wav,lion,-1,freesound,x_664379,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/675442.wav,lion,-1,freesound,x_675442,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/675443.wav,lion,-1,freesound,x_675443,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/684527.wav,lion,-1,freesound,x_684527,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/69571.wav,lion,-1,freesound,x_69571,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/751712.wav,lion,-1,freesound,x_751712,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/751713.wav,lion,-1,freesound,x_751713,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/792869.wav,lion,-1,freesound,x_792869,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/826787.wav,lion,-1,freesound,x_826787,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/lion/869003.wav,lion,-1,freesound,x_869003,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera leo,wild
+data/freesound/monkey/187587.wav,monkey,-1,freesound,x_187587,Chordata,Mammalia,Primates,MIXED,MIXED,MIXED,wild
+data/freesound/monkey/192431.wav,monkey,-1,freesound,x_192431,Chordata,Mammalia,Primates,MIXED,MIXED,MIXED,wild
+data/freesound/monkey/260788.wav,monkey,-1,freesound,x_260788,Chordata,Mammalia,Primates,MIXED,MIXED,MIXED,wild
+data/freesound/monkey/437965.wav,monkey,-1,freesound,x_437965,Chordata,Mammalia,Primates,MIXED,MIXED,MIXED,wild
+data/freesound/monkey/558313.wav,monkey,-1,freesound,x_558313,Chordata,Mammalia,Primates,MIXED,MIXED,MIXED,wild
+data/freesound/monkey/795043.wav,monkey,-1,freesound,x_795043,Chordata,Mammalia,Primates,MIXED,MIXED,MIXED,wild
+data/freesound/monkey/795055.wav,monkey,-1,freesound,x_795055,Chordata,Mammalia,Primates,MIXED,MIXED,MIXED,wild
+data/freesound/monkey/795065.wav,monkey,-1,freesound,x_795065,Chordata,Mammalia,Primates,MIXED,MIXED,MIXED,wild
+data/freesound/monkey/812933.wav,monkey,-1,freesound,x_812933,Chordata,Mammalia,Primates,MIXED,MIXED,MIXED,wild
+data/freesound/monkey/879962.wav,monkey,-1,freesound,x_879962,Chordata,Mammalia,Primates,MIXED,MIXED,MIXED,wild
+data/freesound/owl/157870.wav,owl,-1,freesound,x_157870,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/159726.wav,owl,-1,freesound,x_159726,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/159727.wav,owl,-1,freesound,x_159727,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/164651.wav,owl,-1,freesound,x_164651,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/164652.wav,owl,-1,freesound,x_164652,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/187669.wav,owl,-1,freesound,x_187669,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/194944.wav,owl,-1,freesound,x_194944,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/361899.wav,owl,-1,freesound,x_361899,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/385097.wav,owl,-1,freesound,x_385097,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/398734.wav,owl,-1,freesound,x_398734,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/415153.wav,owl,-1,freesound,x_415153,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/454842.wav,owl,-1,freesound,x_454842,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/465697.wav,owl,-1,freesound,x_465697,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/479588.wav,owl,-1,freesound,x_479588,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/491769.wav,owl,-1,freesound,x_491769,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/49778.wav,owl,-1,freesound,x_49778,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/546237.wav,owl,-1,freesound,x_546237,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/558396.wav,owl,-1,freesound,x_558396,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/558397.wav,owl,-1,freesound,x_558397,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/558398.wav,owl,-1,freesound,x_558398,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/59229.wav,owl,-1,freesound,x_59229,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/593603.wav,owl,-1,freesound,x_593603,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/655380.wav,owl,-1,freesound,x_655380,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/666760.wav,owl,-1,freesound,x_666760,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/668709.wav,owl,-1,freesound,x_668709,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/684997.wav,owl,-1,freesound,x_684997,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/69103.wav,owl,-1,freesound,x_69103,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/698683.wav,owl,-1,freesound,x_698683,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/698684.wav,owl,-1,freesound,x_698684,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/735744.wav,owl,-1,freesound,x_735744,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/763652.wav,owl,-1,freesound,x_763652,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/770075.wav,owl,-1,freesound,x_770075,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/784609.wav,owl,-1,freesound,x_784609,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/805055.wav,owl,-1,freesound,x_805055,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/810336.wav,owl,-1,freesound,x_810336,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/828066.wav,owl,-1,freesound,x_828066,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/863463.wav,owl,-1,freesound,x_863463,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/864872.wav,owl,-1,freesound,x_864872,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/92639.wav,owl,-1,freesound,x_92639,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+data/freesound/owl/92640.wav,owl,-1,freesound,x_92640,Chordata,Aves,Strigiformes,MIXED,MIXED,MIXED,wild
+ESC-50/audio/1-208757-A-2.wav,pig,1,esc50,esc50_208757,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/1-208757-B-2.wav,pig,1,esc50,esc50_208757,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/1-208757-C-2.wav,pig,1,esc50,esc50_208757,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/1-208757-D-2.wav,pig,1,esc50,esc50_208757,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/1-208757-E-2.wav,pig,1,esc50,esc50_208757,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/1-260640-A-2.wav,pig,1,esc50,esc50_260640,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/1-260640-B-2.wav,pig,1,esc50,esc50_260640,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/1-260640-C-2.wav,pig,1,esc50,esc50_260640,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/2-158746-A-2.wav,pig,2,esc50,esc50_158746,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/2-158746-B-2.wav,pig,2,esc50,esc50_158746,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/2-158746-C-2.wav,pig,2,esc50,esc50_158746,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/2-158746-D-2.wav,pig,2,esc50,esc50_158746,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/2-166644-A-2.wav,pig,2,esc50,esc50_166644,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/2-166644-B-2.wav,pig,2,esc50,esc50_166644,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/2-166644-C-2.wav,pig,2,esc50,esc50_166644,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/2-37870-A-2.wav,pig,2,esc50,esc50_37870,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/3-233151-A-2.wav,pig,3,esc50,esc50_233151,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/3-253081-A-2.wav,pig,3,esc50,esc50_253081,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/3-253084-A-2.wav,pig,3,esc50,esc50_253084,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/3-253084-B-2.wav,pig,3,esc50,esc50_253084,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/3-253084-C-2.wav,pig,3,esc50,esc50_253084,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/3-253084-D-2.wav,pig,3,esc50,esc50_253084,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/3-253084-E-2.wav,pig,3,esc50,esc50_253084,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/3-257858-A-2.wav,pig,3,esc50,esc50_257858,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/4-132383-A-2.wav,pig,4,esc50,esc50_132383,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/4-132383-B-2.wav,pig,4,esc50,esc50_132383,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/4-147240-A-2.wav,pig,4,esc50,esc50_147240,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/4-147240-B-2.wav,pig,4,esc50,esc50_147240,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/4-234644-A-2.wav,pig,4,esc50,esc50_234644,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/4-250869-A-2.wav,pig,4,esc50,esc50_250869,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/4-250869-B-2.wav,pig,4,esc50,esc50_250869,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/4-250869-C-2.wav,pig,4,esc50,esc50_250869,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/5-103415-A-2.wav,pig,5,esc50,esc50_103415,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/5-103416-A-2.wav,pig,5,esc50,esc50_103416,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/5-103418-A-2.wav,pig,5,esc50,esc50_103418,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/5-103420-A-2.wav,pig,5,esc50,esc50_103420,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/5-103421-A-2.wav,pig,5,esc50,esc50_103421,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/5-103422-A-2.wav,pig,5,esc50,esc50_103422,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/5-117250-A-2.wav,pig,5,esc50,esc50_117250,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/5-127990-A-2.wav,pig,5,esc50,esc50_127990,Chordata,Mammalia,Artiodactyla,Suidae,Sus,Sus scrofa domesticus,livestock
+ESC-50/audio/1-26806-A-1.wav,rooster,1,esc50,esc50_26806,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/1-27724-A-1.wav,rooster,1,esc50,esc50_27724,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/1-34119-A-1.wav,rooster,1,esc50,esc50_34119,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/1-34119-B-1.wav,rooster,1,esc50,esc50_34119,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/1-39923-A-1.wav,rooster,1,esc50,esc50_39923,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/1-40730-A-1.wav,rooster,1,esc50,esc50_40730,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/1-43382-A-1.wav,rooster,1,esc50,esc50_43382,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/1-44831-A-1.wav,rooster,1,esc50,esc50_44831,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/2-100786-A-1.wav,rooster,2,esc50,esc50_100786,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/2-65750-A-1.wav,rooster,2,esc50,esc50_65750,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/2-71162-A-1.wav,rooster,2,esc50,esc50_71162,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/2-81270-A-1.wav,rooster,2,esc50,esc50_81270,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/2-95035-A-1.wav,rooster,2,esc50,esc50_95035,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/2-95258-A-1.wav,rooster,2,esc50,esc50_95258,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/2-95258-B-1.wav,rooster,2,esc50,esc50_95258,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/2-96460-A-1.wav,rooster,2,esc50,esc50_96460,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/3-107219-A-1.wav,rooster,3,esc50,esc50_107219,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/3-116135-A-1.wav,rooster,3,esc50,esc50_116135,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/3-137152-A-1.wav,rooster,3,esc50,esc50_137152,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/3-145382-A-1.wav,rooster,3,esc50,esc50_145382,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/3-149189-A-1.wav,rooster,3,esc50,esc50_149189,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/3-154957-A-1.wav,rooster,3,esc50,esc50_154957,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/3-163288-A-1.wav,rooster,3,esc50,esc50_163288,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/4-164021-A-1.wav,rooster,4,esc50,esc50_164021,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/4-164064-A-1.wav,rooster,4,esc50,esc50_164064,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/4-164064-B-1.wav,rooster,4,esc50,esc50_164064,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/4-164064-C-1.wav,rooster,4,esc50,esc50_164064,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/4-164859-A-1.wav,rooster,4,esc50,esc50_164859,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/4-170078-A-1.wav,rooster,4,esc50,esc50_170078,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/4-183487-A-1.wav,rooster,4,esc50,esc50_183487,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/4-208021-A-1.wav,rooster,4,esc50,esc50_208021,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/5-194930-A-1.wav,rooster,5,esc50,esc50_194930,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/5-194930-B-1.wav,rooster,5,esc50,esc50_194930,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/5-200334-A-1.wav,rooster,5,esc50,esc50_200334,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/5-200334-B-1.wav,rooster,5,esc50,esc50_200334,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/5-200339-A-1.wav,rooster,5,esc50,esc50_200339,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+ESC-50/audio/5-233160-A-1.wav,rooster,5,esc50,esc50_233160,Chordata,Aves,Galliformes,Phasianidae,Gallus,Gallus gallus domesticus,livestock
+data/freesound/seagull/102852.wav,seagull,-1,freesound,x_102852,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/131475.wav,seagull,-1,freesound,x_131475,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/171572.wav,seagull,-1,freesound,x_171572,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/197743.wav,seagull,-1,freesound,x_197743,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/207131.wav,seagull,-1,freesound,x_207131,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/216202.wav,seagull,-1,freesound,x_216202,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/216205.wav,seagull,-1,freesound,x_216205,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/216207.wav,seagull,-1,freesound,x_216207,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/217519.wav,seagull,-1,freesound,x_217519,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/244965.wav,seagull,-1,freesound,x_244965,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/275617.wav,seagull,-1,freesound,x_275617,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/322855.wav,seagull,-1,freesound,x_322855,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/331685.wav,seagull,-1,freesound,x_331685,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/345024.wav,seagull,-1,freesound,x_345024,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/397915.wav,seagull,-1,freesound,x_397915,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/399554.wav,seagull,-1,freesound,x_399554,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/463034.wav,seagull,-1,freesound,x_463034,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/479528.wav,seagull,-1,freesound,x_479528,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/479595.wav,seagull,-1,freesound,x_479595,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/507380.wav,seagull,-1,freesound,x_507380,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/510204.wav,seagull,-1,freesound,x_510204,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/510917.wav,seagull,-1,freesound,x_510917,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/512099.wav,seagull,-1,freesound,x_512099,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/536346.wav,seagull,-1,freesound,x_536346,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/56533.wav,seagull,-1,freesound,x_56533,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/571033.wav,seagull,-1,freesound,x_571033,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/585622.wav,seagull,-1,freesound,x_585622,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/621191.wav,seagull,-1,freesound,x_621191,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/623933.wav,seagull,-1,freesound,x_623933,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/625734.wav,seagull,-1,freesound,x_625734,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/637813.wav,seagull,-1,freesound,x_637813,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/683400.wav,seagull,-1,freesound,x_683400,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/699979.wav,seagull,-1,freesound,x_699979,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/753768.wav,seagull,-1,freesound,x_753768,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/75687.wav,seagull,-1,freesound,x_75687,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/757405.wav,seagull,-1,freesound,x_757405,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/75965.wav,seagull,-1,freesound,x_75965,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/76447.wav,seagull,-1,freesound,x_76447,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/798340.wav,seagull,-1,freesound,x_798340,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+data/freesound/seagull/815483.wav,seagull,-1,freesound,x_815483,Chordata,Aves,Charadriiformes,Laridae,MIXED,MIXED,wild
+ESC-50/audio/1-121951-A-8.wav,sheep,1,esc50,esc50_121951,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/1-196660-A-8.wav,sheep,1,esc50,esc50_196660,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/1-196660-B-8.wav,sheep,1,esc50,esc50_196660,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/1-49409-A-8.wav,sheep,1,esc50,esc50_49409,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/1-49409-B-8.wav,sheep,1,esc50,esc50_49409,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/1-57795-A-8.wav,sheep,1,esc50,esc50_57795,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/1-75190-A-8.wav,sheep,1,esc50,esc50_75190,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/1-88574-A-8.wav,sheep,1,esc50,esc50_88574,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/2-110614-A-8.wav,sheep,2,esc50,esc50_110614,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/2-110614-B-8.wav,sheep,2,esc50,esc50_110614,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/2-119161-A-8.wav,sheep,2,esc50,esc50_119161,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/2-119161-B-8.wav,sheep,2,esc50,esc50_119161,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/2-119161-C-8.wav,sheep,2,esc50,esc50_119161,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/2-182508-A-8.wav,sheep,2,esc50,esc50_182508,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/2-182508-B-8.wav,sheep,2,esc50,esc50_182508,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/2-196688-A-8.wav,sheep,2,esc50,esc50_196688,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/3-140199-A-8.wav,sheep,3,esc50,esc50_140199,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/3-140199-B-8.wav,sheep,3,esc50,esc50_140199,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/3-140199-C-8.wav,sheep,3,esc50,esc50_140199,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/3-140199-D-8.wav,sheep,3,esc50,esc50_140199,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/3-197408-A-8.wav,sheep,3,esc50,esc50_197408,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/3-197408-B-8.wav,sheep,3,esc50,esc50_197408,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/3-197408-C-8.wav,sheep,3,esc50,esc50_197408,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/3-20861-A-8.wav,sheep,3,esc50,esc50_20861,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/4-188703-A-8.wav,sheep,4,esc50,esc50_188703,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/4-188703-B-8.wav,sheep,4,esc50,esc50_188703,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/4-188703-C-8.wav,sheep,4,esc50,esc50_188703,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/4-188703-D-8.wav,sheep,4,esc50,esc50_188703,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/4-196671-A-8.wav,sheep,4,esc50,esc50_196671,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/4-196671-B-8.wav,sheep,4,esc50,esc50_196671,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/4-196672-A-8.wav,sheep,4,esc50,esc50_196672,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/4-250864-A-8.wav,sheep,4,esc50,esc50_250864,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/5-198891-A-8.wav,sheep,5,esc50,esc50_198891,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/5-198891-B-8.wav,sheep,5,esc50,esc50_198891,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/5-198891-C-8.wav,sheep,5,esc50,esc50_198891,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/5-198891-D-8.wav,sheep,5,esc50,esc50_198891,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/5-200329-A-8.wav,sheep,5,esc50,esc50_200329,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/5-200329-B-8.wav,sheep,5,esc50,esc50_200329,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/5-200329-C-8.wav,sheep,5,esc50,esc50_200329,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+ESC-50/audio/5-61635-A-8.wav,sheep,5,esc50,esc50_61635,Chordata,Mammalia,Artiodactyla,Bovidae,Ovis,Ovis aries,livestock
+data/freesound/tiger/156923.wav,tiger,-1,freesound,x_156923,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/156924.wav,tiger,-1,freesound,x_156924,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/157166.wav,tiger,-1,freesound,x_157166,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/170454.wav,tiger,-1,freesound,x_170454,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/263115.wav,tiger,-1,freesound,x_263115,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/277517.wav,tiger,-1,freesound,x_277517,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/277519.wav,tiger,-1,freesound,x_277519,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/277520.wav,tiger,-1,freesound,x_277520,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/277522.wav,tiger,-1,freesound,x_277522,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/316746.wav,tiger,-1,freesound,x_316746,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/344903.wav,tiger,-1,freesound,x_344903,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/34664.wav,tiger,-1,freesound,x_34664,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/34665.wav,tiger,-1,freesound,x_34665,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/394830.wav,tiger,-1,freesound,x_394830,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/420466.wav,tiger,-1,freesound,x_420466,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/446064.wav,tiger,-1,freesound,x_446064,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/496131.wav,tiger,-1,freesound,x_496131,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/536761.wav,tiger,-1,freesound,x_536761,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/546399.wav,tiger,-1,freesound,x_546399,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/546516.wav,tiger,-1,freesound,x_546516,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/559270.wav,tiger,-1,freesound,x_559270,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/631985.wav,tiger,-1,freesound,x_631985,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/696476.wav,tiger,-1,freesound,x_696476,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/757589.wav,tiger,-1,freesound,x_757589,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/810173.wav,tiger,-1,freesound,x_810173,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/tiger/854111.wav,tiger,-1,freesound,x_854111,Chordata,Mammalia,Carnivora,Felidae,Panthera,Panthera tigris,wild
+data/freesound/toad/157811.wav,toad,-1,freesound,x_157811,Chordata,Amphibia,Anura,Bufonidae,MIXED,MIXED,wild
+data/freesound/toad/188768.wav,toad,-1,freesound,x_188768,Chordata,Amphibia,Anura,Bufonidae,MIXED,MIXED,wild
+data/freesound/toad/462863.wav,toad,-1,freesound,x_462863,Chordata,Amphibia,Anura,Bufonidae,MIXED,MIXED,wild
+data/freesound/toad/868037.wav,toad,-1,freesound,x_868037,Chordata,Amphibia,Anura,Bufonidae,MIXED,MIXED,wild
+data/freesound/wolf/115357.wav,wolf,-1,freesound,x_115357,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/128023.wav,wolf,-1,freesound,x_128023,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/128037.wav,wolf,-1,freesound,x_128037,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/128038.wav,wolf,-1,freesound,x_128038,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/128074.wav,wolf,-1,freesound,x_128074,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/267179.wav,wolf,-1,freesound,x_267179,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/332996.wav,wolf,-1,freesound,x_332996,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/348247.wav,wolf,-1,freesound,x_348247,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/351876.wav,wolf,-1,freesound,x_351876,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/369589.wav,wolf,-1,freesound,x_369589,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/369669.wav,wolf,-1,freesound,x_369669,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/378334.wav,wolf,-1,freesound,x_378334,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/380156.wav,wolf,-1,freesound,x_380156,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/398430.wav,wolf,-1,freesound,x_398430,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/399184.wav,wolf,-1,freesound,x_399184,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/399186.wav,wolf,-1,freesound,x_399186,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/404126.wav,wolf,-1,freesound,x_404126,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/411861.wav,wolf,-1,freesound,x_411861,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/420448.wav,wolf,-1,freesound,x_420448,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/420451.wav,wolf,-1,freesound,x_420451,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/432756.wav,wolf,-1,freesound,x_432756,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/432758.wav,wolf,-1,freesound,x_432758,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/503516.wav,wolf,-1,freesound,x_503516,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/541282.wav,wolf,-1,freesound,x_541282,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/547368.wav,wolf,-1,freesound,x_547368,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/547369.wav,wolf,-1,freesound,x_547369,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/567995.wav,wolf,-1,freesound,x_567995,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/571599.wav,wolf,-1,freesound,x_571599,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/645776.wav,wolf,-1,freesound,x_645776,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/656895.wav,wolf,-1,freesound,x_656895,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/675445.wav,wolf,-1,freesound,x_675445,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/692661.wav,wolf,-1,freesound,x_692661,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/712068.wav,wolf,-1,freesound,x_712068,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/725679.wav,wolf,-1,freesound,x_725679,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/753896.wav,wolf,-1,freesound,x_753896,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/784596.wav,wolf,-1,freesound,x_784596,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/805436.wav,wolf,-1,freesound,x_805436,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/839025.wav,wolf,-1,freesound,x_839025,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/852535.wav,wolf,-1,freesound,x_852535,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild
+data/freesound/wolf/861012.wav,wolf,-1,freesound,x_861012,Chordata,Mammalia,Carnivora,Canidae,Canis,Canis lupus,wild

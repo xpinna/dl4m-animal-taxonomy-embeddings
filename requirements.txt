@@ -1,0 +1,12 @@
+torch
+torchaudio
+numpy
+scipy
+pandas
+matplotlib
+librosa
+soundfile
+requests
+torchvggish     # VGGish backend
+panns_inference # PANNs CNN14 backend (downloads weights from Zenodo on first use)
+transformers    # CLAP backend (downloads laion/clap-htsat-unfused from Hugging Face)
